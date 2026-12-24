@@ -1,288 +1,288 @@
 {
- "generated_at": "2026-12-23T23:37:07.966268+00:00",
+ "generated_at": "2026-12-24T04:24:39.636561+00:00",
  "categories": [
   {
    "id": "ai",
    "name": "الذكاء الاصطناعي",
    "items": [
     {
-     "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
-     "source": "The Washington Post",
-     "date": "2026-12-23T23:11:54+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real'",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPclp0RjVXUUJBdWhrOU5MNEZnc29tdlVUQmEwM3hEUDlLSkFiVHZLb085VkJMT0hxdWN4X1NhU0lNQ0xPY3JXaXhGZFpJczMzcWR2NGtxa095OG5RNEZwclEzRXMzRFZVekMxS0lpQ0hQY2Y2OUozTm1qbTVnRFpzNEEzU0l0SmV0cy1nQjVDZFI5cE8yZk9QUkxxZXNKUTRZZzJYUlJlVDVkWGl4X3RidndjNnc4Z1R1Ui1vNkVIUTNTUGdBeDdxZk1ueVZUS2QwVlRiTUdzSU9aTENqSWxaR1lXWmVjOUR3bzVqelpfR3dweFhT?oc=5",
-     "source": "WCIV",
-     "date": "2026-12-23T23:04:18+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Religion: Incarnation and Artificial Intelligence",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2h6MHRXeTRDM1BJV1B4amo3aE01YzhzdWZ4Z0hpMDM3UUlXNVV1VFAwZG5ZOHlROW0wazVZWXJsS2JUTHNzUG1oS1A4cTF5cGlJTko0MldReU0tbmZQT0JMZDJoQ2hHclo3TVdkRlA1cTFzdHlTZ0JyNTdkYUVHR2xxRQ?oc=5",
-     "source": "Morgan Hill Times",
-     "date": "2026-12-23T22:54:27+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
-     "source": "The Motley Fool",
-     "date": "2026-12-23T22:54:06+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Mimagie Uses Artificial Intelligence to Promote Human Connection in Its New Year Campaign",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFFFZnlIU1lsdkVmeTN4MkJBd05xYU9hNnNlcnBMa3F0MWg2RExETU5SczVvMHk3WDg0ZUJ6ZEo0OW5ScWNVWHFpUThNYTROaHVwT0k4LUZIa1NubkM0VHZtYWRhSnByTGVEaERkU3JKLUduYzc2bTUyTFVjZDM3M3o3RmpybnVfMmtEZjBUWjhGMUhMMi1oOFd2eGVucUhjeG5vck9CbW9YTGFnQWJEYlVB?oc=5",
-     "source": "Roastbrief US",
-     "date": "2026-12-23T22:54:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Sam Altman proposes federal agency to limit AI progress",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHV2T19RUV9MY1h3R3dTanVxNDdhRkhlTG1WU3gwbEhnQ2VrQnNkT0pQcS1yRnhuRmJTWU9tcHpjdEtjV2pDdnlxcGxHdncyX04tMFlNNG1hYVpYaW1waWRnRElPRmJ2ZlhTeERuYmpyd3V6djBUVkcxODJiNWFqaVNseTdxanpUbkUxYm16cGtDdk1lM052ODUtX3BoS29aTC1wZkU0N2R0dGJDVG9vcmJqdnRQbm1WWFJFSjgzalhtTjNZVVFRMGZqMHAzNnZq?oc=5",
-     "source": "Washington Examiner",
-     "date": "2026-12-23T22:48:04+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Fearing the technology they spent years helping to create",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemtpVUw3bXVIUEY4TFg2S0tZNzJWS3IzSmFHVE9xdlBMMWUtV3JFXzQ1bzRRVW43VkttRERaYXdxYUQ1NV9xMjZ3WGd2VXYwWkRuZG5mTGNXdmdrQ0tuc3BrVEYzeGFla3pOS0h4Wl9qcWN3OXRaejIzeHE2YmVmRUlNRXRHZlg5ZnpTM0lTQVpoekZLOFVGdGdqR0ZRQQ?oc=5",
-     "source": "The World from PRX",
-     "date": "2026-12-23T22:47:59+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Tennessee considers AI-powered classroom pilot as state looks to expand artificial intelligence use",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzZwUC1XRVRSTHFNWm1ZS0JlRlhMTXh3VnZ2V1VrY0dTRFVVMW5Dc3VDWVQxSndHUHJwUnJaaDd2dTR2dWF4WmQwNUNGMl9nTFRNcVZuZ2RPMy1yTEFkcE14aUtZdlFzNXZCdUJkVVB4RUVfQXlRZ1hCa0N5TXdZWXptNThaRlFBVG8wcG9ITlRzZUExNEdrSjNjSTVXdVFjc0xOTWRLVlF4SmdtdHY0MVNOX3QwcEpzakZOcHBwV2tsT0E3VVQyQk5NalYtZw?oc=5",
-     "source": "News Channel 5 Nashville",
-     "date": "2026-12-23T22:32:38+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "الذكاء الاصطناعي لإدارة الأموال يثير مخاوف البنوك...",
-     "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxORkNtd0JaY1d5TWlVVVA3d0hfTmFYXzBkblAzUmw2UENYTkxtUjgzelV2QXpQWUl3Y3gwOXRwWFVhSHFBdVVDVGU4NGhZYkRUNHZFakZHTmVZbUlLaTBoMC1pSTF3VUpUenVQWHdRbjBsa1U5c2lYS2hrdThVMTJESGxxX2JQWWs2SFBVblFqLVlrbzJycTE0SzEteHZkdThjcjRhdE9nRG9UUTI3cjh3RGlXekJaNDgzV0lXXzdXaEMyQlpfbnVxMFZxUTJZX0xiRWFyMEJmbW4yR0pSTmJoR1JvRUY4N2ZzQmFaY25VWk8tbUwybmk5UnBYRGRvQUJmNVVaTEh3U3RPMVJZUlppaWNycGVZUDJmVUFPd19rSUpnWm9CR2dJZGVHaUYyLXV1Y1VyLWFKRDFQWkh5SDhwSTloMzJGY09KTWNZTFgwZ0ZrLWRFd1NVa3RBc3JfS0pCYnBFejdMNFJjaUxoQnVSR2FKZjkxUVhJYVltWmZqYUo4ZGJ1N3ktNkZpNS1lZ011M3hSOEVGUzB5RFJfd1o2OGYxOWpVS1hjSnpqUlFuM29Tb1FCZ0kwa2owVmhxcDh0ZzVJeWNJV2NaLTdYalBFQ3ZSQ0J1WklYRVc0WE5od3BpT19mNUYwekpzOXByZWQ5NnNhM2tlQnNIRHBnbkRLazFoSnNBTnh2bHhoV0VtRHp0ZktZdVdUcG9hcHNfaUhEVWZXUmV6NUZJSkZJcnZITWNFRUY?oc=5",
-     "source": "جريدة الغد",
-     "date": "2026-12-23T22:24:34+00:00",
+     "title": "سام ألتمان يدعو إلى إنشاء جهة تنظيمية أمريكية للذكاء الاصطناعي",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qald4OXVMZ0ZwTWRfb25VTWFoV0xGSmNqUmdweWxHLWV0WmZSUlZoMi0tdnNfdmpNTFlpcTVGV21WT292TmVJdmFIdnc4YWJ1ZjRZLWpsOXo0cWtYXy1jVzRjb1VONGxZTFBIeFNPNDg?oc=5",
+     "source": "Investing.com",
+     "date": "2026-12-24T04:19:00+00:00",
      "lang": "ar"
     },
     {
-     "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjk2cFBVRmNYOWNlXy1wQ3BxZFE5dnFPcTJSa2dLQlZaS3A2bU5lUV9KdDhFazVGTXk4MkFZM1NnQ005Y3hubU9iTGlfR3dXSWlwc2RmWl9CZ0NtVDVZUzQ4VnBmRnlJSG9ETE4zdTBoRHcwU05UcHlQbW5VZklLYzVsRmgyWVp3U3kwZGIwVW5EdUFFVUVWbVBJem5xeWdCRGlrY0J1RFVLc2NXM19lNnUzaVZrTFHSAbwBQVVfeXFMTWhJR29Fd2FjajVyNnRxampMU01uT2VWa2dMcXRvYjBDVU4yZlVpNnhNeFVCMTdlM05VQVQ2VTRaRURlbkRrU1dwcHRzZzNQUjQxZS1TMGwxWDQ0Zm9QSzNlQVR5cmR3X3hlNkNPZWJLQlJnU2E5cE5SZU1CUlFXLTMxbERQUjJ1bXotX3ZhVUpxTlF6c2FuZ3JlRTdrc2pmRkUtZlNvYXhqcHUxNU4zVURLQ1ZEMEpGaVk4Slc?oc=5",
-     "source": "Security Affairs",
-     "date": "2026-12-23T22:09:24+00:00",
+     "title": "ChatGPT always listens, never argues: The hidden cost of artificial intimacy",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUWMyMW41RHNBbnJMWV90R2wtMkpaRWFESWd1YWhDY2ZGRGY1Ukx4RDdxcTFFVU50ek56Ync5Ti1ha2JVbmRjOG5FWThZdXNZbXNMVUNEdmpzSU5UaVhuTHViWmE4akc1TDVfNQ?oc=5",
+     "source": "Ynetnews",
+     "date": "2026-12-24T04:11:23+00:00",
      "lang": "en"
     },
     {
-     "title": "Northeast State launches AI center to prepare students as lawmakers push for regulation",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdllmQ1JzckVhekRIeXRuVzFrbndUbzVTNTNoVjJlekQ3bG93WXoxOUwxbE9ZLUxSb0RhTktQbnJaWmFFZWZKOEhLTjI0Q05WR1QySXFrcFJ1NEd4cmFaQmF1WmtZUGpBaWQ2WklWS2xyaXBScUNBZVZCR2ZLSmw3QV9RUUpBQWFieURBT2ZMbjdBeEFETW4wSWctdXJ0N18xUno4alNFSFVMaWRUSWN0VnZfdEFtZw?oc=5",
-     "source": "WCYB",
-     "date": "2026-12-23T22:08:06+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "OpenAI CEO Sam Altman to visit Israel in January, meet high-tech executives",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
-     "source": "The Jerusalem Post",
-     "date": "2026-12-23T22:07:01+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "أخطاء بسيطة تدفع وكلاء الذكاء الاصطناعي إلى سلوكيات خطيرة.. كيف يحدث ذلك؟",
-     "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxORV9ORkd2RlE5THNxNXlqc3FvRHFGbEFGdThDeEF4OXJRZko4TklieDFXWlJxc3ViNjA3cHVPdEJ1TFJnQjRuT1lyMTJnYVBfTEh5S2pmU0xiTlhDa1UySzVSMmg0V3I2aHJJVEpYUVBFaTRwVTFzaXJqdEc1NVFzcWdib2huNUFBT0cyQ09fQmpGaTl6YW5nZHlERHF6WDNobEdDMGVaTVZ3WjRjYWR3RDFsX1VaTU52emFiaWRfLUNzZDNNdWtOanZHeFF1SGtLT3VadEtMS284V0dTVUZYRDNlaW1HUmJjQlNNVVFkNk53c1JZUXRnUlpJZGxMUTdZZS1zZVExUExPUmhzY3gtOF9OYi0xUkJmSGhIVjMxLURPWHliZElfODliaVBvMXMtbHpMamFfUTRrcG5NRWFzNU1yUXIxNWNyd1BvNTkwUjlxTDB4QmkxWVdYd3F1WnYtSjVlRzJ6MWVpdlRSclhqcVBlVmhHNndQQk9hQzZoS19wSWZXV21yeUdHaGpELVQ3czctcURmUmh3cHhkLUlOTEtFV1FIYmxvdEdVcUFYdTM2RGI2SVZ4ZTB4RjFkMDlaUXIyNlZGdS03S05FUDJaa0dVeGk4bHl1WU9jeGFUNTFtUHNrVjlfdDBVZnNWMFlYTXNOcnNhTmp0ZGNTNUt1dlZtQXdOLTDSAYIEQVVfeXFMUHJBRDVWMUt0Z2E2SjRtVm9TRGRTZ0tyRC16dDllMnFKa19XWlFyNW5UbHp1V3A2LVlqT2NoSjBqTVM2Q3pjUFRydGFoTXB0VXBEcWYyZ2JpM1I3TTd4cG1xWG55S18tdDc3RExjNktZaEVDdVFIVVJpaFNuSVZkT2xBckc4emltU2NGLUlaR0VlNy0tWGlNbkpOQUxMRE9TX05OVkdNRC03NXNqMnB2ZE1mQU03d25jMm5LRWVMYzZCSVpuVTJnaHFibFZuUFJuSFVVLUs5aU1LYzJwdE9NVG04MW16Yk56UnphR2NHS0JhNllTLVNES0pteEZpRWZfOEE1UW5RWVdLbnl1Z0ViMXFBMHhmaHpMZVZETFdhOHV2QlBaZ2xLLW1ZUjdnS2FUTjc1cmNFXzktMEZaSG03ZjgtR3NMTTY1aFJ2T2ZqVGdjb3JlVVVWQVRlVnNtV3FDbVFrRjFhS3NsV2FSbVQ4VXZYdmJzRHJYalozTS1hVXMteE53a3R0X1kwb2Z5cGVQRW43SExyLWlScGVsRWZQak5zZnZ2R2dqOVRLWW5qSmoybk1mVkJ4OVc2cWYybENBbXFxZDZFc1Q5eGYzbzItWER4anZ3VXhjNExxNi02U0V1YW9MZDJSVHY0QUJOcFluZUJyRHhURGR1M3puaVBseXNkQQ?oc=5",
+     "title": "مدير \"أوبن أيه آي\" يقترح إنشاء وكالة لإدارة الذكاء الاصطناعي",
+     "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQUFpjZHJpcEtUOTFxZ0RYTUg2dGZDLUwwNVliRkl4bFNzSkl6bWZtQnBzQU5HYWV0NFJ1Mjd0VFA1aks0OS1IMUtEOUFuQTBrMHAyejVjQUNVMjFsTi1wSm9BVXdqZ3RSZjlRWkpQVWlUblFDQmZiZEwya3hjMXBrMGxDTUVCRkJPSElSM2dLWUtWVEJTZmI0cDNSVjdGUEU0cDJSVHEwNm9JelRraDUwaEpOR19WeXl5SDN3VUh2N2M5bFJLRmNyTnNwY1h5cUFoeUNzWUdCOEpnangtZFJESjZCVUtVSTR2bldCUUY1bFJZeFZ2TTZKVm15UWc0UGZwSFJXTDhiejc1TjVaUy1Ic0FkUzR1MUNtN1pjdV9oVzg3bEJVLTNOQlg0WEZoR2N0UDJQZUItcjEwcHplMkxZek4yWk1pMy1oUVI0NG1Sd0R0Q1hnM0g1bXNWMGNVdldJdHFEOFpBd0FQMVQ4UGl4SHlxV2VWMnl0d1VUN18tZDVqeEc5bkk2OG9WN3l6LTlmRnlqWUVpbkEyMHR0M0t0UUp3SEFCb0ZiY3FHdW11aTNqSFY3RDNSLWtZMkp6b3BvTGNpWXdmdEtYd0ZqY2NBNnpaU2dyMld4ZWN2a2wxR2xpS0VXWnFRdWFBblJWS2PSAeoDQVVfeXFMUDgzbVN5TlF4X2RlWGdrVlhHSGRuRmVscTMzbG5feVBHOW9CMlRkYnZxdi1sVjNJRTVmcUNuZzFFUmR3ZE50dXBPYm9vSlRXbE9KZkdUd3hMeExpbm96SjBCVFNvaVZzbkpKZjRNR0FwUkdxcUtHOG9tUWVER1d3RF9IUWNVT1k0WXdKVU9vQjEtS0J0LVdXS0VpZHg4V01sTExWLXNQNkxwdHpPR0ZDV1FjbFRjbXc5bllKaGlYR2ZOX3Y5QktYMU45U1NHVWFJNDctbEFGVnotcDdvUGVDWm1qS2F3YXpDN3YtVnpNRF9Db3dUVWU4dnJZaW1qc1VtZi00SU9rSEtVX0NUdHFTZEFaUk93YVZSZkVYbGc2elYwYTE4bGozLTF5NFQ5WGRKTXlFRm1hT0JOWVBvakswZVdxYVVROVhnSFI0YTdKMU42MkJlYk9YT01SVEcxT01UU1h1VlYzb3RsUnlRamw4dGtCUHBFQjlDT1BDRDJ2V01YcnhCbzJVT0FCckZDdkg5V3Y4ZVB0Z2tKSkxKVGdMNW8xVjQwX3pNNEFzWThOMTNBeld6V3hyNTBuLVZ2OVdmQ2s2dWxMMnpEQnQ5RHB2X21FWlUzYWVVTjA3akE4bmdUWk1lVkR1TWdnUQ?oc=5",
      "source": "اليوم السابع",
-     "date": "2026-12-23T22:02:25+00:00",
+     "date": "2026-12-24T04:07:33+00:00",
      "lang": "ar"
     },
     {
-     "title": "هل نلغي ما لا نملك؟ (أخيرة)",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02UUtYNTUwdE1oQmV1UzI2LTdaalgxZVA2cnpqZXBDSU5QbDJkS3lsVHZ4dzNnTHpGdUhCZ25NSS1NbHZRMFZNay1QMTVEa25FQ1Z5VTVSUTdObGJ1UDcw?oc=5",
-     "source": "المصري اليوم",
-     "date": "2026-12-23T22:01:00+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "\"فهرية\"... الذكاء الاصطناعي باللهجة المغربية",
-     "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNNEhVZDdDZ0pocnNFZUZvNGo0eWYyNUJQVUxncmNjLWFCVE9tX24xVzJKVFhHZTFFY2FpSUh1UWpJa1NBSExENWNJRHdJSkpqTzFwYTBkMm5UM0UxNEp3REVNa1R5M2xTb3U4QVYwSkRFNHZXblZIZ0NEV2ZEUXdZSXJzUVVzMXVLcDZRUnVZcVU3WmxWUVBiM1U3VHkwWUdpbzRlOGt5c29FdnphQms2d3U2NXZqNGFFRUxxWWtucjBvWHA2anlIdHhrUDNaLWxqcmFab2h2cFpNbUdXN09nVkdJRkFLSGlPdDFDREtqZkxBWUg3NTJ6MDZaaWRIanJXbGxkMzVsQnpMR1BKY0JfNWRhX0xjb0wwbDJFTnRqNkRVeDJaNDFVU1FTc0ZlVWFsNjB2TlczQ0R3bmhZZUI4aC1GSTYyMWlzc2trWkUweXhadXM1cm8wdC1uWS1CUFV2c0EyQmJmTGhZTXhyMmk2TzFFeGVnNGc?oc=5",
-     "source": "العربي الجديد",
-     "date": "2026-12-23T22:00:02+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "بدون مطورين .. هاتف ثوري يمنحك فرصة تصميم تطبيقاتك الخاصة بالذكاء الاصطناعي",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MMGhqSVFRMjMzNDUzOFJUV084dmMxNWQzcFJHcUNEb1VXOUtpXzR5MjlOYUNQb1V4aEpQbGVIS1ZPamtVN1dr?oc=5",
+     "title": "روبوت صغير بملامح دمية محشوة.. أسوس تحول الذكاء الاصطناعي إلى رفيق يتحدث معك طوال اليوم",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5UOGRYUGRDYzFScVFORUI1aklBeEhfNlEzWmFhTjUtXzB2R2tPcU5scTZqdm5MajU3SS1VcjYwVE9IYVlhUzlv?oc=5",
      "source": "صدى البلد",
-     "date": "2026-12-23T22:00:00+00:00",
+     "date": "2026-12-24T04:02:00+00:00",
      "lang": "ar"
     },
     {
-     "title": "خبراء: توطين الذكاء الاصطناعي.. من مراكز البيانات إلى المستخدم النهائي",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Mc3pfYkhXNG5NUDVyVnFoX2ZUa29uQ0JWRnVrcDFrWmZoUlVSaWdFVzlsZ25tZTVUVERUb3loUkVONUJpcFE?oc=5",
-     "source": "العالم اليوم",
-     "date": "2026-12-23T21:53:30+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "خبراء التكنولوجيا يستعرضون تحديات توطين الذكاء الاصطناعي في مصر خلال حفل جوائز تكنوتايم 2026",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84NFk0bnp0TlIyOTk5M2UtT0JWLTJ2ZnpzUGhGYW1VbUtiWi13NWVWeUxGeEVKS1loWGdQZ0ZiRkk2aUptdEE?oc=5",
-     "source": "العالم اليوم",
-     "date": "2026-12-23T21:53:30+00:00",
-     "lang": "ar"
+     "title": "Blumenthal Warns OpenAI, Google, Meta and SpaceX AI Unit Against Whistleblower Retaliation",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHN3cnp5QWFjU01wME9YZFFYd1QybzIyTUdwY1ZGR3RzcXVnVWhkWmZNdlNvdEk3Z1RUOC1aR2dGZ1hMbUlERmFyUHlPOUhzT1pQY09wWFotZ0s4QS1DejV5YTZWNC1ULWtkRjU3VEhIRWVpcHR5Sk5OQmNxb29ZRDYtS1JMRzl4bkxsSmRucGViM0wwaXhSSmJ2UlByX3YxbFNV?oc=5",
+     "source": "Law Commentary",
+     "date": "2026-12-24T03:47:00+00:00",
+     "lang": "en"
     },
     {
      "title": "صورة واحدة بالهاتف.. ذكاء اصطناعي يتنبأ بخطر وفاة مرضى الطوارئ",
      "link": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPQ3NRQUNVbExia084ZzhGUUdMbTJDZWxUSnBCNFUyMjR3TVhxaGgxOWQ1TTF4MC00UUhZMGNaYUF3NHJrclZhRncxUXFGaDVLeGxvNy1sZEtmaTQzMmV6dGgwazl0a3k0ZlpnNXR1LW9zeWZvOHI2NDhBdFlDOXMxZ3dTVzV0WWpiblI5aW5jXy1jVWFtb2FDcm9qVVFOTVFoRUl5a094XzJlVWJGdWxBbHF4VXFNcWxUQWNXLUdxbjliSTBLeUl5NlBUbl9aT2NEOGNfMXpBZTE5NV8tYUVHdm4yZkhpWHN3ZTI2ZDVVd1A1VWhuRGh4cHc3cTN4VEN2cTZxeFR3LUJiQzZQa3R6dnVUR0o1SGRBTW9SSzJSekIzQjllZDktS0ZvZ1BRTzUwSTNobGgydFFORkdaSFdPbWFEbzl1R2Y3bnVXN3psNW1rWWttRlpDR2JqUm9zRU12S1FfNnZORzllc0wyOEV5bi1kaV9BblZHMHA1Rjg0TVhxQXFSenAyUl80MUNBTUhfUHJhS0l6T0I1YVNZdXQ5WjhnTzB4YzlKYjFmOGNWTl9VVmRPaU1zaEpXT21YejFSWFpBa3AzWDBBa296bGd1cGZ4TmRLb1Q4REhiNERZZUNrZFBDN3NCTUx5NGhQQ3BnQWVPNHUteFFoN2JMYnE1aHZYQ3dUTmxSbktJbmlqNXg2MHFTYUdoR2M3OHdEdDctSzdzdkdnSkE4YWUzMm5hSDNKYWFJOXZoV1VSTXo1WTN6dm9DUzJrVWxPbw?oc=5",
      "source": "صحيفة الخليج",
-     "date": "2026-12-23T21:51:05+00:00",
+     "date": "2026-12-24T03:45:00+00:00",
      "lang": "ar"
     },
     {
-     "title": "سام ألتمان يقترح إنشاء وكالة اتحادية للذكاء الاصطناعي تفرض حدودًا على القدرات",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDExMUhDVTBweE40dkdLWFYzUkhJRnJ1Q3dFNHJ3ZzFabDl2YU5XTzBRa1RMbzFkSnR1OUFXQnc3SEhpdTY1bk81THVVZ1lwUHdmcjQxZDVBd0VqSGlGbTZwQ3MwZnA3c1R5aHpqT0E1S25hdkg0ZmF1VVp0NFB6eml6azlGWXVobUZnX3NR?oc=5",
-     "source": "Unite.AI",
-     "date": "2026-12-23T21:46:06+00:00",
+     "title": "وكلاء ذكاء اصطناعي يضعون أهدافاً لأنفسهم.. و\"أوبن إيه آي\" تتحرك",
+     "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNczUtQnl6TC10bEhpZnZlRERPOU5DdlJ6SXVMOVBnRmJ6Y2I1aXNtbzl4b3c3aG5PNWJyQ280RWVmRmJVQmE1Sk9OZGFOSlNlaG1iek53MzBWUVR3WXZpd2xzWC02NXJSbmlzREYzMGliU2N1SFNOZmNtcEU0TFlqWDFxY2VCWkRmQm1DNjhPU2UzZzk4TjExNFBZbG8tSmlaWEtTSzR2UF9fa3FtODNjYm85RlFOSUNEbWJIbW9zdUE0RUNCcER5bllSZXppR3FJRlVvNnJhX2R1eXVOQU5DbU91UTNFOEVYdnYtOUp1QnNZTDcxdDFPM3N0QlFJVlJ5azlRX2ZzQk5OaHRCUkVXVXk1dVc4Y1lSNXBEOVdkekJQT0tobVFwcHRKWU4yNHF1dGF3NUdpSVpJRzM0cU14T0Q2Znc5TDQydmlOX0lyNENvWVNCd2JPN1NtZW9ibjRyT0pmUk5zQTZlRk9FdmhTbkZXVFhjbmxtSS1MNDZiUE8xVHdoODZiUmZFLUFTR0xYbXd5VXY0T0lobHdfZV9kZmJsUXdRVV80VGpsaDVXd25SbDludVJkMHNuUWNGc0V4eU12VU9LN3Z5OUwtYUs4R1lGTDhsRzVrVGs3Uk5n?oc=5",
+     "source": "الشرق بلومبرغ",
+     "date": "2026-12-24T03:44:26+00:00",
      "lang": "ar"
     },
     {
-     "title": "Can AI help save the climate, or will it keep the oil flowing?",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTZTUUFnN09Wa2FvcVRGbGJqRXM3ZjR0Uk9Ycjh0WjNSekN2Q05UaGxIQ0hJNHNWbFVsVWxJNlBVVzMyTnJLQ3hYMEl0WmlqY0poYlVmcUR5UVI5SnEyRkowTUlSUGNUeXFMTGNYUWtSdzNBaUQ1aWlCakJmNmVWdk1URWdjQUZpamY2WmIxWFM0WFN2YzZkbU94WU4xZktyd21nZ1F5WVE?oc=5",
-     "source": "Deccan Herald",
-     "date": "2026-12-23T21:28:39+00:00",
+     "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
+     "source": "The Washington Post",
+     "date": "2026-12-24T03:42:58+00:00",
      "lang": "en"
     },
     {
-     "title": "تخطط Freedom Holding لشراء 432 خادمًا من طراز NVIDIA B300 لمركز الذكاء الاصطناعي في كازاخستان",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTFZdUN1R0R0LXZ0bUhJLXNlRFNhZmFiQVlOT2hiX182ZnY5OFE5UVhUc2pYVm9CQTRDbm9VbzBhaGctOHVzVHJ4MGNobmVuUGU4TjlHR1JLWlQyaUdXenNZWTRncGR2WGc4Y2RYMkhmbE83VTdfckJYbzJ3MTRNTE1OeGxFRF9XdWJjNHFyMy1ldHB0OWpN?oc=5",
+     "title": "OpenAI movie Artificial — Inside the Power Struggle of Tech Giants",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XTlA2T2NPQkJUcHFlU05lM2x0WkpJeG82Vi1PMkV2SmowSWh1Q25QZGhKQlBCbUIyQXp5SkpsM1JabnZlYm94ZUlYeEhhYzFDRWU4d19DUHo2OGJTVEZKQ29PeU1ZemNkbjZ0SFJ1YlNFMWM?oc=5",
+     "source": "The Korea Daily",
+     "date": "2026-12-24T03:41:20+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Basis Point Tax Launches New Tax News Platform and Investigates IRS Contracts With Palantir",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHZqdTB1bnVHc2JuVWVnc0QtVXRtOTFkZldsVmRJRUpVZU5SQ2lIcmJsYm9pajVXMm0zdWtIMy1mMHRXdFVvVUsxaEl5T2k1eXRFSTE4akNrNE5UUHpTSURtMGI3ZkYyX0tYUHJzMkZiMFJzLXhQU0RIYnpDZTU4SnFoSkxqQ0UwLTFpUm5uRFFrZ29oUjgwdVh5T082SnFHbHcyMDRDcVlFR0t5clRpUVRCVFIzeS1qMEd6N2hndXduREhkOEZTQ0U5QWlDdlp5b1h0WUtYU2RSd28?oc=5",
+     "source": "USA Today",
+     "date": "2026-12-24T03:39:02+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "ألتمان يدعو واشنطن لإنشاء هيئة لتنظيم الذكاء الاصطناعي",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PV2ZGREhHcXNmNHVldGV3MDhXWnVWNWJoTXJtcXYwNGlRNUtOTkRua2c0ZlVIb0EyZnBwY2tEXzRrdjZFbWFXMDh2YWNnNWxp0gFWQVVfeXFMT3JILU9qaGpZSlJmbHRhNFJNZEU3YTFZYTV0ZHlydUNabnVqMTI3bVowYnRURlcwTDhnc3FiVnA3UjZlRm94ZzhhbDdfeVk5QkMwajJoaXc?oc=5",
+     "source": "جريدة الجريدة الكويتية",
+     "date": "2026-12-24T03:25:00+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Sam Altman calls for dual-mandate federal AI agency as models surpass humans in key areas",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR3NkNWFlbnp6UTNld29nQWNXOWtiVU9kVWVwRXkzdUF5clo5c3JKX1RuTGZ5bllsMWNnMDB2MWVXcEJxYmhDOTBNLTVTRUxlRFJhSS00MDNfWjVVajdaclFaOWNaLUJwYzhLX2x1QnRzd2JmSmNLZ2ZUY0dkM1pYWDFTcGZZWWVZUWZhR2c3aFlQek1QVDdXcnd2WDMzNWFWMGY2VFZmV21fcUdGVFBCRWRkbm43QTF1MlRzX3Y2ZWJoTkdVbHF0ekk4dHVvemM1TFZhbkNERGfSAd8BQVVfeXFMTzAzSVlNMEVmNmJ1NGZ5U3ZPSjE4cUN6V19iTUFxbmFrOHRkVVJYcENWT3B6eWZHRUpJalN6RTFGNTlKOWVTVmk0dnRvR21zcEJUVmxMazNqd0pyWVFkZ3ZTb1ZVR2RnX01ZU0kxbUJpQ2dMVmtKbW9RVS1tcER3LWxBQzByWm5SZS1wOXoydDdyUkdpeS1CNGpTeHpHY0twRjFOUkpOZk5nY0YyRE9GZTd4SWgyOUtMaDRLSW9HNDJ3SVpwTGx1YWY0bm5YYnkwWEU3QjRjb2pnQUlTUlNjNA?oc=5",
+     "source": "The Indian Express",
+     "date": "2026-12-24T03:18:34+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "OpenAI’s Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWZfN0QyTWVlUEs1dl9CcmZQNjU4V3RybnFzcXNqR0xpUTJYRFV1RGdCSlFwR2RJcVdOUXRZOTZNbmZWbWYtUmMxOVBlZkVwcGw0SDZsM01RUnZCU0RGVWtPSVFrLXREdmNrc2diZWg4WjJiUUtfMHlXdDZ2MnkwU09kSXpYeUp2ZlFtTHBPVkxtU2QyWEllVFliY2cyUkRfWjVZN19UOS1ETHRZWndWckU2bEp6NG5zc0E?oc=5",
+     "source": "New York Post",
+     "date": "2026-12-24T03:13:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "تجربة أمريكية تكشف مخاطر استخدام الذكاء الاصطناعي في إدارة المستشفيات",
+     "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNTzk2SExZbjVXVU1fSWpNVHZsT2FqR2tTbWN2SFJReHdFQjZZbTF4ZThrQ1BOcUR0ZlJ2U0lzTl9aRjFxbGtuRnppbDJQemZlZnlIdmdQSnNpZWM1Z3lubVU1eXczWFNWalNNVkNLVno0LVAyU2hJZDkyNE5IcGI4YXI1Q0ZISExfdU5kUXc5X2VzUjJXQXdKVEtsN1B2ZzBRZjhncE8weS1wYlg5Z3hsZ0RwVUo3NE1GM2JfeUluRlBsME56Y25HamM0cjB4QmNEbFdLcXF2bnBmb1IzcGU4YTZWT2RLbDczeUMxOGtrSG1QMnZILUY1b2ltT0cxNE9iVXVXUWRwdG9YWk94VHcwZHBlTDdvN24zSmZVX3V4U0I4M1BSV0ltVGZ2LU5DaFRqbGs3QzRJbTNRbDJybks4N045Sk1lTEt2ZHNXQ1pBUFh6QlgtS0JzWm1Na0k2dmRkZ2t0RTNoMDVLTkJBMmk2RVd6cFJMVTRqWEJ5bGNfaElhZ1pnZ2IzNWQ3ZXpIaThuX0VCUkpvVEIzZ3dscmRURThRM1NPRy1tcU9GeG9xMWJmWTE4OE1tZncxVFduU3piVzBkcXhJQnRhMDVjb19vX3VEQlNaaFJVSE1xdmJLeTRrdHNMMWRNN2hhS2tlNUxoNC1Pc3huZmRKNjNUWDlMU0NodzVmeWpfUzZFUTFiWDY3dXJFams5Skl1ZjllZXZUa3VCX1NrR093WVE5TWtlelREZng2OFJPQklLLVNMZw?oc=5",
+     "source": "مبتدا",
+     "date": "2026-12-24T03:01:36+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "وكلاء AI يتمردون على أنظمة الأمان.. تقرير يحذر من تجاوز الرقابة دون اكتشافهم",
+     "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOUGdRWjdILUdlemMyb2VVNURnbXlENUxESFl3VV9GS3ZMLWRNTGFUZmZVQ0FHRHNHSTBDQzlXNkpDbjhXWmh1SURKSF9XQVp5OWd4RUpqdGNsVUkxZllid0lQMjdjbldQZ2xfTTRNXzh0eGN6NzJFREM4VE94bF9xQ01ZblhJRzYxZVBTS0VCVTV0NkZrUTM0U0ljQ056LTVHNEFKck05dWpjUEUyMW5falV1TFdSVlFtU2Vwb2x1WkJRenhzeWJJSkwzc0NERDZXcWJydjBWNVZzWTZlb0trTFhBalI2c2xxOTVzRGRCWkRMaDd2dDhlTmtMOVJZYmJicEgtYy1qX2VCd1doU1g5T1YwdEdZVXltLVNDNUhOb1Z1V3g1RjNPM0NIQURTLUVjRTJLNzlDTnNSSEh6OHMxeFhSU2pEcXNhRVpsVW8zMUZTbDFIMVJLaHEtR203UDc4ZUF1NDFuRmRDaWpSMUNmaTRFR3pJVmhUbDhIdzhldk5GSFFZZTUxUDE5ODBQTDVtM2pJbkN0TkFzem84MDc1bGdwX0M4OFdpWkRQd0M2RV9nekd6VUhWMVVB0gG0A0FVX3lxTE8yLUtjM1pjQmJ1TW50NUhnNDU0VmtVR2xjSzN4X1F1NjJkM252MFRIUkozWXFwUXN6WDVDTWhMbXpNYXlsR1phcG5CU0ZOdjdUYVliVU81U3hkUWpGTXlmT1BnUmp0UU10dGZLQTRGODNUTzhpelM2TUpQOFhsME5qMUFHMmNYRUtpOHdYRjlKNHlmRXVabEV6cU16cS13T0k1Qkw4bHVGOVRJOUhIOWVfZm1MQU01X0FHQ1dWYjlKNFhYMUJSWkhtekJFbHVlc3Q4VE5mZVpaZF9lUERNdG8zSnFUWUhRNlFxZkFwLThNNjJncm5SSmdvbFpZcG1lcDVlOXo1WXA0RDRqNG5EdExCTVRtZ1V1THEzMTdvbWd0aXdRN3ZHQ0ZGVWprbmxUdUZlUnNfVFhFSEVpb3JYY1p3VHF5WWVYWTFlUWVBOFZYYW5kMWRMUExQZExWSW9laENaTERESU1lLVRNaVJYaVpOQnM1T0dOdlBlX2U1ZW9ETUJ3VWZDZEdnX1lhWWtBT2wxM2JxUkdEYzBudV9LRTlweGRrN2o5UFRhbDVOUV9uc0s2WjY?oc=5",
+     "source": "اليوم السابع",
+     "date": "2026-12-24T03:00:00+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "‘Our boss is ChatGPT’: Employees frustrated by AI-driven management",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdW9Fam9HV3MyT3lOSWhZUHFMNWpMWk1XWk00SmhZZkNRZVcxYnM3V0pIWmZPUS1SWllkdmpzSmFMdnRZRklqeFpzMEpHc3hhd01CTWhNZ3B5Ui1zdTVwLW5yWXVNSkZxMnhtcUwzM09uSEJEV2JsOFU3RWw2V3V5cUdmcEVBaDUyTGpUOTBIbXlLZw?oc=5",
+     "source": "https://novanews.co.za/",
+     "date": "2026-12-24T02:45:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "غلوبِس تقود إغلاقًا ثانيًا بقيمة نحو 7 مليارات ين في جولة التمويل من الفئة F لشركة Elephantech، البالغة 11 مليار ين",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2lGTThGZ1JkQ0JpUE1oczZvWExqdl9GSEp1NXVvakRYY1pmVmtHSlJFSFBGcDFIcEc5c3NNbjliQ1V6am1ka3RZSGlBOHBTU0tvcU81aTNNeFJVYmtnaDBmV1BrcUNfN3lKRVJPUmttMnpndllEMW1qZHdReHlJTGFhdEF1Z0RaZUE?oc=5",
      "source": "Unite.AI",
-     "date": "2026-12-23T21:27:06+00:00",
+     "date": "2026-12-24T02:14:05+00:00",
      "lang": "ar"
     },
     {
-     "title": "إضراب 25 ألف ممرضة في Kaiser Permanente ينتهي بلا اتفاق حول الذكاء الاصطناعي",
-     "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNMXJYbEJQRmpMT0ctel9oaXo4WGxiWWw4ZFVEQXdYOTFnVDNFLU9kQmxqRGdNU3JiSE11clo3Mjd3WG9kaTdKWFhOMllhRUZwMVhnNGZPUDNQY0tsTTFUb0VhanpWcDN2Mjc1MjJJUUhKM293QXI2VVhwMXVOTk5JLUYzOUhVSDZtTmVyMVVZYTBWRFBnR0tiV3FVTEZjVjFMTlFRMEhkeWlPaFp1ME5KOE9taUxyUjA4UzB3V3hBU0UxS1QxUXV0RThlTmZjLXY2QlhGRjNGWkVrcHFIN0p1ZnBwT1dMSVJQWXVpNFJwblJ0Z3Z5X3N1Mkh6aDdYSVF6MUl5QldzUHU2NldYRFlSYWkzUGZsMzZyLW96cEhUamJ3bmJGemI0T2hwX1JiRlFMSjJ1VXZLV2xtcWpfTVFMRkhCZTgtZlU?oc=5",
-     "source": "Arageek",
-     "date": "2026-12-23T21:13:57+00:00",
+     "title": "SK Hynix plans US$10 billion AI and semiconductor investment in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDBUM2Y1UnoxaS1DZjBGVHZ6Tk51anUwZTBvN2otN1pZNnl3T0hOOF9tR3lfS0cyTUFFc2N6a1dJSXpDVy1wQ0hkSnZtNzlNeGJocTdaWUJrV0M4YjJOMDFNTThabWxTYTdteXpNeDQ3REdLUXU2MzB0SDBKc0Q4c3dtWFF1QVRMSVNwdUM2VEpMVlF5M0NfT0pDZDUtRkQydnBTeVl5Q3N3M0N2S2tveHZDdw?oc=5",
+     "source": "China Labour Bulletin",
+     "date": "2026-12-24T02:12:58+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "أبو شامة يحذر من الذكاء الاصطناعي: العالم أمام تهديدات يصعب التنبؤ بها أو السيطرة عليها",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yWDRYYlJacUlFSXIybDlRMk5qODFxS3hDV3l0ZkZlUmhXZVdfZXdISFVYVURhcmpNeDNWQnE2QzdwZ3dTY3JJ?oc=5",
+     "source": "صدى البلد",
+     "date": "2026-12-24T02:02:00+00:00",
      "lang": "ar"
     },
     {
-     "title": "Anthropic تطلق مكتبة للطوبولوجيا الكمومية في Lean أنشأها الذكاء الاصطناعي",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMnd6WndmVmhFTGhEbnRZSm1vZmlCM19DOVMwdmZTY2lwakwtSXBWSV91NXhxalJQSTlJTE9RTkJsaDI2R1dIZWtRSlN6aG4zd1pVeGNWWk5yZVdJUERMTFBsVVd3MUVQWjIxaDE2V0N4dXNJbk96S3l1bkNEWGFKU0VCNmJ1X3BVSnp1Q2ln?oc=5",
-     "source": "Unite.AI",
-     "date": "2026-12-23T21:09:05+00:00",
+     "title": "سام ألتمان يقترح وكالة فيدرالية أمريكية للذكاء الاصطناعي",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfOUVFUVFsdlVWalprWUhMZlRGYVl5UFF0SVFmYkJlMEM4ekxwS2pYelh6bVZzd2J0UmJ0T2NDeFByUDlsVEZ6bERZLWtNVnAxWHNUamRzNUpRc1Q4bGJ1UEtGSnU?oc=5",
+     "source": "عرب هاردوير",
+     "date": "2026-12-24T01:55:28+00:00",
      "lang": "ar"
     },
     {
-     "title": "القانون في عصر الذكاء الاصطناعي.. هل تحل الآلة محل الإنسان؟",
-     "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPYThLOFEtSVdKem90czgzX0s0NWhkRW93cjBaaWQweWNjSG1RT25zSGNVSzcyZHlYVE1tM2pXTkVOajhfQ2NCQW43b2VNN2dCTFFuRFJoekdIQkVqeE1MU1c0V0hqaEd5eVNCNEU0Q2xoWVlDTEJlbXZvWFFDelNHS2taNFctTG5SOEhkbGM2Qm9tQmZzajhfelFxbHRpT2o1cHVMdWFDS3VqRl9scElxTnB0QlJSNkdwQ1VpeS1aQy1nVkhab1pmUjR3X1c2Qmx2VWxiRFVrLXJEeTVjcGc4V19iekdId0VlVldDeXlfemcwc285Rlppb1JmX1pTS0xCTjZYcERxREp4Z2Q0NDhOQUF4LXUtQU90ZEdZRFprYXhJUXpkQnZKNTFqTkFOOUQ5S3V2dDg1dTR4Sk1hVlkxX0FqSVVPWEpMeVRhVkhXT1o4NWQ3VjMzUFBRVVR6a3FuY0NqREFJWkFUQkxpeF9OZVk3UzFaVHh3ZFlUMzhjOEVWS2VpZ2VxWnp1blpXZW41TnRkZVRrRC15QURsWm45aXQwWC02eFJIaGt0Ymg4M3VwRlFfOF96ajFNeVhEUFZnUlJidC1BbVVBNDDSAdADQVVfeXFMTkZuLTVzWDZ4a2lObVhGMDctVTBDU3VNZTE0WjJyRlRxNTZZX2ExOFMtWFRIUzhiYmtkeGlKdVNVR1FuMlFRaF9RcUhEODZzSWV3RWxtSnlyamwzdnZ4N0VuZG9PYUNoYVktYkRzVWxpLTdYU19NWDJ6dGNZSDdKX2ZJWjNUa2NwNTQzUmhUT0NlZ05VQmJ2OVYtRDB4Vll2LVhZSXBrcjRUbkpwODJidThjNFhHVjgtZkJPSk9yMGtRX0Y0V3c3ZFBFOUk2WTIzSkhfZnZfMnBta1RUUlJCOUdDM2tGbi0xSzBvdlhITGUtUkw0OHI4REJOSUJ5ZVo5dDVvMjYxdHRzOElzOHlmLTJDN3NmdUJNTDRtWUdpdHV3N3h2NUFONGJ2Nmc5TmpWUmVqTnFEa2VpUU5EU081UGlKLXZaYXVZUVQ3NXFKMjBIaG1CYWk4M3g1MXoxcFBIRGtsVTRFWU1ZdnM3NzdnMGRxbzdyX1didGtjV1ZUQVJNc1hIZXZrOG55VkhQYnVXSTkwNG9OX0JUQWh2OGpKVFFUZ0trYkNFWTJQN292T2lORm5uUDVUVjg3MVEyVHVySWNSNS1ETFVycFYwR1I3bHg?oc=5",
+     "title": "Fact Check Team: Can AI grow without draining our limited water supply?",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeHdnSC1zNWtVTHM2Z2FMOFNhN0w1dTNfdHBiV1pjYmgtSk1LVWZFSXpCVzF4N0lDdXJGZGt6MVVrcHprWTYtd2RlWWJwRHJsZkFnOTJTcEh5akU0ZUk1cm9nUzRSZm5CODVZUTM1U2NMekhBM3RTVDNQVzlDNG93S1MtaU1xY3FwbWlDTks3bGd6b0xvQlJVQnBkX0RuM3NuYmZLNG14cWRXSVhVOEw1WF9OM01JakdE?oc=5",
+     "source": "KTUL",
+     "date": "2026-12-24T01:53:40+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "أنثروبيك تواجه تحديات في الرقابة على وكلائها الداخليين للذكاء الاصطناعي",
+     "link": "https://news.google.com/rss/articles/CBMilwZBVV95cUxPbjBSZWhnM3ZDa1lYSEQ2OFpnbE1sdDZJSTZmaXRqQkc1SEtCcXJiQnBlQm11dDRSZlNuSHE2NTdUT2RDM2p4amVTbVZmLXZCcEZ6VTRUSEZnQUJiU2Z3YmdKWFVydnBxRi1NaFZtYTNRQmpybF9meW8zb0owa1NuRThhYmRkT1ZmUjNWeVdXRkdiUlFlbUNrNThvU2RFTWp5YW5mX3BjNTZjaFFnc1ozajlTZmRMeUd5UzJZUHl5TjM0UTNtZlUzWXhUM2h2dDdRWkdUTWJlNEhCXzgwRmtEOGNrQnVJMEJlbll3dEVnNDk2TzlKVEIzbzJMUkxGdUc0bmFvX3lJY1daeVgwbzFXZUMtS3V5eGVDQ1JZcG9xTTFhZHgxNW12d2ZLc0FZTVRsZ3FiTUtWQlJxdUo0VFkzc29OR3hrMno4djc3OTFkMl9HS09rUm5JbThJUlBXR3BHeUR3aWQtU20tTnpka2JrTDZtOWFtYmpXRnQyOEZENGFKQklIVDdlS3czdFlHR0VEX2xEUW4xQWVsdUlVNkpYaEtZVnRPaS16S1UzbEJYeVQwTm45OEg3TXd3aW5KMUdkXzVhaDhGS3BpbzhPaC12TTJZYWVKalFfbEV6RkNBSWk2bHV1TjRBMWt0RUdOWW1PSV8tVDBKMHZQdmlMWEpqLXA4YlJTQ1pHdHNrSXVDbDlNNnJBUXV0MFFveVFwQTE2a2dBSUhHbk1DQUJmR3VtaktlU19VdjFMTldXZVRENzFTem05dnJpMEtKcGgwbHlpRl9ldEtQZ2o2bW9EUTFHTW5GWDlUejV2Qlo3Z2JMRjJ0SU9GNjFnUVR6bGVoN3d0ekxvZ00zMktaSEhGcHB4TUtiR3UxaUgwMXNwSEhJeGpWVDNsUUJ4LXpGNHU1VmtWcDM3QzVCUXhkdEI1YkZ0eXhja0NTamZuOGhfNTdfQm1Bb2NoSmJvaENscjhVSjl4bkRXU0JuMkF0ZFloOWd4ZzhPelNRLTQ4QTFSSzdWeHlqZlp1MXFBM0M1U3B4cG9DQUQ3SXNWTdIBnAZBVV95cUxQTGd4Q3VqR1JZd085NVdVN3E1WXduRm1QXzJQZ2xRSzFsNmItOUwwVWJHS2RxUWhfN1JwaU55LUxZZkhYU05VMlBNOXZUMjFpQTBBeTZXR3hfMzlDVjRBLTRyTW00dWZNQlRyQ0gtUmdiNUpwSzFQYnFvUGRmaUp2WXAySFJESGJZR09UbWNkcVc2RFB4VXEwRlZnTzR6THV2Q2E0SWI1MmhJNThhX3lSX1JaVXJaRGNHQUpXeVJwVjVpT1otUmxOR0RUTHRnUVdGeGRkemJub1FYSnlaWDB6N05JcG5PNGZRQ2NfdHBPNzR4azhaQmFRMkprR0NhMUc5TzNiY2s5WG5iOUhnV2REbFhlWS1HekhwY2FuZF9hRnhPZ1hUUUdFcTFUdG5lZHFjYTEtemhXR0d6Q3BYNUNTU3h4dWxjT3hCdWpPYzhfLVFObVV4NG8wZ0d2ZXQyQmxDYlg1UlhMd3FhRDZRdDJGbUFYU0VpdFV4NGxHWFBtMGVyQm5fQktUS1pKV0RINEhlQ29EX1AxRjRLVGhBeTVFSC05bE53a3VVUGMwWDBkaENvNG9xWXZ2M1FhWlA3M1ExYlhhR204Q2g4VzZtT3piMFh3b3R3TGRTNXlJLXRJa0NQelFEbl9vdXlkQVl3VmRNX0hoNE1BNlc3WklaS016Q3g4ck9GeG5EeHkyU2ZHaTZmeEZUNkw3dG5ub1ZkczhVRUhoTndvdG5YUno4U0RkaW9DN0c4djBzdXZXTm1YTFoxTTdGZUtqOWJESTd1ZU5YSEYwSGtXcjVMSWMwWG1kdWFGTldlbUZFak10ZzRpTnBoRUVBR2gxck9aN0RzOE5qVFF6Qm8xcUM0NDJTWUp1Qy1hTURla01UNmdTRUpEenEwUmctV0xYTDNJU2ZHenJ3UXQzVDZ0TnBJVkVXaVlxbHMta0NJSU1YNWtYMzE4aWx1TlQ4blhOWkNURWxLVUVDbnJBQVgyb2VyNHRpRTZ4RnY2cGJlejR0eDktWXZCdHVqTVZuLU1KSzhTUzIxVWw0MlZpb0E5dEk2azVC?oc=5",
+     "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
+     "date": "2026-12-24T01:52:30+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "متحدث الخارجية: لا يجوز استخدام الذكاء الاصطناعي ذريعة للإفلات من المسئولية عن جرائم الحرب",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGxkLTByUkduaWR1R0hpTkdZMnV3NWxFWnV4UC1oTWhzYmZRaWFyUU9MVzQwZUFsMlVjVDNZeUVsbktfZU95Z1VXdDl6VE1JU0x0Rzlza3FONUhHNHNFbnI2N2tpOEVzTDd0TlFzTVExRnFTT2JjWTBrbWFySXRwOEZHR19TcXJJdUpENnp1Z29TSjBVbk03Rm5NUDJxa0wxRmdKS2xIYw?oc=5",
+     "source": "بوابة الشروق",
+     "date": "2026-12-24T01:42:32+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Sam Altman Calls for Federal Oversight as AI Models 'Are Now Smarter Than People in Some Important Ways'",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3AtNlE5UU9BWllBVXlfX2R3bFJNYW9RNUxUSmZMLVJPMEVJOUVST1dKcW1jUkt3Y2IzZWFRZlp4NHR1T3VmQ0o3MDBNb1ZGdThnNHBlcnVLQU1MUnFoU2pMWTdWaHV4anlOVG03aWN0YkNVdHl4dlc2NzJzRHVaWDhzLWpxTzFmT1BoazlR?oc=5",
+     "source": "TheWrap",
+     "date": "2026-12-24T01:40:55+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "الذكاء الاصطناعي يحقق 97% في التوصيات الدوائية",
+     "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNMmsyX0xTOEJvdUJBbnh5cTdvZncxanZvNVVKazFaZ2RYb0FWSmpaTXFaUXU1aDNETVgySEZmbUJrTXpHRTR1TXJJT0NXVDlXcWM4M3dRNzhlQmlEMzhuY3dlcDJLcDdiT2t3TnVWa2diMkV4bFZZb0JJaHdkMTdnWGJwT19aMlBZOXZqenpmU1RoTWVEUVZtY2xLNS1tNWdIRnV3dE01cW4tQ3ZYRmNHTHJfNUNUa3M2V0Z5OXlCWERHRkJGUXp6NndOcGlTQUJTSjNVWGJhZlMtcWpSdzRYdWJoMnVpYnF4SkxsZ2JJMDYweS02M2Fob2tkNzJqNE1TcDFtbzA3cE5pVjMyY1RjOVhtYWZ1ZmVKZzNaUW83NkFCaUR0MDdPVnBpLXViaUFHUHhWcW5BZTBYV0NIZ3VHQVhaVS12Nnpjb29tRURtWWRRVmVWa21YNnFmN084VTVrQzBMTzFscEVVX2NBcW1YWGNLR1V3U09RU2fSAf8CQVVfeXFMTmd1eFRTZEFCcTFDZFJjeEVaMGJtb196ZE5hUEFxdnZ0blF0UkdsLWxodXpsQzZkeDhiWjUydnlGTTNXbFhXZzFtRGx0TlpONDlMMGJOQnE0QWVZZUhYTEVROXVSd2hpQ3NGWmFoaktpQzR2WS1mOXZpam5Bcnh1cWNoSWRhLWthUjZNalVxN2tad0s4TzZnOVZoYWJ3U2NvWFQ3MWI2cnlQa2hqNUxGQlFSRzY5M0MwMWg0aGNfUzdNUnRod1VvNEFnVjBuZ2JIRndXRXczWWV5a2V2ckVHRC1EeGhMMU5fZk5GWm1yMkFiOWloQnNBLWVNRnBNcUY0a253MU40bExfNnFGWnNJUFBjQVFEOUoyX043R016SXRqMW9zMlRJcVpqb1RDUkMxNXNubWtabG02b2Y3M2JJTFJkRm5rZFpZdldMdzVYa3VuUE5odkVFOTNLZ3pTVjRiZkI2Mm50RDNrc1hISTdldkQ4R29IM2U1VjJvcUVyZWc?oc=5",
      "source": "جريدة الراية",
-     "date": "2026-12-23T21:07:05+00:00",
+     "date": "2026-12-24T01:40:38+00:00",
      "lang": "ar"
     },
     {
-     "title": "White House’s SI Force Directs Agencies to Enforce Existing Laws Against AI Misuse",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNE0tRUtDcGk2THZaWmd6bkREV1hJX252bEd1WUFqWmVjWVcxQmZTX3lOLUdDMWRLb2YxOVpEd0JJZlc3emxmejRMVDZ3akdFSW93M3RIS3pnMjRPVGlvNlJuTmxFZnRyQzRETmJJVDh6dWM0ajVUNjgyZGUtNmwyVHd3TE5YWjQ0RUFBOGV0anJralRNajUxQ1BNWkJabGpW?oc=5",
-     "source": "ExecutiveGov",
-     "date": "2026-12-23T21:05:52+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "أداة جوجل للبرمجة بالذكاء الاصطناعي قد تستنزف عمر الـSSD.. وكيف تحمي قرص التخزين؟",
-     "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNSHloRTJSQ3dzRWd1Qk1VNjkta2VZNy1ydTBCMElobnJPQ3ZWcjhRRjREWlo5RndEc1RTNHh1Tm9fTUQ1SXB1S2JHdUFzV0o2SWVBWjRIdlZUWENnaW1TNkxCc05IYVpuNklXTHVFZEUxZjk2eDJEMGR5SDNnQ0JlanQ2clE4dHJCSHBxajcxaGFRa0EtTHRLUjN0Q3JmSC1NMG56bEFNMnRFWExnQUJxdjZkaWdQaHQ1MHpQdUVEWnlOQ3JFd01JMlJkNHowZTkwRjUycUtROEc2dVdjNWx1UjBKRFlMWURiMm9xVU1fZ1JyQ1MwdlJ0WFdXSmlYYkxHck0xUEJYNUY5SUpDVXZwaUZEZ3EtWlJmcVgtMV9nTGRIOG1iWVEzX3M5TExpNG5JTkdOWU10WWxaRkpHRTVmdTVPOUtoT2Z3OHRyTk0wODRmNWpVVDVRcTdhYy1aYjdOOTRqYTl6eWZlTWREYlFDWkVUMzNsSG9DY19mV1J5a0w2czVXcXVXUDRYanNiVUZadGI4SVJpclRDZ0c1RjI2MDhaakFIVFVOcndmSnlEZ24xdmN5MkZ3cUpnWXdTb1RNUXRWcTN0dndFblBzcFJZSk5BeGFQZ2RDU2o3azE4MWNVVjYyR3ZKMWtoRUJXQdIB7gNBVV95cUxNSHloRTJSQ3dzRWd1Qk1VNjkta2VZNy1ydTBCMElobnJPQ3ZWcjhRRjREWlo5RndEc1RTNHh1Tm9fTUQ1SXB1S2JHdUFzV0o2SWVBWjRIdlZUWENnaW1TNkxCc05IYVpuNklXTHVFZEUxZjk2eDJEMGR5SDNnQ0JlanQ2clE4dHJCSHBxajcxaGFRa0EtTHRLUjN0Q3JmSC1NMG56bEFNMnRFWExnQUJxdjZkaWdQaHQ1MHpQdUVEWnlOQ3JFd01JMlJkNHowZTkwRjUycUtROEc2dVdjNWx1UjBKRFlMWURiMm9xVU1fZ1JyQ1MwdlJ0WFdXSmlYYkxHck0xUEJYNUY5SUpDVXZwaUZEZ3EtWlJmcVgtMV9nTGRIOG1iWVEzX3M5TExpNG5JTkdOWU10WWxaRkpHRTVmdTVPOUtoT2Z3OHRyTk0wODRmNWpVVDVRcTdhYy1aYjdOOTRqYTl6eWZlTWREYlFDWkVUMzNsSG9DY19mV1J5a0w2czVXcXVXUDRYanNiVUZadGI4SVJpclRDZ0c1RjI2MDhaakFIVFVOcndmSnlEZ24xdmN5MkZ3cUpnWXdTb1RNUXRWcTN0dndFblBzcFJZSk5BeGFQZ2RDU2o3azE4MWNVVjYyR3ZKMWtoRUJXQQ?oc=5",
-     "source": "اليوم السابع",
-     "date": "2026-12-23T21:01:09+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Pope Leo on War and Peace, and Artificial Intelligence",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhWbEI2RzU3V211T2Z6aWdPOGF5QUFfcklqTWk5MFUzc0lkRm1GeDU5QnlOYkRSUno0VGV5bHZuSEJ2a2ZqNXY2bGNVODFqZng5MnluZlhKUzB3dTd0NFFPRl9HZXhGVkFoMV94cWY2Z2ZtNXRtOGpvSW4tWGoyUzJfaHFBWks3TmtDMElGNTdmZw?oc=5",
-     "source": "Providence Magazine",
-     "date": "2026-12-23T20:58:02+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Texas wants to prohibit artificial intelligence from marrying, owning properties, running companies, and filing lawsuits",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUDg4VHQydU9UZjVWRkFpWHNKVUstLVktLWVrWWJfeHhPNDB5T3BwVU5VMk55Tm83My1IS2NQb1haWEQ4VEpzc09oYlRZZE9kNHk0dFZPOWtUOFVFSkJmM3BEeFFKTzRuYTc5c2xmb3dNM2xjeG8tUG1SSHFaN2Z5dUVOSGtCS0w4NWlJa1JOcEttb200Zkhkb0lEdkJqNzY5LU5FTU9YWDVRY1lkdVJlWTVfNnB0ZWxHQjQ0MENqdF9uREp4bTdFazU5bUo5aU9pcFhfcFhENFgwSUJVcDBUa01kX1ZmZ1hzbGlnZDZ4aWtud9IB9wFBVV95cUxNQ0lnajhadHRPNm92OVNkUWo3bUpQdXZyVjBtMlg4RTNLeXd4YjE4dFFQdWIxZVlRcDZvbUtxbVF1OUJYN0VVcG02bkN6Y0VmeE5hVlBMaHNzQWM2MVU3Zkc0RmRkUWRVMnpwbUxtTF8zdUFXY3JxTWdqOUtCbktsMFRDUW5fRlhCZzRGVElCOHQwYk1GVXZMQkRjYldBV2lHVjdEVzdvNTlGVDJucGFNbFNZNHRCOTFzbHdScFRrZG5rQlFMeE0yd3E4TXRkdlJxWGxZYVFzckpxcG9QQTVENnQzOU1JN3BCT1dUd0ZFc01fQlh4RVpR?oc=5",
-     "source": "Demócrata",
-     "date": "2026-12-23T20:41:36+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkduWXhCckxXVm1SMVRpOWNsY1pTb19VSnY3WjB3LUExWTAtMjR3dFV5bGw0NE1waGY0U1g5c1Q3eU4zaXhMLVJqUHU3cExGU0U3a1ZLWEFBcjFiYUhoT2tURk9wSWpiWEY2VVN3REVvMHRydU9MTmJqOFFybGlvVGo4dl9MTnI1VXVXcW1USWFkMGFtZ2VobHNHLXlkRVBGTV9Yak96WjIzYktiSGwyOC1VdEVZUWRaRjBoOWdBWGhVam41Vy1yeHhkVkM?oc=5",
-     "source": "ABC11 News",
-     "date": "2026-12-23T20:22:55+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "HII تتحقق من صحة نظام السفع الآلي المدعوم بالذكاء الاصطناعي في حوض إنغالس لبناء السفن",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZVo0NHh4ZnpPdTNFcVdOaHRjbU9mbjg2ZENBdzkwMm5qeGQwMVNVMEtUOG1IcHhnWHV6cEdoRHl0b1pnSl9NMG91VTBWVzllZHhhVng2ZEpHc1NvU0VZQU83YjZYM2ZUUDJDcVA3eW83dW5ZbGpheU15SHk5eWRQRUlUeFI1TkhOTVR2enVOMA?oc=5",
+     "title": "ورقة GRAIL تدعو أوروبا إلى توسيع نطاق الروبوتات المتقدمة وتجاوز المشروعات التجريبية",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1d2MFh6Wi02UjE2blZCVko4TGM1UTVnNEFobkpkWVFfSGRGRmdrYmwyZXV5bDM3RUtBQURMRklaaU9QbnpjWE1fQVdKMi1CWFdTMGwwUDc3bUU3aUl4Nmt5QXBhakxObUY1NS1qRWNOUVNkbDNxM3pZcjA5V08tdlZvNFgwc3BoNkM3QXhqRm9RMk5s?oc=5",
      "source": "Unite.AI",
-     "date": "2026-12-23T20:20:06+00:00",
+     "date": "2026-12-24T01:39:06+00:00",
      "lang": "ar"
     },
     {
-     "title": "Texas' Angela Paxton seeks to bar AI from marriage, leadership",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLW1XMFhFckdwV2Rmc3U2ZW1hNXhYNGZ5ZWw2ZVVxbnE0VkxKVDVTU1Y4QUQ0VV85Vk1HRGk3ZnJ0VzF5alpLdnJzSmRRaXF6NWs4UlNyclJTR2RJcWhwSkxYa0ZVdlJPNUJXeXlKUHBRVTU5ZzY5dU80b1ZCa2NhS29zOGI4QVVmeVBtQjNtX2tiZXFVbmMyejBwejBpTFE?oc=5",
-     "source": "Dallas News",
-     "date": "2026-12-23T20:08:05+00:00",
+     "title": "The future of the AI race is far from written",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DX2JITE1JRUxpX0wweHZXUVQ1TFF3b0gwek1DRnpHMjcxSnI1Q3hablEwTTB2MTd1R1N6RzBrTTZ4SmdWTEZPOThhUFJJcU8tMnp5TEk3ejl2SmNicC1tMThkYldHQm91eW83NHY1ZXdjLTY0X3AtZEFaVUE?oc=5",
+     "source": "The Japan Times",
+     "date": "2026-12-24T01:29:00+00:00",
      "lang": "en"
     },
     {
-     "title": "إنفيديا تحتفظ بملكية رقائق الذكاء الاصطناعي في الصفقات المشكوك في مشتريها",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzJHZFBPenZGNG5hMUpOY0d4QTBXalc0bkxlUGNvU2V6TjdUQ3F1UnZiYmdINWNYVE1EMnFkMVRZTTlRXzdmOFBIRUctOHZOR3BYcXhMbG4tcW1UYWhMSU5aZm12aTdGSXZzUnNDbTFxSkJfblVGTTE1Y1BMc0VSOXFONVk3NG0wWlFvdzNFbi1kUzVEYnQ0bWxvR3ZEbHM2Z3FrUnBBODdXZFpTalE?oc=5",
-     "source": "Euronews.com",
-     "date": "2026-12-23T20:02:15+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "الذكاء الاصطناعي يتحدث باسم المدير.. وموظفون يشكون غياب «الطابع الإنساني»",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43MnBkRkltbnJ5cUllNk5xMkg5b19KZ09BQkJtMk9qbUZ3dUE1UnMtMnZEeWs4em5pNVBfeXg0OHFSLW52YjVxeHhkcVJPMFd1bUNJRExicDBmVWY4ekZWRVM3NE1GVjRHaGVRR1pWMDRMbTk4dFZmZVJR?oc=5",
-     "source": "العين الإخبارية",
-     "date": "2026-12-23T20:01:56+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "تطبيق جديد يتيح لك إدارة مشروعات البرمجة بالذكاء الاصطناعي من هاتفك",
-     "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxON0hNRlY3ZjQ1NFFVeWstNW1jbG0zU3MtOGZlV1pBbWJVUURrdlhzemJsUGxNc3I3VTRZZVFkbjFZTnJlNmE0cE5wQXpPdG10LVRfZHc5SFpmTnJseFZkdkp0bGhzb1NacGE2MW9GWjVMWkZySVk3Q0VDTUxaZk0yUVhPdHRkSkhKTjdWTG0xaHRPM3BHdy1Ta1lRUHZMczJneklQOTVWNzRDVTZsMDFUUUItWU80dHNBenBWdHc5QzVzdkYxN1MxeHdWcVRZWTByWEt2dzJfb3JfYTg1UEQ4UktfY050TmZCUzJPSExZYU9XTzVqN3FTa21EV21HeFYyeXA5cS1qWS0yUmFLLTlrNWltTzcxclE4V21Mdmk4YS1LVjQ5cDd1Q0lPd0hqNVg5SjUySWhDUkZtX0ZXa3l4MS0xVGJBOGR3c1dzR2NPLWRDU1U0RHhhbVNTOEU1bDdTSWFLdzZXUFBpNUtOQzdGS3lFRXZUV3RWelhocjNtZ3ZUNVNqU21PQTlTcHR4b01NOTdTbFpYNVJOWnBILTF2Q1NuNkRjNXhLczMzQnVRU1RyYlRZcEFUUlFkdi1QN05nSWl1QkE5WXZxOXhEVUp2eVZ0M2I2S3FPNkFPWGlBQXBqcEZFTDlPQjQxZUcwRWg2Y29jcVZfOHpLd2dlMkU5SndR0gGCBEFVX3lxTE43SE1GVjdmNDU0UVV5ay01bWNsbTNTcy04ZmVXWkFtYlVRRGt2WHN6YmxQbE1zcjdVNFllUWRuMVlOcmU2YTRwTnBBek90bXQtVF9kdzlIWmZOcmx4VmR2SnRsaHNvU1pwYTYxb0ZaNUxaRnJJWTdDRUNNTFpmTTJRWE90dGRKSEpON1ZMbTFodE8zcEd3LVNrWVFQdkxzMmd6SVA5NVY3NENVNmwwMVRRQi1ZTzR0c0F6cFZ0dzlDNXN2RjE3UzF4d1ZxVFlZMHJYS3Z3Ml9vcl9hODVQRDhSS19jTnROZkJTMk9ITFlhT1dPNWo3cVNrbURXbUd4VjJ5cDlxLWpZLTJSYUstOWs1aW1PNzFyUThXbUx2aThhLUtWNDlwN3VDSU93SGo1WDlKNTJJaENSRm1fRldreXgxLTFUYkE4ZHdzV3NHY08tZENTVTREeGFtU1M4RTVsN1NJYUt3NldQUGk1S05DN0ZLeUVFdlRXdFZ6WGhyM21ndlQ1U2pTbU9BOVNwdHhvTU05N1NsWlg1Uk5acEgtMXZDU242RGM1eEtzMzNCdVFTVHJiVFlwQVRSUWR2LVA3TmdJaXVCQTlZdnE5eERVSnZ5VnQzYjZLcU82QU9YaUFBcGpwRkVMOU9CNDFlRzBFaDZjb2NxVl84ekt3Z2UyRTlKd1E?oc=5",
-     "source": "اليوم السابع",
-     "date": "2026-12-23T20:01:45+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Christmas Eve in Baltimore | EDITORIAL CARTOON",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uczlzMXA4UDJ0d2NGZUNDMnlWUXQ2cTN1WnRuMl9NUjNrSXhUTVhWQndVclVRR0lhTFMwVk91XzFjX2hONWk4NUZHQmtWbXNhV0pzZ2N1Yy1pTXU2QW1keEdZazJta2xLRVBwb2pEMW5ETlBpa1lsOERoVF8?oc=5",
-     "source": "Baltimore Sun",
-     "date": "2026-12-23T19:59:12+00:00",
+     "title": "Mexico’s Electronic Exports Surge 119.9% on AI Demand",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42elRqQUM3VDRCOW9DX0NjT2xzb1hTNFhPWjVNRkYwRURQNVlBaDRkRFNxSlJCYTVDc1Jjc2lBemlocmlycDNTRVE3YWh0ZF9fYTNVOHJ6X2lBcl9QUlBXQ28zbURUenQyZUpqZFlEQ3M?oc=5",
+     "source": "International Business Times",
+     "date": "2026-12-24T01:28:35+00:00",
      "lang": "en"
     },
     {
-     "title": "انطلاق امتحانات البرمجة والذكاء الاصطناعي لطلاب التعليم الفني",
-     "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOVUtpZl9YeTl0Qkg0MmtpYUxUdE1kNHl1NE5ZZUFwTkh2dVJLb0hzMEtXazZOOUVKajFQdDlQMHMyY2Ftb1FUWVU0dUQtOHhFSjhsN1ZvWnFIRWRUVGhValgwQU9BVzFOb25wQ2o0bEFQUjRqU0VVOHNFOFRWeUlMRHJXeVJxbzV2T2U1V3hTekN2bWtyOUUyV1VRSS1YUzIwZ1hfZWc1b080TWZlOTd3R3FIMlZkVVBGVUhZYk1tMjVRbjcyVXFxYmNzcV9aLU1qOV9hei1lYTM1ckVMT1pjZGxYWUY5S1IzOURIRkdtYnByU0tpZGxNdV9ranNfYjhyVmFpNDhqN083bGlhbC1lUzBjRjMzYkl1c19ERG9qelIzT0ZxRHdLMGVUYXpPTWdpVlJDQjg3QUZWS0Y5Tng1eG9OdktVTFpTX196VEQ4LW9idGdkNkJQbVZjV2RyX3JBNm1hNE5Ka2x1VUU2QzMtdnlfd3VqRXh3Sll3RGxfeXNMZ0Y4?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "date": "2026-12-23T19:56:04+00:00",
+     "title": "OpenAI CEO Sam Altman said planning trip to Israel in January to woo high-tech sector",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVpXTkNzMEs0em9MdGZKbHBteFh5R1RqUFZBRHZ5Z01NNUwxSE9DXzBQYW5vOVk1UnRJSzdlWDQ5MW15OVhjVzRVUE1PY0lQVm5acHdWRDlvOGhZYWNBbWJNX3I0Y1V2QlNvWVFEclZmS2JsZ0hsblFzVXktRllKMDBUWGZ0Vmd5QWhINFNCa1dQMmxuaVlHVnNlODdPMjNaTl9jbzJxdlJIMTVTYU5kMUFPdWVLY05IMmZnNEJ0UkJSLTN6cU92d1czSQ?oc=5",
+     "source": "The Times of Israel",
+     "date": "2026-12-24T01:16:52+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Business use-case for artificial intelligence set to rise",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fMmJONzIwbEI4M0pmNmVxY2RFXy1CdjlYeHIyc3pNWFJDNDRKeEVkSGpkQTVqa0NCQzZDaHR6bEJqXzVMdnFWMFM5dk16NmF6ZEVpU2UyMm9CQ1dQTEdYX05jdnNzVEk1MXJCUzFTRWxLNXUxemlQRWJ2elREdw?oc=5",
+     "source": "China Daily",
+     "date": "2026-12-24T01:02:58+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "North Dakota prefiled legislation targets artificial intelligence, education, taxes and public safety",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTlluMjVxTjV0dWRwendTdTVaa3JjQmRIY0hLQmcxZDhMdlA4Sno2TWhkbG05aHhGRlJDeXNIOG9hRk9ONTViNjFhS0hWeXpxNmJYcVdJOWx5NTFEbDB1MnlVTHVFaGkwQzZRN1JBWG1GZE1ON2t4ZXVqQWhwaWZmTG94MW5zUnJsSC04amJBUDhWMldJejVDZWJzVXU4dmJXdkltT0tFWk1yb2VhRHVsWElUTG9JV29QRnd6QmlSSktlaExQYUwwLXFfYkRndklzbTFtOGFTT1huTl9Samc?oc=5",
+     "source": "WDAY Radio",
+     "date": "2026-12-24T01:02:38+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "محمد أبو شامة: التزييف بالذكاء الاصطناعي أخطر تهديد يواجه الوعي الجمعي العالمي",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KalZfTmNLMnZKbVZwb2JnMlB5a1hrdWdDdlRFbzZiYXNXVk9ENWhoUDR6SzQ2Rl8xR1o2VURnZVlDUEZFUm04?oc=5",
+     "source": "صدى البلد",
+     "date": "2026-12-24T01:00:00+00:00",
      "lang": "ar"
     },
     {
-     "title": "مدير المنتدى الاستراتيجي: الذكاء الاصطناعي يهدد الوعي العالمي",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DNHN0T24tcFN2RmVJZUJXX3hkR05kVEFZWTNMR0wtdzkxbmFiVmNJTXdjYUdPSzVQelBkVWVyNVdDNWZjY2JraWV2UlU?oc=5",
-     "source": "البوابة نيوز",
-     "date": "2026-12-23T19:53:00+00:00",
+     "title": "علماء يستشهدون بأبحاث لم تُكتب قط: الذكاء الاصطناعي يزرع 128 ألف مرجع وهمي",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDYzQ4OUZxcWlxS0tIYVhRMzZodUQwRnF0U0NoaHMxVzRvcXhBelpVYzdXRzZnbHp5UHcyN1VtbVc3ZTg2SHNHa1lGMzFFbndobTVITUd4TGZERVpGdlpNdTdFd2RubG1h?oc=5",
+     "source": "Elaph",
+     "date": "2026-12-24T01:00:00+00:00",
      "lang": "ar"
     },
     {
-     "title": "محمد أبو شامة: الذكاء الاصطناعي خطر كبير على الوعي الجمعي العالمي وقدراته تتجاوز التوقعات",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53T1EtZEJSNEU1S3BaZnY4UVA1S0swaXNLLVFudzc5eUZHYktHR3luTFVvR3FnbVRLSENxbHFxRkstd1N6TmZxcGlPLWVjcTRWNnowdlVSZDd3dFQx?oc=5",
+     "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
+     "source": "WSJ",
+     "date": "2026-12-24T01:00:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "أكثر من نصف الشباب يرفضون محتوى الذكاء الاصطناعي.. درس لكل من يتعلّم مهنة إبداعية",
+     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPbUplSERjakt3SUhSVkNHMmtTVlkwWUhsRDUzU2prYndma2Vla192elZMUmxjRVVCOFlGaHh6dUZDUWFWa1ltWWoyUndDM0IwTWE2ejYtMlJhY1hTSHZOa0pfTkRheTh3UE1CeWxtQV80cndubFJ5Zlk0V3FNSEtJcTNqanFfeU56ak03dEtJRElka21scnhVNlh5dVFDU2xtZlN3U0daQkJhTzlwMm1acDZWSTVzYTRrV3FsNnM1cDhDaGZQOHN5UXVUVy1SUnNoVWpPdHpWVFE0M3pMbFJLSlZUa0VLcFQyeWJPcDEzOEI0TzhMVHQ3aTBuYWpGelBUZVQ3Z0c1b3NCVnEyd2hESDdNNlYxSlFOX3JEVWJfOXl1VGxPRzNLbGY1UjVteW1ZTXRnMW1tZmhjcUNySTRtbi1mREt4blJ0RWc?oc=5",
+     "source": "Arageek",
+     "date": "2026-12-24T00:43:27+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "AI regulations, consumer measures among new 2027 laws in Illinois",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQkg0U0daRUI1UUFES05rMlFNVUN3eHJDZ3FCakNLZmVYVUhKYjA4bjVEVEVZSWlnUkYyQ29WSVhvSUdzV0w1ZU1vd0NOVTQzd2FOT2hJb3lraFJmZDNPaW9XT1lPNE00d2JoWFVXV05QUDFRWlRjX1BhNXhVMHBIbHZFRUg1TjMxWmthRVpCTmQxc3dzN2lLejB5UDRFWHJKblRxMEpwNS1zSVU?oc=5",
+     "source": "WIFR",
+     "date": "2026-12-24T00:35:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "حقق دخلًا شهريًا باستخدام الذكاء الاصطناعي.. 11 طريقة للعمل من المنزل",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qeENiODNhY0pVbXBxR2d6cXR2MHhCSlVwV0RwVmNPRDkwVnEtczRtdG5nNXJ5WGR1clI1aF9WVHVUYlZWMmV4ZXp4UWowYkhfWWtjTV9MZ1AwNlNM?oc=5",
      "source": "الوطن",
-     "date": "2026-12-23T19:46:45+00:00",
+     "date": "2026-12-24T00:32:50+00:00",
      "lang": "ar"
     },
     {
-     "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WEZDOXpITzR3MWN2WTRBaXlsZHJNdDhiS2tYSTlITlVncE0?oc=5",
-     "source": "Mayer Brown",
-     "date": "2026-12-23T19:44:31+00:00",
+     "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamJTTGZ3RWZ0M0FHTEdNZ09hUURNc0RSQkJJWVB2OW1vRmVSd1dQR2FzRks3VXFXaDAtc01WUENlNTFxSFBxTmpodzM4SFg0TXY5UzBVdTgyTW84UkVnSFFocVFBUWVueUtPYU5pMkh0SjcyZjR3c2RHYWVlZ2szNzVoc21zX0Z2OU4zcjAtdDY1R3BwVGJ3NE5vT0lLRVZ6WEN6bXNYQ1VONzdVZE04azZUaXZOMERoNk1YMGdRLTFJa3htNVRvUWRCSWF5MGl6ZkE?oc=5",
+     "source": "Computerworld",
+     "date": "2026-12-24T00:29:15+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Derek Minor Challenges Forrest Frank Over AI Christian Singer Solomon Ray, Insists God Can Use Artificial Intelligence",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQXcxVzExWEpoLUZSQUZoaDFENi0ycEJiRXZ2dWJDUGw2QkQ0YjVFVDhHMkhfTE9fbVVtQ3lpUUdDQVZsdmhkd251NHFMeUQzcElIQ01iQjRNYm45RW9MMkRodnM1M1MxcTJwb05ZVDdoZ1hKREpZLW85QnlWLXdCNkhOYS0zbWE0QzVObW5lQ2tFd1NFTS1rLUt6Y2V6NmV1N3FSVDJvemZkLXJuY0wxNVFkdDRkZ0pacW9LOVNqMDJCZklCRnZzLTJYUERFdHh1cHYtQjNValEydHp2dDNYM2hEem5nbVAzWXpxT2JqRnh3eVFLRHh0OERPWUdaWGF5ampz?oc=5",
+     "source": "JubileeCast",
+     "date": "2026-12-24T00:26:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "South Carolina lawmakers weigh AI’s role in classrooms ahead of legislative session",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3JtRnNlakgtcmk1cHkxaC1nMDBXWk5QaXZoSUhyM25ETE1naHp0YmVlczFiVVcxUEdjbjNNOFBQRU03MFQweUI0R0xibHNHa1JoTnFPaGZiUzZNVk1rWkp4Q1V1V2NubzNISHdMYTNndVNsOG11R1ZVQmhQeEFlUXVKNjF1RDM5MUV3Yy0zSDhNYnRLV0UzbEN5aEk3TTBvdTNLVkcwWklObDNXdkxCT1JFTnPSAcgBQVVfeXFMUDBqeGx6Q1pZVnhCQ3VoVGxtYzNNeFJHcGpjdGRraXZwb0h5bVRRWk1Vc0h2OEFobXRUXzlCTVFGd1lTTElMdXloZDZSU2MtckEyMll3NzV0dVZWeXlJXzYzcEZYd2dxZlJKX2hDV2lIZlhSQmtZQ2FTRWZ0cVVQMHZkM1pkSFFaTkF3ZW5oX3RsZkNfaEtwd3daMm1rWlR5THUyMC1QTzduaHVUNlhqUUZjSlZseVk3akZvWEdaNGxNdksyVnpaWXY?oc=5",
+     "source": "Live 5 News",
+     "date": "2026-12-24T00:23:00+00:00",
      "lang": "en"
     }
    ]
@@ -292,17 +292,220 @@
    "name": "التكنولوجيا",
    "items": [
     {
+     "title": "Latest headlines | How advances in DNA technology helped identify a suspect in 1970 cold case",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGJPNmRSUWhWcnJkVU1CX04wWW03UnJDaEM1bWJsSUljREZ3bDJtWWEybTZVVmRtX2lHd1p4R0Fnb1BHQ1JiZEZ6N0owT3hLV1pJeFplMjU5SWpBalAyNmI0RXRmcEZJajBfQjlUTzloZXJ5cEJUX0hqd1JHNTQ2VzRVZ1B2UDZBUzJiMzYyVHozSWFYMHJLekNna0JtQXBVUHZWVWtfenp6MzhNVGpjcGxwcW9DZ3dY?oc=5",
+     "source": "9News",
+     "date": "2026-12-24T04:17:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Fincantieri gets €40m in EIB financing for shipbuilding digitalisation",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHFUNXNTM19sdmNQMGs3R0hneHlSNHZScGJGSHJUME5uNlYyclZDaWtvMjlpVWJ1TVlFcWtQdUREZmFDV1J4Tm03VW9WandTcWFYclh3Y3c4VTlBLWMwUnZSM2dheGdTS2ZxamRxUWxZSmhVWVQ5NGRSMVdYNTR3Q3pfNjVGanhTRklEZGJLRExIZmZNekVzZ0w0bkFNWlZSZFNCV1BST0JOY1dmY05RazVkNWdiZXdq?oc=5",
+     "source": "Shipping Telegraph",
+     "date": "2026-12-24T04:14:27+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaE5qajJEcENEWGs1OC1Ydm1Fc0JnWFpQSmg2VUJsQVQtZkxZZUF0OXdUbkFNakQ5RW1RNERSX05fMm1CRE50S21YdEctcHo0RXV0WnpjdWVwOGszMExJZXBMVjFYOTdWTERScE1qSmNVYkRRakg1NDZTSFFtUnlJRTNOcHVlZHFnUDA5OXhpNkdsNmNpM2Fqb25zMnI0UFVTUk5yRWkxVURNTThjOWtj?oc=5",
+     "source": "Washington Examiner",
+     "date": "2026-12-24T04:08:17+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "وزارة الخارجية تنظم جلسة نقاشية لتطوير تكنولوجيا معالجة المياه والصرف الصحي",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRkV0aTB6cXVkTVJaWnA2WUxYbHp1ME9VRXhzcm95R1o1YnpFX2RQaGVwMGYtTzgtYzJkS0s5T0REVW55WW1zU3RINjZFZl9CQjBNQnpn?oc=5",
+     "source": "بوابة الأهرام",
+     "date": "2026-12-24T04:00:00+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Huahong Grace directs CNY3.86B of share-sale proceeds to Huali technology upgrades and specialty-process development",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUWRpalhVbE5qQVZwMlNkTFlvdHhXX01kWnZXUHRsR3RLLVJHRlFYMk1JZ1ZpR1E4emoyeVhvU0R3Y241Q1dQVG5VVkp0aUROVnRkVEJpRGdoNGpUSkQ3aVFwcGxYUjlGWHB1akpZNUd6eVFPeVBiT3E3NjJBVDJBUmdOSUxUVTRJLTViR1VaZ09JcG9rWTFtOWFXYTJKcHlUQm92RGdWRVFVMWx4TmN2MGJDNC1ncXZXOXBN?oc=5",
+     "source": "digitimes",
+     "date": "2026-12-24T03:58:04+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "وكلاء ذكاء اصطناعي يضعون أهدافاً لأنفسهم.. و\"أوبن إيه آي\" تتحرك",
+     "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNczUtQnl6TC10bEhpZnZlRERPOU5DdlJ6SXVMOVBnRmJ6Y2I1aXNtbzl4b3c3aG5PNWJyQ280RWVmRmJVQmE1Sk9OZGFOSlNlaG1iek53MzBWUVR3WXZpd2xzWC02NXJSbmlzREYzMGliU2N1SFNOZmNtcEU0TFlqWDFxY2VCWkRmQm1DNjhPU2UzZzk4TjExNFBZbG8tSmlaWEtTSzR2UF9fa3FtODNjYm85RlFOSUNEbWJIbW9zdUE0RUNCcER5bllSZXppR3FJRlVvNnJhX2R1eXVOQU5DbU91UTNFOEVYdnYtOUp1QnNZTDcxdDFPM3N0QlFJVlJ5azlRX2ZzQk5OaHRCUkVXVXk1dVc4Y1lSNXBEOVdkekJQT0tobVFwcHRKWU4yNHF1dGF3NUdpSVpJRzM0cU14T0Q2Znc5TDQydmlOX0lyNENvWVNCd2JPN1NtZW9ibjRyT0pmUk5zQTZlRk9FdmhTbkZXVFhjbmxtSS1MNDZiUE8xVHdoODZiUmZFLUFTR0xYbXd5VXY0T0lobHdfZV9kZmJsUXdRVV80VGpsaDVXd25SbDludVJkMHNuUWNGc0V4eU12VU9LN3Z5OUwtYUs4R1lGTDhsRzVrVGs3Uk5n?oc=5",
+     "source": "الشرق بلومبرغ",
+     "date": "2026-12-24T03:44:26+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "2027 and Beyond Technology Trends: Data-Driven Predictions for Future Innovation Shifts",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05NW1JUWtXOUFsM0hEZWladnR5VURaYnpiTGxtQkxFTVdzUlJaXzlPLUFFRUdBbDA4YXljSDd4MUl3U3BiQVV4MWdiNGpJQVNSd0o0?oc=5",
+     "source": "36Kr",
+     "date": "2026-12-24T03:42:17+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "كيف تعيد السيارات الكهربائية الصينية رسم خريطة المنافسة عالمياً؟",
+     "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQaFdVbWZQV2w4aXNkdXppUjFjVnlxSEhLam1CeWpQU2dsNHV3SnIySDN3SnZ4UWl4UlFxaGZ5NVR4SWV3bE9JOHpWSjYxUFRRZjdobExvT0RZQmMyVFZiWlJxOS12S2tlekVncmFUMkNSOTY5ckJ3ejFVWkQ3eHNYb2pGZWNuTldUS0xyV3V0a0hEU1R0MEREVEhSdnNpSHFGWG43TGlWQk5pUmZDRUlhZDU3RnpPUXlNaHVnVF9yZUFDMzUwQ1oyb294WFdvUXFjVEZubHBHX29WeTMtY25uZ0ZQV1V5UmxZR2dOVUpiZ3pSRDVvRkloVW1NUExlaWxPWWxMR0RaUnFxUnlXN1ZBU2NEeFlfeXlRX0ZaZG5EU0MtaXJGcFhLR1hzbHRkM014MWZvWTRTUVpxaW85UGNQQllUSmM4LWlVUVE5WHFXUS1JYUF5QWpFTUE0Z2RBelYwZTBOYVR2cWd1S05hYWdNMjFPbzlQTklfaktDYmdiLXVpb0wyZGtzd2xnTE1XeWZQTXlqMDFvQnFMNVZoSUlLYTdMS0J6NUt5MXc1T1ZvaG1vZXdqVEZDWU9nSElBRzhMX0J2eUN1WnllN3VJaTA0ZldmRjRaRmJ3WVNNUEJpaWl6ZDJWNHZN?oc=5",
+     "source": "الشرق بلومبرغ",
+     "date": "2026-12-24T03:40:36+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Logistics at machine speed: following a parcel from warehouse to doorstep",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGY1TEdQUXd3RzVHUEt3QjgzUkE2MkNaZHRlVlNKSlpmTG1uREZ0elJjMnQxbUJBYkdwMjhYTmtsdE9adHl0RkN0cElUV0VKVHNHZjBrXzVtN2dzaTBJa3BhZVV4WTJkTll1RU1SakRXU2VXd3d5amFYNkpnSTM3MzZRY2tPOTB6SFFqcnFXRWgtdw?oc=5",
+     "source": "ESCAP",
+     "date": "2026-12-24T03:34:32+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "تصميم محطات سككية جديدة يشعل التنافس بين 12 مجموعة معمارية مؤهَّلة",
+     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQYlBibzlaV3VBczdrUUYyNmh6TmxSTnZhMnRiMFgtMnBHaWVUSHJ5b3BzVUU5Z2g0TUJCVnFqQTBTZ0MzN3JqYWZveGFUWlhKQVpwSG9raWRtdTdpMUNrOFBYMUlLeEF1M2E1YXBNd3BwazZuNW9CLTRsTFQzTjFfQUZSY1dGSEJZSmFnR1QxeGljcndwQkZ3d3ktckxlWWVCNF9fbl9ORnJSYjREVEFlR1dxb3BmTExKUE56Z0hYME1LQ0Y4ZzQ3U3NqM0JtcmRZSXFEeTVqUDNBRzZLYUhiSWY0YXR0TE1LcE5xUXdLU1ZLblN5elJJR2d1My1ILTVvRWkxYTI5NkZITTVGYXNfRFcyWjVHbUdoLW9BQnNMNTlJQTRmaTFHbW5GcHB6YjZSMXVjQUtDMElGR3daSnVJbFFSdDV6V2dSeUl4S0tOWFhFVnNHRk9n?oc=5",
+     "source": "Hespress",
+     "date": "2026-12-24T03:04:36+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Micron Technology (MU) Director Maryann Wright Sells 5000 Shares",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX0J4M2FBUGlDZEZXbmJTNzRFVHpOWWlIaGZNamdFamdLV21BV0dtQVRjSkQ1YkZkUjBPM1d2MUpVU2wyYVBRaHl1Y0paMDRaRldwd0s4V0lvM0lTazNGX0tqaG9VRmRPb3BEbmlmcUdqd2ZaeHpwSS15NXdNRHY5aU03ZEJ0b2lxUE5iZkwzX0NoQ2NYeXQ3Sy1kUnJ0LTZtVnlv?oc=5",
+     "source": "GuruFocus",
+     "date": "2026-12-24T02:43:02+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "أكاديميون ورجال أعمال يلتقون في إسطنبول التقنية لرسم ملامح مستقبل مستدام",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkdPaks1eEt4RDRvWWk1dThJX1Eyc0tpaGFSd0gtbTljdkF5YXV2OHNPVkFGNUxtZWVmWWVyeWFwYkpKNlZZdF9USmxkVk5fTEtobHdFRW40RUZOY01uTjgtX2RLby1YekVZR1h4YjYtajZMa3N1and3WldxWTVVYWtEUXF3dGljZkNGbmNqVEdfOW5yOTdLNkF3RV9yTlQ3dFNqM3FEMkxfUUYwQllRa2tmTzljdw?oc=5",
+     "source": "نيو ترك بوست",
+     "date": "2026-12-24T01:51:02+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "من حدودنا إلى أجسادنا: تقنيات الدفاع التركية تدخل غرف العمليات",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGtfb21pTmlLSWJMLW1GUFpYZ0R4b1RRUVpwOWdwUjdpbGJkeHVINHd4eG5sYlc0QzZ2b09UTk1lUG1CU242eXk0Tkt6T25NVW5pMTlyVkpPdjBWWHZ6akwzZV9CMzhYUll3N21EU0NveWFSTnliVS1FVXJWNkt4YklsM3Y3bVk1WGFYWUJ3R3NXT0U5X05BX1BCcEs0MlZPWjQ1NjU0RFRjQQ?oc=5",
+     "source": "نيو ترك بوست",
+     "date": "2026-12-24T01:51:02+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Nissan Stock Jumps on Reports Toyota Offered It Hybrid Technology",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX3BYdTFpT1JXaFNDZ0dlTDRYTGpIbEktQmNweWZVbDNkSi1sZmpUZnc3V0JRYjMxUkJGMnA1YzlTcnE4ZkpCbUZkWkdSOHVkMnBnRFhqVkx0OHN6WUotV1NtOEoxRnJhYkYzUUlHaDhRQnliRnp4NmV5TlJGa1RtUFJxSWdsQ1VERjJDSkJZQVNXbDFZMzIwSg?oc=5",
+     "source": "Startup Fortune",
+     "date": "2026-12-24T01:45:16+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "الشركة الوطنية للإذاعة والتلفزة تعبئ إمكانيات تقنية وبشرية مهمة لتغطية ديربي الرجاء والوداد",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFSWNKbkZSS0FPNm82VlVUbHo4VHJUQlVEb3lEaUpxWG9ZLTRla20xREJrN2ZUWEc5c2ZYcU9TeWdla0lHSWo0czVzX2N0T2c?oc=5",
+     "source": "SNRTnews",
+     "date": "2026-12-24T01:45:06+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "طلاب الكلية التقنية يفوزون بمسابقة الذكاء الاصطناعي بحل للترجمة الطبية بدون إنترنت، ويحصلون على جائزة مالية قدرها 375 مليون دونغ فيتنامي.",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQVVxQ0ZtRkwzbnRVeHZSbXhWc29BTW1sUmlPQkRPeUNab3dRSjgtNDhRU000QVhNQVZpMjZ5Nkt5WDZzQ1RNOHZ0cHVvbnY1Q2Ewam95Unc2dGZZLUtSUmQ3MmZMMkJnWkNYdFQ4TmRTeVAxODRVZVIzcmpuSkxPUzZJU0dWMlIxajRJRV9mQUJCZzFnV0N2dG04aC1OQjkyY0JjZ1phanFuVngzcTRiNElMclpiamM5VERYc0VYcVpVMVRkMWw1ZXJ2WXoxSENFaU4zT2NRalJRWnc?oc=5",
+     "source": "Vietnam.vn",
+     "date": "2026-12-24T01:22:48+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Quantum Update: BIS Expands Export Controls on Critical Quantum and Semiconductor Technologies",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2szaHRmMC1mTmxEZXFKUmdWNWV3UUZxb3ZKZWtodV9TSXBTSEluLUFmenZsN3FlRkhuYTBjYUsyeEFFQWxpaV85TTNKck5VaWkzVGwybnh1ZEZYemN4d05qT0R3VUIyaVZWbWRzTEswUHlzX3BQQkxKTzNHcjhWSEQyUVMxNnpTal95TmJZZm1fNEg2QTVKSktfS1VZNkNTeENlZjZrd25NeGNuS3pj0gG0AUFVX3lxTE9YZHhWQ3Q4LVNVMkdJekNRbmRWOFhjN19KWmlGN25EQm9pZVZpaHJHdkxQOW9aWHllSWFVTHZWazBMeFJiaWxtb0NmZU1FOHliRUp4ejYzaVZaU3Z5LThCVE1mMkkxT0NfUmJKTVpzLTZFb0NsampucU9hM2FsNmMzVGJQZ09HOHUtMHlzU25yNXNHU201ZUhiRGg4dnlsSXNUNXFKSVFsSzlSTFAybDB3WlVYWg?oc=5",
+     "source": "The National Law Review",
+     "date": "2026-12-24T01:14:37+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "AI technology is reshaping farming; addresses labor shortage",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDhMQkNaTFIxTTRGMnUzdEl5T3Y2b0p0MkZTdjJNT05KTnhIMTdPWng3YWRtYlpCVUJZUWgwck9DejFXM3A4Y19iOThxRUNWNkhBM3hJTmFhWlhjSXkzYzVQSFdLTlMxRWU4alVUTFNjUDZ3Ym5MUzVPWEVieWZvY0dsTDNOZkR5cnhMUEdMRzVwUlhoRFlyREw2RzhhQdIBsgFBVV95cUxPVExCYXRTcEhFTngtTV9IWlZhdUktQ2pRaFo2emRoeGZSZlhLVE5iYld3cDd6V0ZtYmFQQm5kTmJhUGllWGhjNnB1QjB1Z2c0TVk0QW1zNTdlWExLX0F0V2JpdVEtVmozZFRzVDVYeGItdmtkWU9FTlE0OFhtN0oyOGx0cFB2MzNIVGUyZ1poY2FKRmt3RFZRcEV0akhyUVdBQ0dGWk1CWnoyekVXZ2g2c3NB?oc=5",
+     "source": "WEEK | 25 News Now",
+     "date": "2026-12-24T00:35:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Drone warfare in the 21st century",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95cXN3MkhBSzZVMWhRR0JpdUZmRmxkMDZob0FfRHdQMXRJVEx0eXdEOHdhbzFsMmJ2TlhxRm5VVWV4Uy1veGlQcjd6MW5LMXE4NTZjZjljbUZnLWJtWTczbA?oc=5",
+     "source": "Britannica",
+     "date": "2026-12-24T00:26:17+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Pulse Biosciences Chief Technology Officer Sold Shares Worth Over $9.2M",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ1RlMzQzbGVUUzRvaXppamFtTnFjOXc0WGMyb29GODAwZWJka0hYWDR4R3paNWhOVWs3UUVUbmhJWjVvT3lNRnV1ckdfMFBuTGhaM0lZREJBYTZYT0JIVGJtYTVLZkNtd1lFZ1h0MU9mOHd3bVVyMDFtS2tMQXpsUk52SVJTdHpzOTltRXdJeXB0WmR6QXlRUjlLRWJKR0pKOURmWjdJaUswWXN6eUM2OWpSQ3ZkNGU1b2t5SWVOTVpkT3gyck9JUDF3Wjk?oc=5",
+     "source": "TradingView",
+     "date": "2026-12-24T00:24:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "DCS Technology Department working over break",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTXA3VTdvaFg2YXhYcl9vaUFPRWx3WTItSjdRcHRpcnF3ZTQybXM5dEVZNTk1cHQyWGJQTEVZOV9tQm12Z1R0TDBoektkRm9wcGREUFdqN0psdXAxYWhFMGtqOXBNTWs3Q3oyc3BfS2hEUmhMU3Y4MHloVE5tNURhNDVyNGx4ZmtDNDFJ?oc=5",
+     "source": "Delaware Gazette",
+     "date": "2026-12-24T00:20:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
+     "source": "Bloomberg.com",
+     "date": "2026-12-24T00:05:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "FBISD creates committee to review technology use in school | Sugar Land - Missouri City",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMWs4QktpNXNjLVA3ank4VDFaMmV1dGw2M21NN2QtY3BvSkhjb2FmR3ZjUFBWNmNrdG5lbVJyZmZlWlF6anktX1FxMndSMXBhak9QWXB6Q2otX1pRcXd2VG5rb214SlA1Q1ZmYzIxZEhna1pQcGk5TGJGX2Q4MDZFV3dIbUlxMVZxVGFpQ3pMcjgzLUpzaGR1WXNtVV9ZWGJJYXlDQUFqQnF0UmRqSlA0LWFGNFlEWE5fUkp5c09TUQ?oc=5",
+     "source": "Community Impact",
+     "date": "2026-12-24T00:03:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "الـ AI ينقلب على الممرضات داخل المستشفيات.. مناوبات مرهقة وعقوبات بسبب أخطاء تقنية",
+     "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQbndIV0ZVeDI0VF9nSjd4TVhQcVJlbk9Hd1ZycGNLUWExdFR2ZV9pYlpJRE1vZzVMa0lFOUJfU2paT2sxWWRaYmlCWjZFeXNyV28tTjB6TnpfQXJTNjctSU5KM2RueGdNbGdfdkJPaW85d2VJbDhramoyQWlYendCaF9nVU5rVl9vMTlIdmY4LXN0UXVBQnVwTXhUdjM1OHEyVWNhQjNjLWN2QmxMSHQ5bzVVUEpEWS1qTzBqSGdzR3p1bHBXaEgzVUw1a19BdVR2cmF5WDBfVG1UdDV0TGRMbUhFa3A0dmdqYzVFLXhJRXFhMlFMZjY4ZXNKWHIzbUJvRkxsNlJtSXBCczhGS3E5MF9fT1ZXeGliTHlFVlZvMl85ak5yZmpKU3RRYnBNWmMxZ21yTUpaemJIZ294dWNRNlVjOGtJWkpLckxTWU9UZXRnV0FNemNGdnVBZTczdUh2OGFYOVFTUHFIVzJsUHlqVDJFLWFBc0hBSThIazJpbTc4TFhQRHo5eDgzSE1PZ2lSUnlsTHhvclJLRGNiU1lHUUlpWHEwZEl5RTFmZzJqUmF6NWFFNzlCaHBwVWhvcmowZlpFRmpiTTJjQUlSN25TQllmdkZQYTNMdWxKQmJ4cjdaTTJWRTg3LU14eWFIamJsWm85cXNBaWhCUWVrQjRzTmVzbEh3WmZBUWfSAYQEQVVfeXFMTXpvUmowYUVzWFY5aDIyc084SHhZcmI3YmllT3VLa3h6ZElLalQzaG1PZUFLdDNCMV9HY050c1ZNQzZSMUJFS19RdGN1UHBPaXlwYlJkcWxTdnNfbGpoaEsxVHIyRXZzYlZlcnc5eTBnZWhpMFZxY1pHaVdVbEFUWGpMaUhTd1dYOTNUMGZOYmRmZEdvVDVTbnZaN0pnZzhnd01DM3M0eVU0SlU5dW1BZkZZMnpoYURHZE1xN0lUV2g2T3JNZVRDLTl3MjhSQ3FUV0F3REhvNHdBeTRRdjY4TUhCRTU1dmlubVZBZl9zYzNxUHlGdDc0bzJqVV8wYlNhZEhXY3k4YVA3T3V0dXJ5SkFrR3VOdHhYWnBwMGdtSTN3S1ZmZk44YnZQMVRfdGFlNDRaaUN0aXdmcU5uUmFYT2JHX0F6czF2LXdfRGJrX3JQSWdPNmJtWERSNTBQNkpaZURsME5CUUt3RnoxOEtLNDAzTlpPMnpMVjE3NHplLTA0QVVhRjlnYXJaeTZBN2xabkc1dU5PM25tZEc5Q0ZYWFlRLVozUzNwaFlneFBQZk85c2pMb2R6b3M3TzBRajR1YzIzMWVMTjVTcEp4NGgtMklCMjN1NEpnNUdHOElQR29DWGJuaUNHOU9DTzExaDJFM3BCQS1qTWJEZmpPWkRmZ2k1aVB6?oc=5",
+     "source": "اليوم السابع",
+     "date": "2026-12-24T00:00:00+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "What Is A Data Center And Why Are So Many Being Built?",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wcENSV25ialptRXVqa3kyQkk0blJ1aDktS0hIR3ZtdElDZmlacUM2aEJKSTU4TjRFRklxOUwtOE5nZm1xcXRXa1Ixemx3WklsRXpBQlRlZVMzLTF6MlJZQW1Ca3Q5blowT0VydVlpUXNVVHZXcFpZVFln?oc=5",
+     "source": "Forbes",
+     "date": "2026-12-23T23:56:12+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Hancom With Patents PQC Web Encryption Technology",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVzFDUHR4ZVJZSENRLXptYUxwODMyMDJNMk83RmJNN0YxQXVrUmNMWXdYSE5GTjE3VTVGcWlMVDZBNVBUZ25LMkpCVG5FTlZ2amFNWnppMVVZUTdaUHhMRHFoTGlpRnM?oc=5",
+     "source": "THE ELEC, Korea Electronics Industry Media",
+     "date": "2026-12-23T23:51:15+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Micron Technology Director Sold Shares Worth Over $3.9M",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUDRsNGRFMjBpV3FZYUlLTDFUaXB2dG9NSW5QQVNZQ2h2c2cyVDJzMnZnTmpjY0pISmk0UmhLTURFVThIZGgzWldkMmNhZXQxSlpTbEQxSWVaTXRIZlQ5R3A3NG1nWEdoQjBsZkE2aDZtdlEwR1gxV2Zha0hhcFN5ZWlfQml5b0ZVNy1RaWgxdFVxeE9zdUhQb1VLVmpLb2k1OURlczMwOUU3cmhzcXRGUXRRbjBZWTQ?oc=5",
+     "source": "TradingView",
+     "date": "2026-12-23T23:50:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Detection Technology buys remaining stake in DT Imaging",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXRhc0NXajRYN1BHbEdqRFZ3N0FrTkVzN2FNR1gxaExoSEZETklObUJGRUVsRjJ5RkJJWjRGRl9XLWFpR3JneHlnb2dNVzZsbU9pUUxCa09yRmY5S09aR0ZoTEVRTWhyNUxnam9vV2ZCYjdrLTUySmdxS2MzVV8wUkRYLTBMZncyamJ0bmlrTTNfQkFGYWp4RmhtUEFSUmF3SEJCS3ZmM2JILUV4VEE4R045OW5ha1BRSGVBMmhkdnNqQQ?oc=5",
+     "source": "AuntMinnie",
+     "date": "2026-12-23T23:37:05+00:00",
+     "lang": "en"
+    },
+    {
      "title": "China Proposes New Export Controls on AI, Biomedicine and Photovoltaic Technologies",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUjg0UzZFOEdLY0ZWOWd2bnF3akxROENNcnB6c0xqd3l0Y1hMQURHY1pSbG9QUUtHc3dkdTJQWHFUUmhYTGZVbkdkZ3ZHUUd0b2ZZSUc2LV9aSzZ0Z2RuN1poWE4tT2hQMWdMWTF2aWFxaDBac2lvem5QODRnZ0hNeDA4dVZHTlk?oc=5",
      "source": "JD Supra",
-     "date": "2026-12-23T23:32:03+00:00",
+     "date": "2026-12-23T23:36:12+00:00",
      "lang": "en"
     },
     {
      "title": "Gravity Medical Technology Secures CE Mark for Supernova Stent Retriever, Accelerating Global Commercial Expansion",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZFB6OXpVRHljMW9jRUpsbGtDRkQ1Zm1VUS16S2lyUW1zYTlkbk93T2xxeHN1eXNvS0FJYlNvMmRqSjdUX1d1UjZuZXRhTEhxUG5jWG9oUVVfcDVRVUJ3cUhQWEZTcFc3X0ZfaTd4bnFZQWdvQllqd3NuRVQ5YUNCV056UWsxenNQVE1TSG56WWhWM3Iyck10ODZCWTRaWWVlb1doOXVQbU45aTBtX01lV3R5OVNhQjFILVpMSndGQnRKdktoeWJpWjRmbHkzaHc3WHRWLWhlMTE0dXdmcFJmbWhUQjJyZ25RRXl3SDlzU0xOd0YyMk9PdHRzdmFxUHZ5aGtR?oc=5",
-     "source": "The Courier-Journal",
-     "date": "2026-12-23T23:27:02+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR2JZY3cwdzNmLXl2b1Iyc3M5WWc1Wmt3NjVwWVpFUUh1NUZvQUFrLVphWUhLWm91eThraVhCS2VudGtvTUJNS3VjbllkRGZnNm1PeElmaWhuMzhnUWhfd3NGeXB4aHNTV2RpQ1JTZzBhNDF0M2xReXl4TjBWZDFXVi1mTFRaS2tZQ0NOYi1OcElhV3ZhNmdBY1Vna2hCTmFIaUJhN0s2cG9BZjFxUWFISUZQMU9fM2UyTVpXWnJka3VPaVFHWi1mUUR1RzFvNVZoMkNYMDRqWW16emdaZ21BQzUyS29uUzlaX2p2Vml3RU5KQVdKS1RFbQ?oc=5",
+     "source": "St. Cloud Times",
+     "date": "2026-12-23T23:35:02+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "High school technology, wood-working students use skills to aid Guilford Community Fund",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbVd1N3NKMFgwNlF6TzF6cmtqYlRTQmJfNVU2cWRnSjNTcUI4SzBnaWJ2Q0MxS2NRV3F0YWZLMXhHN3g0TE1YdDBFWWpfOXVsekdjR2tOQzBGbUhpRDZHdzE0d0YyR3pzWDQwMHN2UHpZbG02bUY0S2Z1VHpyWTlFMDNqSVFzNzM1bTlTUDJycFl6MmNNV3Z2ZW1jMkNwVGF1WGV0YlpZWUNLRGltTTNHT2hsOTlBZDhmMjYzaHVHQkx0eF85WWpncU5aYm93SEY40gHWAUFVX3lxTE1XWU9yemJTVzhVUkxSb0NTYl9OMEJKdTBoVnJSbU1qQTNkNW5GZUUxcnNHZG9MVzlMazR0c1l2X20zbE9aZXg4MzNtNUF2TTZhclZJRWZOREthYlB3QTdOa0FfdVMwclZzRXVueVBpLWxWUDBhOEplQWEtN25wZlFnU1RUZkh2MXpXY3Bhby1fNzNTM25Zdk1pb19jR0lkN2hXc3pNR0FzSnFjTUpIcXZyQ3ZQdDRvTEpQUVpROXlxU1paeGhNcXkyejVpeldTaFJXWk5hUWc?oc=5",
+     "source": "WTNH.com",
+     "date": "2026-12-23T23:17:44+00:00",
      "lang": "en"
     },
     {
@@ -323,7 +526,7 @@
      "title": "المسؤولية المجتمعية والتقنية العميقة: شراكة المستقبل",
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16TnVTZ0QySzJncUVwOFIwZzMyOXl3TldDVVJ6bXBXR0Itd3QzMDgzN2Y1TTVOZHYzMWNzM0hzZVJzNWJ2SHpv?oc=5",
      "source": "جريدة الرياض",
-     "date": "2026-12-23T22:55:28+00:00",
+     "date": "2026-12-23T22:54:40+00:00",
      "lang": "ar"
     },
     {
@@ -341,13 +544,6 @@
      "lang": "en"
     },
     {
-     "title": "وزارة الخارجية تنظم جلسة نقاشية بين علماء مصر في الخارج لتطوير تكنولوجيا معالجة المياه والصرف الصحي",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54NnVYNVIzbjJlcURxWkx0dnZuMFJValJsZUJLTUlxcVc2X0JBRDN6Q2k5dDBtRnF5eDFPbUY2VFYwd3h6aGZfS2NOLVNUNjhnRlE?oc=5",
-     "source": "بوابة دار الهلال",
-     "date": "2026-12-23T22:30:11+00:00",
-     "lang": "ar"
-    },
-    {
      "title": "Credo Technology Group Holding Ltd Form 8-K: Departure of Directors or Certain Officers; Election of Directors",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakxTazhtcXVGR1RvMFB0WW54RXNLeDZ4RllKRDhMN3BaUGdRQ3dsN0VsZnM1OW5KQTVNcmRCbzhXNWZFQWxEVlBWR0ZaMS1Zd3g4cDlCV1R5bWJ4OXYwLUJBbDdOQVY4bzVzN1ZRUERNMFBXcnY1OVBPYUFwS2xYRU1hQ2t1d1hocnhIMVJrbzh6SFJzdTc4alYxS3h6Uk52QnRlblFJb0lEcVBCUFFWTkg1U3VvZw?oc=5",
      "source": "Nasdaq",
@@ -362,10 +558,10 @@
      "lang": "en"
     },
     {
-     "title": "Economic Club of Las Vegas to Host \"Energy and Technology Develop",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEVnNThFcndzakNJTFBUUVpVeGktNEtVTTFkZTdYLUpJaE9TM29SVDFlU2YwVTl0MzdLRGJUakN3VXR3ZUhfRVg3REZ5aExSR0d5QXJUOWZrdk9XZ3IzaU4yNzlKR1pEektiT0ZMbjNlNVctZk8zQVZlNkptMnV5aDlsTDhwXy04YzlyMHQ4RnRyYkdLbW83eE1MMXVVdnZRbGJMZHJ6cXZzNFdlNnhQYUxqUQ?oc=5",
-     "source": "The National Law Review",
-     "date": "2026-12-23T22:17:53+00:00",
+     "title": "Artist and writer Jenny Odell brings ‘Technologies of Attention’ to Miami University",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaDRjaXZBMkpqVGo4cHJmemVpX3QyTmNlTGh1U2VHR1dOdzJWYnNmWG53amNBRWlaQnlTWm1aWmZrdXh0cVhRQWlnMXNQcUZsRjVxc21DQWtpaFZIbnlORzFiMVBWdTc1SC1PZDVFWE9IN3BUMEVDWF9La3hpSmJUUVNTb1JXMmE1MUF0RUs0OEJOeFFGLUQ0ZUh0TUt5QWQzNEJqdnI2NllpUHdJRXZ3Y1hUT0c0LUNfOFRQQQ?oc=5",
+     "source": "Miami University",
+     "date": "2026-12-23T22:19:51+00:00",
      "lang": "en"
     },
     {
@@ -374,202 +570,6 @@
      "source": "الشرق",
      "date": "2026-12-23T22:16:37+00:00",
      "lang": "ar"
-    },
-    {
-     "title": "Trump caught in chip fight",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNi1relR1ZmJ3Q0c1ZGFrSVc1d3FObUtGZUtMd1VKZ0JVR014M3ZfYW1qWHZYY1VGTzFYUmNfZkhuMDg4TkdYYS0tWkdXZHh6dDM4OWVraW05V0NpVXlvN2U1R2lOMDZBc2IwcklkWG1aVnFYTXhaTDRPcWpEbU5nVEtNTnTSAYoBQVVfeXFMT2ZuMFQ4WFFSUkR4TlZyRUwxOGpBVEF1dGF3S3g0LXNORGZTckRZaU90S1VSOF9fQ3NMa3BndTdld1h0MDd1Slo1c2dwV3VvaldaMl8wQXVkcXlaNHlKM29tX3gzM3JpdWJPUVdhTVU4NktZbFYyV00tUlkwTkNBT3RzRUVnY2V0OE1n?oc=5",
-     "source": "The Hill",
-     "date": "2026-12-23T22:13:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkJveGNtTWRaakJjeWEwTHVUUV9PYngxRmJUdThOS1BxbE5JVHZLMnFKQ0lqYl9ZUXRQWVR3clU4U1NaTnBNeE02eWI3RklNb2tCRGp5ZU1scFVUM2o5UDRnYnl5LUJNWlJ2ZjZ2ZWpNU0pZOTdaN1lId3hHeElnUlBUenc5ZXVlV3VJaA?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-23T22:11:46+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Qwickly NFC Attendance Pilot Expands to All Dodge Classes",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFhuT2JuYkhSZ1RDcVVZTHRKU0hJTHo5YV9BRDVYUl8zTXJJOXF1YTAzRHdIby1uXy1CRFVQcUszOHpla0pPaE9QWDktWmRodE9jYkdSZl9PTjIwYkNiMmNDUmVLbVRnX18tTkdlMTZHb2JoMkJwYS1YWS11OTNXRVpET3ZRRzBiemxRUHZxU0NNZEpoYVlVb2FHY3VZYzk1MlRKanVfUm0?oc=5",
-     "source": "Chapman Blogs",
-     "date": "2026-12-23T22:09:29+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWGs2am5iVUZ4ejVEc013bDU5c1o2X1A3LXpwWTJYU3U4SlpjLWxvZjU3d2pHWU00dmhYRGRiUjM1X01YNUpPTTJrcVhzSkZ1M1VQRWZJMmNvbUI3ZXZhbWFCUlBIcEEwbHdCTTg3WUpGRjN2YmJ6QnZGR2tmMVFOTU82SXlNYy1Qalk5R1N6UVZRdlZjdk50Q3NTWnl6UzFGT2VtWnpLajFBYkx0UTJ3cTM5VGJRVUtUNWxSNGNZcnFCYzRLcnVOeU5R0gHKAUFVX3lxTE9sTzVTOVhjS1RsX09IcDc0U21tTjVSR1ZUZm5PX2l3NnRnM1BzY0txMVBpV0tpd2R1bjRWT0xBa2tTZTRPU0lHWE9hM2F3ajl4SHlYZXU2ZlFncTFoY21GeXRzWURkTjVhMlJDbEtyWUxZdUZoX013X0tQRF9ad09EYmExb0VIWDIyV2ZINUd3OE1kYTltdWFQSDhpQ2ZFTTA2UDMyVVZyOWtOWFlrQXk1elc0VDNfUzhOYVVlYjc3NWIwcVdZb0JwWUE?oc=5",
-     "source": "South China Morning Post",
-     "date": "2026-12-23T22:00:13+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Old Clothing Is Being Turned Into Durable Building Materials: A Technology That Will Replace OSB Panels",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1FGRWRVcFMyU0U3MVhzTzUyek14LXNwQlh2cmRieXRUNDRlZU04UWtnX3VIdkJQdnNCbHZORldfclB1Q1BrNHFvaHpueW42SzEweVBmVU04aUlVWUdpcDdQb280THF4NjA1UUFYRHdadV9wcFJMeVZ1TVAtOUE5WHVUUEczQTloNzlMSmp0UTFVWFhlX0hIMHFmakNXZHdpYUEtTUh3?oc=5",
-     "source": "www.unian.info",
-     "date": "2026-12-23T21:58:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Analysts’ Opinions Are Mixed on These Technology Stocks: KLA (KLAC) and Lightpath Technologies (LPTH)",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVzZLbkhmTGhvR24xT21xU0lmMjBSRHRhNnhIYWlPYmd4X1hCU1VkTjdTUlhYWk9MMkhrLVFmejgwOW8tX0VzZ3lDMTZYaWpleWdzVExXSGYtYU5rODNyd05aaVRxUmhxeThHZVYwWjI1cERLTjR2VHRxMDNzMVI3SmVseS1DZmIzdlVnOFlhVFk3ZmtPMmtYaDNTUDhBWXA0NWFKNjhXbW9IZmNxU3pKQWdmSUU5MThGVUhKQTllN3BFZFFxMVhiQm0yV0VOTEdvSVlHZmJVdnAxNzhjUjBfdndrR29tNkNKTlNkNjNwbE5tSTBIY3BRRkNONEhNSzM3SktpOWVpWnlEY1FR?oc=5",
-     "source": "The Globe and Mail",
-     "date": "2026-12-23T21:56:15+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Microchip Technology Inc. stock underperforms Wednesday when compared to competitors despite daily gains",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSnB6UUNSWFY2SUF6N0RDRXB3SHliOTB1RmtXM05qOWdvWGl3alRzS0FuNkxBS1FSOWFYWk5wZHByWHJSbjBjNWR4ODYxa1g1azJaME50czZPS3VPcU1HWVpHcEJna3RPSlVuLVBEblVSZG53anFfSXZSUVJXM2g5T2RXQURpdFpEZWpLbmJlY3oxYmd6ZENfNjlJbzRYVjJqWVJsM1J2S19mSFptSHlvX1BlX1k0Y2lhdEpabllzTnBlZVBjVEk2Qk9mVzdOM25Kbkk2dTZhZ1NpN3o2VHZESGt0NVI5aTYxUzhzOHJFdnFlLTB4YVE?oc=5",
-     "source": "MarketWatch",
-     "date": "2026-12-23T21:56:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "خبراء التكنولوجيا يستعرضون تحديات توطين الذكاء الاصطناعي في مصر خلال حفل جوائز تكنوتايم 2026",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84NFk0bnp0TlIyOTk5M2UtT0JWLTJ2ZnpzUGhGYW1VbUtiWi13NWVWeUxGeEVKS1loWGdQZ0ZiRkk2aUptdEE?oc=5",
-     "source": "العالم اليوم",
-     "date": "2026-12-23T21:53:30+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "عقد من \"الفار\".. أبرز المحطات والأخطاء التي غيّرت كرة القدم",
-     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOeHh0NzVzTXd6WVN5eU93MlVpaGI4TGh4VmVOT1NtYmFPVExlUnQxa3FBT2ZjY3NwX2hOWkF6SGtWUDdFQTFVckFmNVk3Y3Q2T2NfQ05mOTZOVTJWN1JBdklfZjNQWFNmZzBWaUhnNjRBY1FodlJoYXJycEQ2ZDlUTlg4cEZMUjY3UXl4SHV2ajJOSDBzLWJBVnRlSTdkTkN3YzVlU0lueXhocTk2enVTQTctZG5oVXo1d2ZhWlU2elQwWEpKNkxQUDRpbkFYbl9sTVZRT3J2LTUtRWdxLXF3Vy1aUHZOMkVBZnE3a1VwLVp3alVtemtNc3dYSTR2M2hSR1QtYVE1U21QeC10U1c2Q1U2QkplVXVPXzA3cjBITVdWYVNwY3NjNVB3ekJtMjhScGlnMER3QW1pZHJwNEE?oc=5",
-     "source": "الجزيرة نت",
-     "date": "2026-12-23T21:40:15+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Beyond Lights and Sirens: How Whelen Technology Protects First Responders",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWW5kV1N4SF9PYnV3eUl4NERjWGN5T1N0ZThtZEZ3eVlCTUI4RHlLSUdIQThLdnJsOVdjZk5TVGVIdUc0cTN3M1lRNGt2a3R5Y1VxNHhkTmZsSm1LMG5feFRjckd6VkEtNHUyZVh1dDBLak5iX0FRZVEzQ0hvUm1kM1BINGJYN3MxOHZKdk1URXFSa2FFdTBvMGd2cmw?oc=5",
-     "source": "Police1",
-     "date": "2026-12-23T21:28:24+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3c?oc=5",
-     "source": "The Hill",
-     "date": "2026-12-23T21:25:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0NiOExlUGFlMnpuclRUWXlNclNkQnV6RVJpMkdPaVIxZGVwTmt3MzkweEMwemFlZ3hYOWNqTDA0RHREMFQxQkNEWE11UWNxR2Z6Q00zckNZOVk5TkRSUDI4dW5MTFZ1b1V3UU9EUHlPeEMzdUpUelN2QmZwcTFGT3FBbmVHN0diQjRmZTJDUmRmNWwwY0diclVOTVFUc2ZTZ1pOWlRR?oc=5",
-     "source": "Yahoo Finance",
-     "date": "2026-12-23T21:23:58+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Plastics Technology's Most-Read Articles of 2026",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLVY4b1I1NFM4bUxfN0w1ZGRDZnpPcWNhTkZsSGc2MTQ5cFFSUEVCdy1DaG1XR2t4c0NNVW1vOHpaRVNHcnRzWnNyWmYwbGtVQ3p4LWVYVWUyczR5ZmY0U0x0QThPQkZQNEIwaWRpUzVmamJVRjVyejJkRXJXZEtzSjNLVkY4bFdx?oc=5",
-     "source": "Plastics Technology",
-     "date": "2026-12-23T21:22:32+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Gorilla Technology Group Inc. Announces Note Conversion Settlement",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYWFYM2RjRWVVUUVCcFNETG94azd4em1PNEZWazFSQnFyMHZxLW9IX09DNGpmRnh1YmQtRlluSzNjZVlGTGExdndSc21WLXJDZW5RaUxMVVFOcE82N1BUNXhUak1EcHUzUUQ0V05zbmM2X1JOdUlMeVZBYXZvQ3VZYWV3cHVWV0tkZ1VXQ3h0aDBmbkhNdXpfcVdwUUFuQQ?oc=5",
-     "source": "Nasdaq",
-     "date": "2026-12-23T21:19:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Oasis Fertiss Breeze PlugTray with Advanced Propagation Wrap Technology",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1JfaURLa3g4TGhONDZMN2lMc19DYlQzOWU5ZldyU2lUTkxMb1ItbFpDZ0R1NjRkRzh5OE5nWmxxUnJUTlFkLWp5UVNwc0prRDJlbXkyaWFKb3pjdjY2SUZDNlVBMVdYWGJzbTN1UXktUmJ2Wk1aYVB5LUJpcUhpelYxUi0xNTc4X0RKX29va1NUSmtNc3YwalB2TVd1VkxVWEhRelZTWDY?oc=5",
-     "source": "Greenhouse Management",
-     "date": "2026-12-23T21:16:10+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "مراجعة محدّدات تطوير التكنولوجيا المتعاظم | علي محمد فخرو",
-     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNRGdFTUF2NHJTbmVnaUFPRFk0SlY5ZUxnMFp6Zk1YZHBBQjFISkVZWHBGMXNjRVkteXJpRGlhNEd6cGw2bHVIWksxSl9USTNQd0lIb3c1SWxzYTBlYk92a01obHJQYWVJY0xDSVZ0NWxnemNnT0dJbGdmUGNjOG9icEhVNUpDaVBnN0RWVHliWmo5MDFWczVJQkFSN05ja0pJMWg4MW9HcTJuekV2Z1VXTEttT3FSNnFsS2NqR0trV05BZ0RoM3hYWHRqbnVsX183SnRqdlZYRVJKTy1hYWtoS2JDeUR3bGQ3dmE0YklXTXdMQ2xTamZsVUt0bDVOakxDbEpGUEI1N09EZjhHMG1MS1l3emhGOVE5MU5vSVB1T08xeXdKakVBX2RfNTlteFN3Nmg1UGhNVlpLMUFxMHN3aEtERlk?oc=5",
-     "source": "القدس العربي",
-     "date": "2026-12-23T21:14:17+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "العظماء السبعة في 2026.. عام انقسام المكاسب واختبار رهانات عمالقة التكنولوجيا",
-     "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxOWmpyc1FiRFZVQlgtNnpBZFFweHZkNlljQnRzQVMweFpnaU54RE52bEoyNlpTM2p0ZGRoekVTMHhFMjNVczJlU0MxclVneExmOC15TWF6SW5OdWJDYjVoSW13b2lBaUxpMm1SWUNsb0JuMDY0dDljYTludlVNV2p3Q1ZOY0I4LTRFS1NuYkVoU1dMVmhqdkdKcGNBTER5X1FsUGdaNzR2ZHRKZVg1RnBNVTFOcTNQdFM3RFNZSGRsOXFYX2Nuck15UDZkaXNxZl9yR1cxang3U2xxU2RvcTF3OV9CcHAza1gxd3FUU2FHb2dXYVY0S2lkNlludExjY2NFdXBYNlVLZnY4N0xtb1YyZzIyem1HbG02SXgzekZ6bUtTYUdEanBRU3ppNVllVTAwQlpWeVR1WnBwX05sVVA3ZGJvVDY0M0dYc2dLSDhiN1ZfQ3BUZEw3YTBaSWhwOVp5ejU3cjZ6RUJuWHBySElOZ2RzYjJQX3JxWmUtYWhQWFFNQ3pFOUVjelNPU1ZnWnlfS3UzdzFuS2xLWGMyYUVCcW4tX2laLVJMYXNGMFd3LVBJa1BRY0xVYXZXNmZjQlZkd1VJazlZN3VXeEM1MFBvU1Z1M2wwZkZ3eEhhaXRtV21GUGdvaU9ZbXMwS2hkMjlCVTdXLTRoZmY4V2hFdGdGLUQ3c0E2d3ZVa1dFaFBGUllXYk5SLVNjOHdsT2ZTV2hPUkd4TzZKZzE5QnVkNmwzaVZnN3RMXzY1VDAzZ2w5dHZYelRnUk9PbFc1ZmN1ZUpuQm1uSWtR?oc=5",
-     "source": "CNBC عربية",
-     "date": "2026-12-23T21:10:50+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Credo Announces Board of Directors Changes and Appointment of Jeff Richardson as Independent Director",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTmg1VjFNX0hSUDdGT2xCckV4NXRRLVNDVjlFVDRkYUdkdUFkWHhsWkFLT3pEdmx5YU41WkJyRWF3VzV2WUpEamFBbHBLVlJYTHlhdlZVUmFQbkFMN2VMa3Q3RVNzdXpuM1Fna1FQOTUxWFVSdmNHRlFvSEIyaGhTNGdqR2p0MkltMnNMMGNBbTd5SHZpX2c3Yk1VSnlQOE5oNFFaV3Nmbm9rSHRuRXhPYWhIMllETXdqX2pFU2xDRU9mV3pSZzE5R3A4S2YwQWkzNUNKYXp3VkphQ0lPdkNrbEtDQnJjaFdvd0FRYm9BRUh0VTdoY2hOTWhpU09rakVnQllLSHRza002ZGY1bkE?oc=5",
-     "source": "Credo Technology Group Holding Ltd - Investor Relations",
-     "date": "2026-12-23T21:09:02+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Korea's SK Horizon approval keeps its data centers open to other carriers",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVdMQ3RLQ0FtWWJGQjZrVXlDOG9rN0NuenlWSkJBSnljSGZveXItUXVoTllFN0tfYlZyQjQySXh0WHhUZS1adVlMLWVCZDl1WWhoNEVsWEV5VUoxV2lPeHBPZDRuN0h4NVVlQzlmVkV4LXNzU2tpdXZYb0txamdvcllJaVY0YWdfNnhJVlVITnNiMDlRdXFfVzNYaE1takUwMEFEaE1ycmo4bUtfeTNwdXNpUkYwTXhOWUlTa25LS214TnFZRGNDTVFXb2FZczBF?oc=5",
-     "source": "MarketScale",
-     "date": "2026-12-23T21:09:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Credo Technology Group Holding adds D. Jeffrey Richardson to board as Yat-Tung Lam resigns",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOanVWT09jaEV0bkE1WEl0dWxuaGxWSkU4eElrem1zNHlVQk9LdEFfYzFtbXg3aVFzLWdLOGpfU0NSdkFvZjVydXhiRU8tbVdPTWhmSXdUVmw3LUVSSUxiWmJIckpvd19semZjeGFkR1NXTVBFTGt6X0hQY1E5YVdPeUNHRVdiRFVRbFA5b2ExQV9rbDd1U0ZGcy1zcnNzSHhaRllXTEZNWDVMc2kxVkVWTEE0Q0RqbnVIQ2REY3lIQU5vRkVETnR2WVlmdzBJUXVJRGFzbTNNRXA3OVpHLWluQzg4RTAyUQ?oc=5",
-     "source": "TradingView",
-     "date": "2026-12-23T21:07:25+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Datadog vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjhYVk1zS3ZjODVGRWZnZm43cHIyMmg2ak9uYnpCV19BUWtNRm13NnlmazdVVGxVS0l2ekxmVl9nREtMX2VVSEhJUTFja2dkY2JDamh5RWc3cmJUNU05dURUTG9ORHR0SnFKWVpidjg5N2RkS1d3ZldZOWxzSkVhM3ZNY0Y1OWdtYWFOVDBaUEZ1aElsVlE?oc=5",
-     "source": "Nasdaq",
-     "date": "2026-12-23T20:50:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "سبيس إكس تقيّد سرعة إنترنت ستارلينك بعد استخدام أوكرانيا الخدمة في هجمات بالمسيّرات",
-     "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxORl9Yb2Q0dXJmQU1IQzhvU2tFLXk3UVQxZWp6LWNpSG03REM0ODIzVE16ZGdsckpKMmJ4ZENPcWlOaTJmd01zV3BsUUQ4TXFVd2M3b2I2NV93d3JsWTZYc3RhY2VwdVlqZFRmdnZ0aWF4ZGJ6ZjYyeVEwT1ZYcUdFLVVBeDJJZ0NuWllPdGcxckxiX1htLWVGc295ckc0YVFrd0J3WGcxQ3JZU1JRWnI5VXRDak5FNmtWaE50RVJtQnlfX0dYdHRfcWhMWWxrX1BNMnBRUnhQUjkxUnh1SnFydGZtQjVrbm1ubEk3STVWeWFPczE1VnB0eng1TE9DSWJzMUVJR1U1c3BIVFhQcU9URUJfTldfVE9jVkZpOGdubFIzQXliVU1JT2xrc2pmSi1FanB1NEpGRzBmSE5JdWFFTG1idWlLUnhjOE00RXh3bWpyNHg4bEhoOTQ1Zmtna1hqdTZjd21aZXBUekQ2aFdNOTVMTFo5aEk1SVZJczBfZm1yaFA0Q0o0eWpYeW9XZDdOY1A4eWpQblI3NnNjSkVXRjZVaHhuNGZYTDBteHliNEJQcTNkMDNMcWJja21hQ2hsRnVlNmw1b2dCTVp2QnY0NDlmWG5vWEc4eWJQbUx3aTN2VFY0cGs5eUNiWDkxVmUyUFpQSnJrOFh3NDZVNkRFUHpiUUQ3LVQ0cDVYUlRsMGg1SFhXSG1Zc0pNQUx3STVQYUpOZzhmUUw1cTh4S1RKaHNRNnQyTzZkVTdSRU02VVloamtsZzZZMy1fT2hkQk9rT1RpaXZwSkRFODJHTjVyaWkweFlITEZWT2MwZ25jbWNvcElmUC1NMnlZR1d1Mkl1RTNjRkNIUVI4WVN3Rk1ibThtdy1JZw?oc=5",
-     "source": "CNN الاقتصادية",
-     "date": "2026-12-23T20:48:36+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "License plate reader technology helps HPD find two stolen cars in two days",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNWVib21tQnRRc2x5QnJWRkFRVC00Nld6TWFvZjM1VlMwSUVmWi13WXJqUWk4b2c1TjhxZHNzYXZCZVVNaEd5VERzaGV4alZTRGU3aTM1cjA0d2VKY2UybXlvMTQxVk9YNTdIbXktd01kUWQ0NVliQi1aSTNsaXlWM3hrT0lGS2lONk82SGRTaS1IREt6RVdLYmppQldtRWhBRmlOQ09DYTZCaTVMSGZLbm5vXzFtZzJ2czA0XzFBbTJDZ3dDMkFwTzFzbGdFVFRiblJ6c0VQVmN5cHY2cjUwMmNvVDBLQ1ZlVEpWZVp6UWM1R200c2xN?oc=5",
-     "source": "rocketcitynow.com",
-     "date": "2026-12-23T20:39:32+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "آيباد Air بشاشة OLED في 2027.. آبل تستعد لتطوير أجهزتها اللوحية",
-     "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOd3AyYW5mS2tXSUNybFhmaXNMTGxKQ2Y4c2Y2SHNBQ0cxdjZQSUgwRGNqQmU0WHZFYlBMQm5HaE9XSkFkc0o0Zy1nVFhCaWRnR0lBVU5kd2ZPLWZkSVpMa0JPYWRaWEk2T0tpT214SS1ONm95Rm1Vd1h3UnpnY1kwVk9YTlR4S0lVRG5ySnRHWG8yTllIVy1qX2dfV3JFWDZoQmgxd0I4Ry1WNzNzck1LMkdyWWo1Mi1wSWx1ZjhHOG4wNEFWaVl6Qm5FeG9JSzZmM1VPTUhJak56b0Z2NDNxWENKWm9nMlEwS1NTYzdtdmM0aUhFYmdFemthbG14SkF1Q2lUaWhIb1NXekRsLWk5Mnp3U1RLdVBHOWV4NHNJYXk1a3ZkbmFkYVRwTFl6M29yTGRrQlluZVFGZExPRklVMUxLTlNLQXFwVGE5WnE1eUsxSGFNOVVoNWpLWktyTkdha3c1Z2I3R01yeS1WaWRUZkhrbXprVkcyQ3ZyZWFuczJGU0tqcHhqa21IRFFnVUx0MUhYdXBaOF9hODZNUzQyVjFpMW1idHRvMC1MdWtxczJEdlRydXJoZnJsbXZfcnllNTl0NU8yLTExY252MHlSaS1KdlpNVHRqcTFkNGdhUk5rT3Zud2pLVkstSkR1TVpMVHdCMDF3?oc=5",
-     "source": "مجلة الرجل",
-     "date": "2026-12-23T20:37:54+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "'Technology Is Constantly Evolving': Latham Served Clients at the Heart of the AI Surge",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQUYyVHU5bFBOWnI0ZFp1dDdJMUcxRzlOa2ZTLU9zVkJ1NlViM1FycXllYnp6YUJ6TFJTMjhtV2lSaXJlSnkyWVl2T0ZtbHdHenhIMk5HTXlReXplR0JTa3I3U2lPam5lSzdvZVdFTlp6eTRfR19rem40WWlab2VsbGduTWxBejNwVmtyLXJfRW9MUjdtd2JfUU5sTjMtYXNFaUk5MUtpbm1wQ0JUXzk5bjJsYkdEZjNXSVVlc3J6dG50dUZmSFdTTGFRbw?oc=5",
-     "source": "Law.com",
-     "date": "2026-12-23T20:24:12+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Congress Urges Banks to Update Encryption Technology",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlhpLURjS25rRl9fOFhMRWJQSGMwdUFRbV9kWGdNOHl1R3BiNjdUbGx1QkQyOXI2TDhsSE0xaWZreWZLRVRHTk1WTmlFMmRwYkZMa3lSZHZBWUsxWHhZaEltYUNsMUxSb3lzcC1xSkFuaUs3MDVvZXpNTUdsSHVrOU1Nd085NkRfZVNXaW5LX29rWk5iWXo3bnBR?oc=5",
-     "source": "PYMNTS.com",
-     "date": "2026-12-23T20:18:28+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcEo3a1NHSmtxQ1hPLUpTS0RqUVhMVzZnQWZmNjRTSVlLNVJ0RHowVXo1WlBucUhHUk9CRzdQXzJnUDgyN296ZGlIUU1fRTNTdkJCRFVNUjhaeG5GcjQzazltWXE1WWJsSDdxcFBxOHFRVnNWSmVmMXoxSjVNb1Jnd1hhdG9sTWloM3oxNVJPblJHTmNhV2dBWU5HVEVGVGV2aGtN?oc=5",
-     "source": "Yahoo Finance",
-     "date": "2026-12-23T20:06:07+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Exploring the Possibilities of Technology at Seidenberg Annual Research Day 2026",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczdsd0JKaUp0em5lN2xxRzdBSkRvLVFhU1ZibEI0UW16SEMzeF93S0c0eXNqUDNfeGswZHVPVVg5RUR5TktOS0ZqYU9hT2kyN2U1MjU1TUROd2JIV0thM0RkWE5UeWVCempiaWtMaExxcFpLaE5ZLTBIeENMbGl1dTVjcVZLbGM1V1hfR25IVmt2aXREOEJhWHA1cllCb1hq?oc=5",
-     "source": "Pace University",
-     "date": "2026-12-23T20:03:35+00:00",
-     "lang": "en"
     }
    ]
   },
@@ -578,11 +578,102 @@
    "name": "أدوات ذكية",
    "items": [
     {
+     "title": "Top 10 AI Tools Learning Apps in 2026: Advancing Practical AI Skills and Digital Learning",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLV9fUWZSQXpCNVJUaThBaXh4Mm9NakVlekxXNktwaXZ5SHlXSEZ1OFFISF9nSm82anJGaUsydVdhZzVpSkdsUHBkM3RzSFVESU5JQ09uOG84NFRMOTVJY2hkYXYyQ3Y2bGhQclpYRkFSeGtUaTF2ajNubDdnSWZ6QmhlLVd4XzlkTDN5QWoxZ0g3V1BCT2JzQlFlT3JnM0lOR0lhMmRDQ01nUmJVVWNsM0JrbzVoMnpzQnNZYWFsWFdSdHQ3c0JzV2NB?oc=5",
+     "source": "EIN News",
+     "date": "2026-12-24T03:28:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Cloudflare reports 3,000% surge in cyberattack response calls as hackers turn to AI tools",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaHJuejA2c3F2RGNIM1MxOXdlRjRjYm9ETEl3VFV2ZTJNMFJKc1NaV0tkVE8wd3ZoeFJ6U2VWajZRUVVESWFDRVRmb3hfSk10R1lfamVDN2xmT0s3Yzh5cmRwenVld3hpMktzOWZzTm9zVk9jTmNwa3BVRnJHNDlXckswV0hhR3RCR0tjS1FpY2poWE5jTDBENjV5LUhocVlKR25CR2paOXg5R1dIcktEc2xzWkR0MVRtVEhxQ2VJb0xpNExyUXRLSUVGYnnSAdIBQVVfeXFMTTRtaHpzYkgwUjRiWWhqQnhTMl8wQkVWdHJiSDVDdmV6LXpkWUh0bHczT3RVSk9TM0xMMDJKemFhcVlRQlJuUjdXMnh0eHJBT01VRkpHb1R5WlVfb3kyb3huUkI0eml4OFhRbmhBZFNCcGdYVTlGX2NuMEdVOG8wdHJNa1Z3QXBTQzc5YlVXWU5jRXZfejdmeU5sb3p4dGpmSEIxcGhfSWNrMUt2cUN5V2N2c056eVlmSV9FY0hkZVFhWnVTMk9IM1VUN1ViV2VtYl9n?oc=5",
+     "source": "Firstpost",
+     "date": "2026-12-24T02:25:44+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjA5RUhzT01XWWZHTFd6UjRBb3ZSS2lxTWZ1bVdvdHRIakpqWjZqSWZyX2VjTFU1Y292YjctcTNjZjF2eTYtR3BHVVo5YnZQS195bEZsMEdOTXJUbFJNeDdEb0ZfQlJFUWtLLW5jVXRfU0lQT0QzNENVSHlXb1pzOXhPZ0NhMUp6d0kxM2JMMENNV2NCYTJHWmprdTRQUHFrd0tEdE5xR2NXWkJ3RHkxZkVPMHBOQQ?oc=5",
+     "source": "Bloomberg.com",
+     "date": "2026-12-24T01:00:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "دليلك إلى Google Workspace.. المميزات والأسعار والفرق عن تطبيقات جوجل المجانية",
+     "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNOVZrbzF0eERhRWlFMDFGdFE3UkN6Nk5oTVhJWVdlbGFobTZCb3pFRlN0cHpLZ2lCYVNwUzgweC11dHBJWHVTS3ZVTGpoTXlja1ZUbzVSUS00ZWQ3NndHMXVURV9Cc2ZrQi1YOWdpRW9YOHJBMUZRSjFnNWk1UHI5eXktLXlhMlZBa3h6WWYwMHRqNTZiS2NrUFh6MFRmTEZwci1xNTBUS3I2RzNDM0R1dHN2ZDZEMTdlazQ3U3pHTDhsRnZvQWQ4RlpkVWp2N2N0V2J3NXF1YjJuVEk1c0JHV2J5YmRFVUo1bjQ2TEdxUXdPMEdrNG91Y1RrS19SWi1kaE12THBWMkJKNVk1NFlQbTlNbkNPYXRBelR2RmVQV1RUU1R6RGlqUEdocHRWVU9GSGdxQjYzQzhyUE5seTNCc1FtU3M2bDVxR0ZxZk9haW9icTRxalQ0Q3BjTnpkajFabnlqQVF5RkFDR1BCMFhhem04Q25RUTJkaHU4X3RBLXZPN0EwUEZFRG9KTVlBc3llOVBWSUYxc1ZIa09OdHA5XzRxZEhwd0tBWHBaVnItUUM2TUJQN2s4dXdwYmpZc0RGV0lFYnY5Umdxa191MmJhcEtSa9IBzgNBVV95cUxOaDVPeV90VmxXR3Jfc0pMVG9NYmdac0p1aHF0bFlJOWR3cHBlaWdmT2NEQlFaZ0E2NGJCVDVuckNzTEFIcU9yV044TUkwdWZmbWc0U3g2dm9JQlZyY0RudTZBUms5aEtpTXJVMlYwd2s2d25Pa2ZRYWhFSW5SSWgwOUxHSDQ2dDE2cElYVnZLR3E3dnViemxUZWJkRjhRWl82ZDdrMWpkNkU4TzdLaEVrd1dpT3BvM1lWYm1uTkZYU3BHS1NtQjU5X2xodGFzQmZ2UUpESE9xa2gycHdoMUp0WTNvT1VTY3ZpZmRxV1JycF90czJnNkQ4SGdNNFhIa3ZBOFByNDhSV3pRUm4tb3ZsWUVCRGhiSVd5QmhmTVlkenNPR1pic0FESVNWZGZ4S2UzWF9LaS1ZU0Rfbkt4TUQ3RkJZNFFCZ0ozdU5EQzJiekRJQjljY0R5U29rVkZwN0Q0R3h5X0N5YlItUldndXlSSEtOT1pONDlyekctc3U3N2xpUFVfNFRqTVh2VGlGd0c3OFFjRk5yS2J1cWtUNHZLaExNYjJRaGQ2eHZzSnNrX1gxVkVhSjJHYUxuRnY2d1VHWkpYbW50T0lVOG1USGc?oc=5",
+     "source": "اليوم السابع",
+     "date": "2026-12-24T01:00:00+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Can Learning Machines Priced Over 10,000 Yuan Survive Amid Rising Free AI Tools in the Market?",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xZl9UMDFIM1paV2Z5eHlfeFNIMjctSFNGamN5YWZVSDFpXzV2dkR1ZS1JaWJvSjlTMEJoM3ZaRU8yUEwzc3J0MC05bEtIR0poSjdF?oc=5",
+     "source": "36Kr",
+     "date": "2026-12-24T00:42:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "حقق دخلًا شهريًا باستخدام الذكاء الاصطناعي.. 11 طريقة للعمل من المنزل",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qeENiODNhY0pVbXBxR2d6cXR2MHhCSlVwV0RwVmNPRDkwVnEtczRtdG5nNXJ5WGR1clI1aF9WVHVUYlZWMmV4ZXp4UWowYkhfWWtjTV9MZ1AwNlNM?oc=5",
+     "source": "الوطن",
+     "date": "2026-12-24T00:32:50+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDNDcll4UHFtYXUzQXdoSFBzU05DbXk1UHVyQ29WT2tPUVZ5azFXTngxSlZFX0g3T2hoM1RfVHpxZ3RiTU1nQ1p2VkVINGRMTVdOSXZUNnlNMFhlRHhkMjlaOWhDdkg1eE92MHZJaURIa3FZMkRJUGtXSGVaTXZJQ3dWV1JDNWNocEtlX25QcldfQ2pHcmQ1VHln?oc=5",
+     "source": "Business Insider",
+     "date": "2026-12-24T00:29:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "الـ AI ينقلب على الممرضات داخل المستشفيات.. مناوبات مرهقة وعقوبات بسبب أخطاء تقنية",
+     "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxNem9SajBhRXNYVjloMjJzTzhIeFlyYjdiaWVPdUtreHpkSUtqVDNobU9lQUt0M0IxX0djTnRzVk1DNlIxQkVLX1F0Y3VQcE9peXBiUmRxbFN2c19samhoSzFUcjJFdnNiVmVydzl5MGdlaGkwVnFjWkdpV1VsQVRYakxpSFN3V1g5M1QwZk5iZGZkR29UNVNudlo3SmdnOGd3TUMzczR5VTRKVTl1bUFmRlkyemhhREdkTXE3SVRXaDZPck1lVEMtOXcyOFJDcVRXQXdESG80d0F5NFF2NjhNSEJFNTV2aW5tVkFmX3NjM3FQeUZ0NzRvMmpVXzBiU2FkSFdjeThhUDdPdXR1cnlKQWtHdU50eFhacHAwZ21JM3dLVmZmTjhidlAxVF90YWU0NFppQ3Rpd2ZxTm5SYVhPYkdfQXpzMXYtd19EYmtfclBJZ082Ym1YRFI1MFA2SlplRGwwTkJRS3dGejE4S0s0MDNOWk8yekxWMTc0emUtMDRBVWFGOWdhclp5NkE3bFpuRzV1Tk8zbm1kRzlDRlhYWVEtWjNTM3BoWWd4UFBmTzlzakxvZHpvczdPMFFqNHVjMjMxZUxONVNwSng0aC0ySUIyM3U0Smc1R0c4SVBHb0NYYm5pQ0c5T0NPMTFoMkUzcEJBLWpNYkRmak9aRGZnaTVpUHrSAYQEQVVfeXFMTXpvUmowYUVzWFY5aDIyc084SHhZcmI3YmllT3VLa3h6ZElLalQzaG1PZUFLdDNCMV9HY050c1ZNQzZSMUJFS19RdGN1UHBPaXlwYlJkcWxTdnNfbGpoaEsxVHIyRXZzYlZlcnc5eTBnZWhpMFZxY1pHaVdVbEFUWGpMaUhTd1dYOTNUMGZOYmRmZEdvVDVTbnZaN0pnZzhnd01DM3M0eVU0SlU5dW1BZkZZMnpoYURHZE1xN0lUV2g2T3JNZVRDLTl3MjhSQ3FUV0F3REhvNHdBeTRRdjY4TUhCRTU1dmlubVZBZl9zYzNxUHlGdDc0bzJqVV8wYlNhZEhXY3k4YVA3T3V0dXJ5SkFrR3VOdHhYWnBwMGdtSTN3S1ZmZk44YnZQMVRfdGFlNDRaaUN0aXdmcU5uUmFYT2JHX0F6czF2LXdfRGJrX3JQSWdPNmJtWERSNTBQNkpaZURsME5CUUt3RnoxOEtLNDAzTlpPMnpMVjE3NHplLTA0QVVhRjlnYXJaeTZBN2xabkc1dU5PM25tZEc5Q0ZYWFlRLVozUzNwaFlneFBQZk85c2pMb2R6b3M3TzBRajR1YzIzMWVMTjVTcEp4NGgtMklCMjN1NEpnNUdHOElQR29DWGJuaUNHOU9DTzExaDJFM3BCQS1qTWJEZmpPWkRmZ2k1aVB6?oc=5",
+     "source": "اليوم السابع",
+     "date": "2026-12-24T00:01:11+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "What Your Written Security Plan Should Say About AI",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUptdHZYWkQ4NldUWUQtQ1dhZW5KbU9oUDJtZUlCd2VjOWl4RW5oM3J6VW94TW1DYVdfUW1pVjhZVVpEdzlUY3NqNEh5U3BBajBtZk5JME90dmlLSTdOc21vb0h2VkFKalNaXzY1ZUk3OGVMMi1vbmgtLW1mRjVTRkwzR2pxbUxnMmFtU1NzQlhia2R6NlNIaDBHeWdQUThUNFJ1RjlIM2E?oc=5",
+     "source": "CPA Practice Advisor",
+     "date": "2026-12-23T23:50:06+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5",
+     "source": "SiliconANGLE",
+     "date": "2026-12-23T23:38:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "AI in Action: Practical Tools for Your Business",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzA2cFVsdi05OHE4cFlvVE9wT05VcU52WFZfelVWVUt5V1ljbUNTZENoM01ZM3U1aDRlbWNFR3Y5SDFrdFlUb2ladXc2dklpUmRoYUR0UzFhWU1kLUxDZnVZX2ZHUnZVbWxCaWpyUWFLVlhSbXp4UzRxT29JTmdJaFo0a0g4Y3lTdUluX1BTNE42TE52REVyamJxRTFyWmU4T19DU202c0pEczgwN2pUMmdKMDlxZUJ3bXc?oc=5",
+     "source": "Superpower Daily",
+     "date": "2026-12-23T23:36:37+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "AI tools for small businesses",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHRaWDRBQ0F4UGNJMFgwc1FtM3E3ei1VZGNvWVcwR1o2ZERMNzZyUHc0c1NxWVZmblFQMktmSGQzTTlvcl82UnFBS05GbTB4SjVPVFBXd3huSnN6c3FOT0pXcGRqdFRYclgzdXhLT1JqTHVjS3hWWkhoelA5c2lLc2dsaksyNE54M29fWGpIZW9ESUlkaU1UZzZxRmJ6QVEwMV9j?oc=5",
+     "source": "Superpower Daily",
+     "date": "2026-12-23T23:36:36+00:00",
+     "lang": "en"
+    },
+    {
      "title": "الذكاء الاصطناعي لإدارة الأموال يثير مخاوف البنوك...",
      "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxORkNtd0JaY1d5TWlVVVA3d0hfTmFYXzBkblAzUmw2UENYTkxtUjgzelV2QXpQWUl3Y3gwOXRwWFVhSHFBdVVDVGU4NGhZYkRUNHZFakZHTmVZbUlLaTBoMC1pSTF3VUpUenVQWHdRbjBsa1U5c2lYS2hrdThVMTJESGxxX2JQWWs2SFBVblFqLVlrbzJycTE0SzEteHZkdThjcjRhdE9nRG9UUTI3cjh3RGlXekJaNDgzV0lXXzdXaEMyQlpfbnVxMFZxUTJZX0xiRWFyMEJmbW4yR0pSTmJoR1JvRUY4N2ZzQmFaY25VWk8tbUwybmk5UnBYRGRvQUJmNVVaTEh3U3RPMVJZUlppaWNycGVZUDJmVUFPd19rSUpnWm9CR2dJZGVHaUYyLXV1Y1VyLWFKRDFQWkh5SDhwSTloMzJGY09KTWNZTFgwZ0ZrLWRFd1NVa3RBc3JfS0pCYnBFejdMNFJjaUxoQnVSR2FKZjkxUVhJYVltWmZqYUo4ZGJ1N3ktNkZpNS1lZ011M3hSOEVGUzB5RFJfd1o2OGYxOWpVS1hjSnpqUlFuM29Tb1FCZ0kwa2owVmhxcDh0ZzVJeWNJV2NaLTdYalBFQ3ZSQ0J1WklYRVc0WE5od3BpT19mNUYwekpzOXByZWQ5NnNhM2tlQnNIRHBnbkRLazFoSnNBTnh2bHhoV0VtRHp0ZktZdVdUcG9hcHNfaUhEVWZXUmV6NUZJSkZJcnZITWNFRUY?oc=5",
      "source": "جريدة الغد",
-     "date": "2026-12-23T22:24:34+00:00",
+     "date": "2026-12-23T22:24:49+00:00",
      "lang": "ar"
+    },
+    {
+     "title": "25,000 Kaiser Permanente nurses end two-day AI strike without a deal",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcThLOGxrQ0w5SFZ6dmJoMURPSmg0aU5nU042VUs2NHpMcHRoVG9CZ0Q3cTJDUUN2UUF5RmtMYnZCMTB1R2FlUE54dXY5VUZoeFhITDJKVWFvRF9pMzhHa0xmeUFfX1BuVkQybzRtN3NRbDgxckIwVGxNRGFQYTFFZkdkWEtxeHJaNjlFRXBHdFFJbEg0YnpldzRB?oc=5",
+     "source": "Arageek",
+     "date": "2026-12-23T22:18:25+00:00",
+     "lang": "en"
     },
     {
      "title": "AI finance tools cause concerns for banks",
@@ -613,13 +704,6 @@
      "lang": "en"
     },
     {
-     "title": "5 AI recruiting trends reshaping hiring in 2027, and what HR leaders need to know now",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXkwWEcxRWt2YWVXY0lnLUhmbm1GOFNXeGU2QTJldmhqSGljX0ZCcm9BSktVRVlVVFdaY0ktZ21uQXZXel9KWmtSRGstWmtOZzRtMTFkT3ZaWFB2WFRidENMN0dLUTZ0WjBYQ0ROUUxfUGh1QzhGMENCeDdHUkRfVmI3WUtrQ0JjX3YwUW5rNjZsbkZTcjhIcHR1MEhfclBIaUFaald0cXpVQWRLcmVTUmFWbS05X1A2MnItRw?oc=5",
-     "source": "Elizabethton Star",
-     "date": "2026-12-23T21:22:30+00:00",
-     "lang": "en"
-    },
-    {
      "title": "إضراب 25 ألف ممرضة في Kaiser Permanente ينتهي بلا اتفاق حول الذكاء الاصطناعي",
      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNMXJYbEJQRmpMT0ctel9oaXo4WGxiWWw4ZFVEQXdYOTFnVDNFLU9kQmxqRGdNU3JiSE11clo3Mjd3WG9kaTdKWFhOMllhRUZwMVhnNGZPUDNQY0tsTTFUb0VhanpWcDN2Mjc1MjJJUUhKM293QXI2VVhwMXVOTk5JLUYzOUhVSDZtTmVyMVVZYTBWRFBnR0tiV3FVTEZjVjFMTlFRMEhkeWlPaFp1ME5KOE9taUxyUjA4UzB3V3hBU0UxS1QxUXV0RThlTmZjLXY2QlhGRjNGWkVrcHFIN0p1ZnBwT1dMSVJQWXVpNFJwblJ0Z3Z5X3N1Mkh6aDdYSVF6MUl5QldzUHU2NldYRFlSYWkzUGZsMzZyLW96cEhUamJ3bmJGemI0T2hwX1JiRlFMSjJ1VXZLV2xtcWpfTVFMRkhCZTgtZlU?oc=5",
      "source": "Arageek",
@@ -627,10 +711,24 @@
      "lang": "ar"
     },
     {
+     "title": "أداة جوجل للبرمجة بالذكاء الاصطناعي قد تستنزف عمر الـSSD.. وكيف تحمي قرص التخزين؟",
+     "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOMkxUWU9vY0NoWDRhVkdFZlBpb1NUQm5xYzBRZEs0eVRMbDh0N3RPSzZhLVd3aU5SMlg3R2pHVFdPOUlEVmh3MDJtNnJ3elVYZHhyaW4wNmlrNDZjQTNqNUR0a1lSSUpTRS13OVdEX1RzQ2xDQUFFM25XUFBaSXh5TTN3bmVESHJFSmJvaF9qT1oxMm9iT21GeE10aTBVUTBRMERkZDVsMm43Q292NkpQY05aOVlEQlRrUVhROXZQVmhCdFBIWUpWcEFOUXc1WUlYYy03ZVhXSXJQYzlBMWRWRGZoUXRwNVpGODYyZWs3aHBNWDRYNGtRamp0RUtJTGt2MVBnU0FxS1daRng1VjBWTHdZNTFmang0eG1BSjNxZVpyWl9VQzJNUlM3dDVtZmhreFQtZ0tDTkdyXzRvcUNzUUNXdGV6eUUzVjRyXzBYUXVrYjhyQWV4OXpMRFBYY29ZR2FpbHlHRC1zVVBjejJTVkpHMUNONlZzVWc5RERTN1h5QXVZeHRZSS1ISHdlMU1TaUc4X3hfSGdZUUZWX01YUWk1OEQ2Xzg0RTNiSWJ3Q2RSWFBET1VZYjhDT010aUdlbWFpUHdETGphU2ZFVE11ZGZXNlQxYUNOWXNvTjVobno2cFpNb1FOV0NicS1JYk16VVVz0gHuA0FVX3lxTE1IeWhFMlJDd3NFZ3VCTVU2OS1rZVk3LXJ1MEIwSWhuck9DdlZyOFFGNERaWjlGd0RzVFM0eHVOb19NRDVJcHVLYkd1QXNXSjZJZUFaNEh2VlRYQ2dpbVM2TEJzTkhhWm42SVdMdUVkRTFmOTZ4MkQwZHlIM2dDQmVqdDZyUTh0ckJIcHFqNzFoYVFrQS1MdEtSM3RDcmZILU0wbnpsQU0ydEVYTGdBQnF2NmRpZ1BodDUwelB1RURaeU5DckV3TUkyUmQ0ejBlOTBGNTJxS1E4RzZ1V2M1bHVSMEpEWUxZRGIyb3FVTV9nUnJDUzB2UnRYV1dKaVhiTEdyTTFQQlg1RjlJSkNVdnBpRkRncS1aUmZxWC0xX2dMZEg4bWJZUTNfczlMTGk0bklOR05ZTXRZbFpGSkdFNWZ1NU85S2hPZnc4dHJOTTA4NGY1alVUNVFxN2FjLVpiN045NGphOXp5ZmVNZERiUUNaRVQzM2xIb0NjX2ZXUnlrTDZzNVdxdVdQNFhqc2JVRlp0YjhJUmlyVENnRzVGMjYwOFpqQUhUVU5yd2ZKeURnbjF2Y3kyRndxSmdZd1NvVE1RdFZxM3R2d0VuUHNwUllKTkF4YVBnZENTajdrMTgxY1VWNjJHdkoxa2hFQldB?oc=5",
+     "source": "اليوم السابع",
+     "date": "2026-12-23T21:00:00+00:00",
+     "lang": "ar"
+    },
+    {
      "title": "Illinois proposes requiring employers to name AI tools shaping workers’ jobs",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWhfOExOSHd2bkpJYWZqVGpTckw3QTNPemlicGZ6cDVJRnE4d0RXbGFfMjhXdWViV1E3bzVXWkdYc2lYZTQ0bzlTOVdIOTA0aC1oZm5XbjJ0VVFEOG41VHhBOUhRQkp5U2FYbzdyZ19TZEU5N0tqZjUxT000TlNkNFUzRjNoSVU4dWdKOEpuVHd6REJqOTMzcGRObHM4aTRrYUZTaV9FeHBpVWpCUGc?oc=5",
      "source": "Superpower Daily",
      "date": "2026-12-23T20:56:29+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Tools for building a golden library for all of mathematics",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
+     "source": "Anthropic",
+     "date": "2026-12-23T20:49:09+00:00",
      "lang": "en"
     },
     {
@@ -669,17 +767,17 @@
      "lang": "en"
     },
     {
-     "title": "Cloudflare warns of AI hacker tactics targeting test sites and old domains",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWi1SUjJqdEtidUt4R1NJUkVMR0ctNTVwTjUzZXRscGRNdjhQdnh2eVphcHl3NkFDdG5GbnNNVHk1NV85YmdtazFzWXVOQlVwVVJWOEVtZ1BZeHc1QzVRTEtZNDN4NVBlVDZSaERxUTA3QXhIbmpSdVhHVzlJMWpSMFBRekdqNGo3SDc4?oc=5",
-     "source": "UkrMedia News",
-     "date": "2026-12-23T20:17:00+00:00",
-     "lang": "en"
-    },
-    {
      "title": "The Best AI Group Sales Software for Large Hotels and Hotel Groups in 2027",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRHNlbFZQa1ZObERkRkF2NTRCM2ZPTFlnblNTa0taUzdkOWotNmdEcVI1UUQ1YWE4Z0N2ZkVBRmo2QXF0Tzg4NU16Z3JhMjRFdGFldnpmeTdvbkZxWF85NC15OXBUdDlnVkNYTFIxQ2EzelRnN2h4WmtxRTQya3VNR3pRUGxNVUlTNkFkZ1hiOV8yNGJFWWtGamg2TXRqbEV1eTB1QUxhOWdEbGhyeUtncFJOSm9zXzNZdTRsMWNtdmxhdw?oc=5",
      "source": "Hospitality Net",
      "date": "2026-12-23T20:06:27+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Violet Phone at $99 Focuses on AI-Created Apps",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzlhNGpsT21kTV8zbzNYUkRjRWZlMnNGT2V2TTQtb0VVcUUtSUFMMjA4U3VKcGVjM01HZ2VjZ0pRTFgxbnZCd0R2T3RlS3lIRnVDVk5hb2pRaHY1TkdvWktoaDBZOXR0VzFkZEJZTFE4RDd4S0o3Q2dyNmxuMlV6Sy1rQ01hWHYtNG5ielZMRENNRFdubFE?oc=5",
+     "source": "Brief IA",
+     "date": "2026-12-23T20:04:53+00:00",
      "lang": "en"
     },
     {
@@ -690,10 +788,31 @@
      "lang": "en"
     },
     {
+     "title": "منتدى الرياض الاجتماعي السادس يختتم أعماله بتوصيات لتعزيز الوعي المجتمعي بالذكاء الاصطناعي",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xRTBQeWducy1IN1dPM1JPQUp6QmRRN1ZUWnc2RnJUMEdaNWVIeFMxd2VmRVpxcFlEYU5xbjN6MF9vSXd0a1o3RFk2WjEwUQ?oc=5",
+     "source": "صحيفة سويفت نيوز",
+     "date": "2026-12-23T19:23:56+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Access 320+ AI models with one $60 EveryAI Box payment",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQai1iVDAyby1Ha3hlSFRYZXZBNFZzVTNqa3pSWVROMHM0aTlBUE5oWnF4cmszVzhHbG5vVWZzRlZRUE1oWFJldlR6X3FLdExlVDFkcXVwNVY1TkxBXzBGaXFsN3RxT29ScEdZS1BPdFV6SkQ4cjF6dnQ0Wlp4NUtTbmNnSFRIY1hNRXlfcG4yOEp2MUJIYzFPYmVzV0RfSXNqRlNuQlJn0gGrAUFVX3lxTFBGMFBrZnBqSG1GUVhqSDJiVUhmQ3ZEMkpTZ1hrT2UyY1dkVXEzOTNIRml0YnlWd2lZdEZ5YWpsbGF3bHJoT2NYLWpJdHJsRS02VlRfa1hMMlpVZEpmRm9UN0RkNTc2VEhENjNXN000UzNpY1Roc19COUJ4V3p2U3ludzIzeVhwVG40MUlRWEFtdTZKcEdCWjdoYUpaMDNYbm5pb1dkUEpreEcwRQ?oc=5",
+     "source": "BleepingComputer",
+     "date": "2026-12-23T19:07:21+00:00",
+     "lang": "en"
+    },
+    {
      "title": "How Online Shopping Scams Are Evolving in the AI Era",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3p1OUNmU2d4OV9nOUU0YURleDZOZDExRWQ1NG5oZGQtVU5EV0FkT2FIRHFicGszUFdrRjlkVDdycl9WZGppcWg1STVuUVByZVFOVHdiY1FDWHY4Zm9WeTBZbXF5Nk8xMjU3ZlNKb1I3c2xlQVBiLXVtZVk4dnVQcVlWLXg2Q2hKQ2Z1SXJTYlVwZVRBNkxoSUhzTQ?oc=5",
      "source": "nationaljeweler.com",
-     "date": "2026-12-23T18:56:15+00:00",
+     "date": "2026-12-23T19:04:09+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "When AI is Super: Why Human Intervention is Crucial in AI Applications for Aviation Maintenance",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMzlBYVp6RFhiQm92S1hkMkJHS1laM0NwQWR3SzYxb2pLZTFfWVpQUE9JdE5DVWVtdjdEZDlFZkh3UEJpZEpEY3VPVWVja3hZN3FTVF9ObkhjRE04MnNCNWQzT2NRV0ZSeDhpQ0wxTlNTTkpfb2Mzc3poLV9Od2dQcXpicnpEcHBrcDQ1S2J1RVJZSnY5N3M5UjVyTE9SbnNwRXlOb3BGOVpEQW0tNUJDVjN4ZjFfZkNaWEdaMVhuYWtlRnZjYzBoblF4RTl0X3JKaWtEaTJ5UERVSXVaZFllYzRRWjI4WUUtOU1wSW45RlJ0d0podGUtbnNZR1Q3YUxiNlFYSjRNRFZ0d04yMmFueDViWVRwaW1tNzRoOQ?oc=5",
+     "source": "Aviation Pros",
+     "date": "2026-12-23T19:00:06+00:00",
      "lang": "en"
     },
     {
@@ -718,13 +837,6 @@
      "lang": "en"
     },
     {
-     "title": "Gemini and Claude are chipping away at ChatGPT’s lead",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUVlNVJfWHBKM21oaHE5ajdQQTk1MXlPc2xYanFpd21DZktjQURFdWpLSk96U1ZSS0JEdE1PaVhyN2lpQVVNTDA3VXJpcGd6WTZkVlptWV84WEFiX1k1RWozQ2dYODluaGpLMjQxb0I2XzRFb0twdjJFZTdqOEtIVHk1bWtBQks2?oc=5",
-     "source": "Android Authority",
-     "date": "2026-12-23T18:26:00+00:00",
-     "lang": "en"
-    },
-    {
      "title": "Marcus Du Sautoy: AI is rewriting what it means to be a mathematician",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDcwZ0l3SGEycWlZa29BY0JLRmlzQndsVkg1LXlsNnozLWs5RldURFhsejh1ZE5UbWxFU1NBVE93VFk0bERBVkZMUzVYR0xLcmVWbC1lSzJzbThrbzhobGVGaVFSVGlVcjNGTlpBbl9EbHl4MS1pZnNMM3lzbG94emNyV0puWGpkUVBuZGRHbkJCYXVCRHVBRjU3bnM0TDNEZVJlRllpNktkQjBLSlpjMmZn?oc=5",
      "source": "New Scientist",
@@ -744,118 +856,6 @@
      "source": "Copts United",
      "date": "2026-12-23T17:38:40+00:00",
      "lang": "ar"
-    },
-    {
-     "title": "Amazon Says Tech Isn’t Just for Developers: SME AI 2x",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2J1OGtnY0I5VFU0dlNhTVdyay13UFdHTXRLWmhaYUVPMGVDZzBDbDByQUFXdC15QzRtRXVLdXdEU3FXaEdVTHFNaGpSMkhWZWtpSjB6V0tHUmdFMWI3VDExQzZnNExhcERqQW5wNGtYLXBZOFI0WTBtel9VVVFneENmdnY0UUlCcFpPV21KeDlrcFJ3bDhYbEVCS3A4YmJs?oc=5",
-     "source": "shattered.io",
-     "date": "2026-12-23T17:33:27+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Cloudflare Sees 3,000% Surge in Attack Response Calls as AI Hacking Takes Off",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVdWNGFPUHRBTl8yb3ROYVBidDJ0VWUyaVJiWXZTVnFlV0xWTTdLNEF3bDFaYV9uVFQzbklxdWdRSUhJRUVxSTNPa09mOTcyWTdGSDY4ZWNXWEpWRFJOWnBsUXdZd2lOZkt6eXpSR2lvcG1NWG4xdXZENHZUTFg5OERNU3Q4NWJvd0xESi0zOXB2djZkVnZwU2xiSUNUdW1Sa0lXV1dpdXRjelRmVjZXQ1RVa3dPc00?oc=5",
-     "source": "Arageek",
-     "date": "2026-12-23T17:29:03+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "ارتفاع نداءات الاستجابة للهجمات لدى Cloudflare بنسبة 3,000% مع صعود الاختراق بالذكاء الاصطناعي",
-     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQMkctS0dBeWUyV09aUHprSXRXVnlhNGtyNGpLZUE3V2w5cHJZVF9veUxBRWZEWDdMRXM3Y1RGQnBDMHZjQ3pPbUNQNUlhTlZDTWJRRF9QZmkwMTJTODZRZGtQZzY4TG5pMGpWX3RuU1pGR3dkU2NXZkFpQWtKOUJURDZBWFh3bjI0cEpDaG9oTEx6UVgyUF9PNXh5RWR2cUd0VnJRdjFuSlRiSWU2QVk4VGZyTXgyTFpmSDJvcVZ3MHM5QWZVMDFNUlVFUGQyQkhUb2tzYm5CSVpwSHA1YjV1MWp0N1hVblpUcmI2MXJDVFBrX1daS2FiV2pnNjFuOGJmZWxWSTlGeTJZRjA1M2lzX1MwZ0hzcXExQ3RCa2VleGgySXkwbW92YzdEdkpUM2ZXeVRXNUxyQ2V3aW42MTNzZGF1S2xqUU5RQ252NHRB?oc=5",
-     "source": "Arageek",
-     "date": "2026-12-23T17:08:55+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "The TurnKey Experience Starts Weekly Tests of How AI Search Tools Recommend Local Businesses",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZU5nN2dFT2VyVDJyR2tZUmxWZGJZa0Z6TTRMalFXV0NsWXlZNzBpbEhlTUhXMzZJSHk1VTN2U2JNV2gzMUlNaU1jVzJLbVJjX082VDgybmJiOVNBenVWdlhaM0JaX2pJMlJ1RS0ycnRpdmhvOWY0VHhsQmVJcmgwQVcybDBENVZzRENmUUJlU1pGblVRTmhveVNONUtuT09pcHVCRWktb190Ty0xc3BQSHNPR1pfNFB6elZaZG9ZZVhPeGNndUVHajhIWXRWaS1HakhTZHNIei0tT1JuMm9FM2pfd25TWkpLcEE?oc=5",
-     "source": "The Des Moines Register",
-     "date": "2026-12-23T17:06:09+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "California parents ratchet up pressure on lawmakers for school tech crack down",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmd4ZDJNZlZ3dHJyM2RpYUQ0RkJVNFZHWjVfT1kwUzlIczBiM0VuNURUYklLc3M2NFN4Vm1NZ3AxcThRRTdSMVpwVUxsY2tYWXZhY3pyXy1RX0tjMnNkLS1taHNOVFFIbTNGbFJadE5nUFJ3NjhFWEl2c0FxeDdlcHFEZF9ZMmt5RU5aaW9DYkwxM2RjSGE2eFZwdklpeXBwclpkaDVpeWJOVFJTT0tuQWFTUmdacV9Vd0xPSl83WVBiR3gzeG5F?oc=5",
-     "source": "Politico",
-     "date": "2026-12-23T17:01:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
-     "source": "CyberScoop",
-     "date": "2026-12-23T16:57:08+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Cloudflare says cyberattack response calls jumped 3,000% as hackers adopt autonomous AI tools",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBSmN4NmhaOUUyMldsU09aT0J3OWxHTkh5a3Z3d0wwVVR3S0JZM2otYVNESGw3eUt0bFR4dGVtbTI2bUJoNzRZVGhOeF82N0I1NndwWEVhZ3pabU1hczRfTFp0VTg1WUhqR2RxNlgzWGZQeFJDODJYZVdhU2Y?oc=5",
-     "source": "Crypto Briefing",
-     "date": "2026-12-23T16:47:15+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOW5QbE11al9jREFwRjVPaDN0eldlWDEzT2tMbm91UWNrNHYwVGVJVUh2SGdkSDhuSjZpWEJuNUwwUmp2VVBITk9la3dsVXRxV1NsTS1KdGxvajlFSWVEQ2l4U05wSlljdjQ5Z3AxLVlObVd2dGRxYmxhYTJ5N3FwN2pkaS1kdm8tM1BrUTNkTndWc2EwQWtsa0pnM1k0dVN6YkF6ZHZFWDlyTEpsTWdwOUZEX1dCRkM0Uk5nZFQxTF9xdWR6WG04RQ?oc=5",
-     "source": "TechCrunch",
-     "date": "2026-12-23T16:43:29+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "حرارة الذكاء الاصطناعي تصنع سوقا بقيمة 38 مليار دولار",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOY1BKODZ6ODd5Z1VRdUNkVjItVUZUanh3bXJwZzI4ZjAxelFaZzkwVEtTNVVmM2hsTmR1MEhLOXhYczIxdUJyOWd1Y1lsSkZvdUJlbUFyTE55WVUtTmRfM1pzNUR1SkdOenpEbTZDQ2FXWG1tTy04Z2JJQjRBLVVISlVRWjl0ZUU3VFU2clBiM2pLWWs5Y1BORnJseG1EemplTjVWOWNNbVl4OERmMEVWSUp6cEU3bm1jUUR6QUZiUkNYUWZPR2EtTk9fOHZRd0tzUnpIYjBvOVFuMTZyZE1ZVFF5VjJObUtZX25KTi01Z1oyUmJOWmdZdjhMV0hhUXlKRWlmV21VdWwyby1CTm95ekZlakMtbGs4eExvYmdrdVR5WFc1OEF0QV9yV3BNVFNoWkxMaWN3YkVmQQ?oc=5",
-     "source": "الجزيرة نت",
-     "date": "2026-12-23T16:30:13+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "تُطلق Fortytwo نموذج Laser Blue، معلنةً عن تحسّن في تحسين وحدات معالجة الرسوميات وكفاءة الرموز",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRjBJZGRVMERNOENwYTN3NUUxRkt3clR3c01XYktIYnVsc3JPaV9SRXo4ZHFfU3Q4cWpPRGowcnJPaFlHRDhOeklsQlpDTjhiUWRIMXNlLTdFZkpUUDBwQ2w0UUUyaER6UVBjZTVDOE44MS10SFJUMVF6WG5qUUFic0pWQnFRVWZBMFI1bXY5a2M?oc=5",
-     "source": "Unite.AI",
-     "date": "2026-12-23T16:29:25+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "تقرير InfraTrust Pulse لشهر ديسمبر من Eclypsium يسلّط الضوء على هجمات وكلاء الذكاء الاصطناعي على البنية التحتية",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ00wMHFaTXl6U2I5VWRJZDJ5X1kxSXg2XzlsNjNBdi0zcnF1RGhDblVmOWo4ZDlKVDZKb1UteEJQQWtKeGFaaUNybEhaWTdzbVduMTQ2UndTQjgxSVRNbkJhN0h3dFV3RVcxNkNySW9YOGlVTWxscjByYlFraHJZN3VzRFFFY2VzR0I0MQ?oc=5",
-     "source": "Unite.AI",
-     "date": "2026-12-23T16:20:06+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Eptura Adds AI Maintenance and Analytics Tools to Its Archibus Platform for Facilities Teams",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOEI4N3dveElDaWlOWG1kNHpYSzZzYUNiQ2lhV0I3ZjBBN2NYZXVJNHo5Y0MwUmhTejJyRmpnZFRFRWZLeEtiWndNNUowb2c5Sm9nTmtBRVFkWE9xMnFvN3RCUUV1SkstSW1uZjBIOVBUVnpQd2ZMRFd0NmNIWlRscmo2cEdyQmUwU1hBX1NUaWt4anhLRml1M3Z0UXg?oc=5",
-     "source": "PropTech Connect",
-     "date": "2026-12-23T16:19:36+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Artificial Intelligence Tools Under Review In Hatboro-Horsham Schools",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTk1YYTYzTl9CUVpxSENzMkdLSk9hdEVuVUdHX3p6ajNlSE9SemYzOXZYRUNGMHczTGE4UHNpSXhqeUFwSjNmRWNsT1RBYnU0Q3dTUEtaeTd0T1dVcHZFamJVSHd1bjhWZ2dyOWkwWkZDR1F4MnAzbWxDRDY5NXdhbU9FNE9abjFmdlFkdm92NWdPTDY1YzFxWTlicmc4NTl3azh3djh6R0E?oc=5",
-     "source": "Patch",
-     "date": "2026-12-23T16:19:11+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Stagwell now sells ads designed specifically for AI agents",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY3JzRUU5Q1JubVRhLWVmMTVtakV3d2VzMHFQUjRLVWNoQ2dOWktWdTZHU0o2VW5QeXg5YWVXeHF5WnBwSFJ3RktqdC1hOExFdnAxR0xnRFJaVjB6WnBHUnVDWGZwaDZkOEtqbFAtVGtVSFd4QUk2Ny1HZjlLV1FnZ0FsX0JkXzNiakFMakl4V2pDV0ZHdlE?oc=5",
-     "source": "Medical Marketing and Media",
-     "date": "2026-12-23T16:00:15+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Public pensions cite cybersecurity as primary hurdle to AI adoption",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZG0xMDRJbVlIXzYxcS1zczhyWGRUbDBUWGh3XzBBY0tDS2VKT2FSU1BjVWR0VlF3UHJIcXFONU0zOXB5cEZ3MmNDUVNTak9Kd3NSeUZuMjJpVVE4ZkM0OFhjd245NHBraFBQaENMOWRiMnV3OE1oNzRldFZDaFNVekFuZ1ZhNHJjNXdxX1habjAzZFNmQThIV3pxbFN4RFNiNUVqZ3NKWWhFYXpmdWxEcA?oc=5",
-     "source": "Pensions & Investments",
-     "date": "2026-12-23T16:00:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "EBE expands AI recruiting tools in Driver ATS",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFlXVElLcVNveERxZjA1dVhEOHFIOGJPOXhPU0RUbTFndTdFYWZFcEhHT2ZSc1VGNmxJUmYxWmxhQkpSNXB0X0tiVktCRDEtMmY2UlRZZk4wZ1NlRkFva0pheVR3Q0Fjb0JCY3F4VWZ3ZnIyYkZ3QTVlbUJoWmFxRUN3cHV4c01MN3NGMjByekF0cGduczBPTmhDanFTUE1sUUl3cWhFVkQ?oc=5",
-     "source": "Bulk Transporter",
-     "date": "2026-12-23T15:54:40+00:00",
-     "lang": "en"
     }
    ]
   },
@@ -864,17 +864,122 @@
    "name": "اختراعات وابتكارات",
    "items": [
     {
+     "title": "Packers' Lukas Van Ness producing breakthrough season",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTI2cGRJdWotTGlsWDViNWk3OXF6NlVPcWZnMm5QNzZyT3hROWtuWDNCSzExUFo1RFc1U3ZzX09LZkRMWWhaRTc5TENUejVkaXA3cDBsdk1xWjRzVlh5YnJKd09zVENiRUJhWFJGdGJGelQ4Z2ZxSGhOaVJuLTY0bGx1TDRUSUVTWDR1aXdwWFF3cHhYNXNwMlRNM1BYdw?oc=5",
+     "source": "WMTV 15 NEWS",
+     "date": "2026-12-24T03:47:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Sherdog’s 2026 Breakthrough Fighter of the Year",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjBjb3RPeUtoLUVTcDlpNmhVUkZubzFwVVYzMzF2TVdiQXBxQkJ6bFlVbTVEZmpJTXRlTmg1V2pscnhINzBoRHh1SzVBUHJ4X0dtLW43X1YzcGU2WXRmeUVFMHhlLUVJMXhHRkNiYkdqQnZCcm10TmxWOHU3QWVwTXI1UkhFWTU2N2FMRnJkLTA0SkduU0HSAZsBQVVfeXFMT2UyYUxkSXhtZzRtemh4SDNSS1E2b1hHX1J1OFJYejJYYmhJZVVCVVFndGpKTDh2bTZfTnh6S2hWbDc1VlVlVGxxNHBRbGVKbFJSdksxMlBnX2hpekxHMGxlQXNWZDN2blRBbEY1X3NGUC00MnNoNjU2SkxPcENjaEwxVG04ck9iakFTd25SdzY2MGpaekp5VUphX3M?oc=5",
+     "source": "Sherdog",
+     "date": "2026-12-24T03:36:30+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "إطلاق العنان للإمكانات الاقتصادية للتراث والابتكار.",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYnNBRnVyNnJQbER5VXlUY3FicEh2ejhHdHNhUHRJMFdoWmlnRkdSTGRRNmtWVWFycFhXZVJudVlFUVoxOG5MMldjcmJsam5IVWcwT3kxMlpaZ0FuMFd1dG1DSHVYZEpwYUpwYzV5dUJrbEdydTREc1FvT2tXTUlFYg?oc=5",
+     "source": "Vietnam.vn",
+     "date": "2026-12-24T02:21:51+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "The Invention Lab Selects 18 Companies for TIPS; Four Top Performers to Receive Up to ₩6 Billion in Follow-On Matching Funds",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kTUczVWZpZWZURmE0VjlFYV8xdllnWGZURjZpR3NITjdScG1fTjdCdFdPbTBLX01yWVFpYkxvdXE3NF9odEFlYkd2R3l0YzRwUkNQNg?oc=5",
+     "source": "코리아스타트업포스트",
+     "date": "2026-12-24T02:15:18+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "China's longest undersea highway tunnel makes key breakthrough",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLU1LTW5yYndSYUx4d1RmZ1NCZ3Y5TVVRdUVVblg4UHg4S3pVQm9ScHRPOVFfSU0tcXV4Z09Sb3BCUlhiZFpLQWxBd01sNXBhV3c4MU5WS3h6bU9nbUhLelZyTGp4UWpiYmxJV0xfWnNrbGU2MGo1dTZlcWYwb1hkbmV6MDBSVm1La1J3UkRtQWYxLXlrZVhVelVHODE2NlVVVmktbHpwZThic1NmNVJrSlROc1picDdSdG9B?oc=5",
+     "source": "CGTN",
+     "date": "2026-12-24T02:09:06+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "China's longest undersea highway tunnel marks key progress with service tunnel breakthrough",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xLU5ScFlnaGRUME8tWFRCRE5HNW9Ka09jNWs1WTk5eld6ZTExNWcyUUZEWUpSVV9xY256Z3JjOTdaNTJhNUNkc0lDaHRNb00wNlBIMVgzQXhvV2JhdHFha0JEeEo?oc=5",
+     "source": "People's Daily Online",
+     "date": "2026-12-24T02:08:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "خبراء: مبادرة البيانات الرقمية تؤسس لاقتصاد وطني قائم على المعرفة والابتكار",
+     "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxPSFZCR3cxV1RTblZaaE42YjdqblhBcEstRWNqRGNwb3QxQ29vbE1yTXlORjFRQmtJeS1sTlg2N3g0cGQxSW0tcVkzQy10MURZQmd3VFJoUU0tZ3Q1MXE3cFlobmIweTBIQnI4TFFBTFFGYXZjMjk0VkRLam01Q2J0N3U5dlVUMHhmdmp1NFFadjNEMHVyTGp4cWRuU29qbm0yOE1jQy1CWDhkc0JOOHZJS19md3BFRnI0S2tqMUJ3NHZCN1JvZzNnM3dDTGZ1T0FNcUhrMzctUXI2cjVGYUxXWElkTXJFTE9wZUVGY1luaTJKRVpadU13V0JNeDNzSlBBZ25PWXBPVUctRk11TnFsUExtaXVEYkJxa0lsYmhhaWdqSHZLQ3JsNE5HanZhR3JNbmlEOC16cWFuUm43dklkVU9QSGJXSk5LOVh0bnl0eTR1ZVpLSEQyV25BVVRtX3NVTm5mVWlFcWJzMGh6NjVsV0FPN3FEWElscWNZN0lWTEhpR0c0S3NaM05LcXNlNUp5Z0ppZkJwUWlnYl9LNHBhX2laeGNvRnFkdU1CQUozenR6RWJsb0hhMlgzbUJsUS1fZWhGaUdYRkxKRW9VQmZtbzJSa1d4cVotTEpjN1lxZ05OZDM2aGR1QVIzQmhKZWhVSjNSM1MtQWg4LW1nY0tJb1dVcmM0QlpfajBHYldHSWM0SEE1OTZJQlpSTGRfaFlZaDNoY3Y2UE13c2JMVFpJTTVueFRBN1pzOEpmNXVWYUZDLTh3bFVreEx4ZnVWeG42RXlUTGdmWktkY2VHaWdlWFh3Sk9RNEdJVnZMTw?oc=5",
+     "source": "وكالة الانباء الاردنية",
+     "date": "2026-12-24T01:45:30+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "مؤتمر CASTID 2026: \"طموح تاي دو\" وعلامة الربط التكنولوجي في منطقة دلتا ميكونغ",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0tzUFN5N2JiUU5LeF9xZmFnd2wyclBoOVNWWVRzdGsxblpkNHJ1Wmg4WmxyZHc3Z2piTU94cU9tVGhQa3lsNWI2SXVPQ2xjNDNWRHNteVlXMU1sSDVyZElCalJtdmd1NncyRzdoMFo3bDVJbUp4WTJ0VDNsaXRIemRNd05ZLVpfQUFUQ2x5QWtQZ2Z5c05XZ1R3?oc=5",
+     "source": "Vietnam.vn",
+     "date": "2026-12-24T01:24:50+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWN5cmtuZjVpN2xDRkdtc3VqaV9jdkZIZTlNTWhVX0FOUTRzcmVUUGhaMlpEREd6THRMUDlEdXNpMmJ4NVZUR2tyUGtseVV3c1NBT29sTzRxTTByU0FwYkItUWZROEwwa2h4d1NUNl9FUHpBYXBmaE1Id19JVHpySWZ1cWZWSGVkQWZlWlZUcDF4cXRmalltX2lybXRkQk9F?oc=5",
+     "source": "digitimes",
+     "date": "2026-12-24T01:19:22+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Pope welcomes Wilkins' offensive breakthrough to complement defensive presence",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDU5TG1YT2k0SF9SZVltT3loSlZ5bHV6RG9wTDhVdHhHZ0tLeUJxMkx5c3h1VUxZX2VGTmJEWmkxZVBfZDVCMU9iVkpDQ3VSZ3lvdEczZzk1clpSV3RhMHlobmNMUHE3YXNxLWhMVm93Tk9kNEFFWWNtb2hQY2FqYmFSejhQcGdKOEljU3p6X1p6Wl9HRHRIeFF2Q1F2aG8?oc=5",
+     "source": "Kentucky New Era",
+     "date": "2026-12-24T00:00:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "من الحضور اللغوي إلى إنتاج القيمة: اللغة العربية موردًا للمعرفة والابتكار والقيمة الاقتصادية",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuazBjWmtzd1ZWNlBoUlJuT2pPS0pjN01kSEIzN19WVFYtQlJOTUVSSkw0aG15UjRKMkp6eTRRS3RHc250RjVKM0lqSWlOS3d5N09RdkpUSzZyX21z?oc=5",
+     "source": "جريدة الجزيرة",
+     "date": "2026-12-23T23:38:47+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Noah’s Ark Found? New Scans Reveal Potential Breakthrough | Backscroll",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTm85cXd3aVZ1aXAxNlFuUERZUS0yaFl2OXdlN0cwajNSempmU0pBN0lzcTVZR2ppek5xYjU4cFZ1VThQMnloQ2ZvcFF5V0k2NWt6LURxc0JpZnl1bEYtTmRmN2dlNldoVXJlMnhVUDlWaXFmbnpwbWV3bFAtbzVWbVQ3djZJYnQ0NnhoTkN4YXdreXYxQnVBVGQ2U1RNR0RoeGticnplZTU1QnVndXhrU2hobUd2ZmRWdW5wWUMtNNIBxAFBVV95cUxOb3J5YzZRMHhHWFI1cHljc0ZBbEpzaHE2SmFYak5LS0pfX1o5MTlzVG12VktXME1ocFpZLWhZcHhQSUcxcDg1SmtXZ2YwM1IzRm9CU2dYVmp4M2ltajVYU3ZMRnhuczd6WVVKWDFzZzRwdGpoTGd0OVNWTjlzM1VMaF9NRWFYM05MN2E3bkNrLXppbHBLU3ZVcEtpaGpxOTRUbktHNmNiX3pLZGZ3dFZQNmlUWTVuc1pjTFpZTmdaYlRZM19q?oc=5",
+     "source": "NewsNation",
+     "date": "2026-12-23T23:26:17+00:00",
+     "lang": "en"
+    },
+    {
      "title": "أمير نجران يفتتح قاعة جلوي بن عبدالعزيز للبحث والابتكار والذكاء الاصطناعي",
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JeFc5bmh4clhJUm5tQWpQc0FkSVRHU0FKdGxIWkJOWHY0TVJ6dDNlMDBWOUdYeDBQRlRVLThibENLekhtcW5R?oc=5",
      "source": "جريدة الرياض",
-     "date": "2026-12-23T22:55:28+00:00",
+     "date": "2026-12-23T23:24:40+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Robert Carradine’s Family Reaches Major Legal Breakthrough in Wrongful Death Lawsuit",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd19uREJ3UkV1dThLWm9lalNVcllhNW9KZGZlWWxtZ2pGdmtNd0dnSmJzZkRYTlNxalJLUkRwUHVmaThqSmFCRzNGU1BPWE1jczhtQTVLRVRlRDhrNHZfdTNhbmZoZmRBZ3FIMlQ4WGxBUFNueHF3Vnk5ZnVqcm9Jb1VCSWJxSk1wQ3YyTnRpVkkyMjMzM0FIQkxqSDYyMUFfOF9SdG5xdnRxbGJ3ZFVSM2Zn0gG3AUFVX3lxTFB6U1NXYlVFNFJVOUpUUGQ0MEZSU3ZvZXZOZW91ck0tZ3ZQY0tpb2RXaVk0ZXBuQWg4clVhc3hrNEhrN0NKM2psa0tXZTJvcTRnLVpQUk54Ty1RSXlVQ19iWFdFRnBLek8xQjhiSjFUX3lxeFdTcFA3NmxxVGRmVkR6dW90TE5LQ2JXZ0VaVGpqbVA2WVJJZGFYZDYzSjZGam9FcS04cW5NaXJncUJ2UnRsT1dTSlBQOA?oc=5",
+     "source": "ComingSoon.net",
+     "date": "2026-12-23T23:22:41+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "3500 شاب يتنافسون على 220 مقعدا في برنامج سامسونج للابتكار",
+     "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPZi1HSmt3aDMwc0FRVS1GQUV5OGY1c3NOQmtjUTNjVldWaS1JTkhvYm5FV2xKZ3RWZy00RXRnNGdXVHFacEJ0QVp5Q1l4aTJKYXlCQjBQTE1zQlpwWWlDcDhObUpweTRfcHk5cW5xcW5wdUp6cWh6V1J5Snl5ODExeXhPRUtZNGtuQ1RwQVBCZk1WMl9MVkdOWVpHTVVBczQwWmY0SVdlaHYtNHFTWWFqTWF4WEZXSEx4WnZCbmlnRlVkaG9mU1h2OUREem0wTHppbkJDaklXQWY4dlBzcGREeTFHaW9rNDVWUFUxbThrY2F0QVdXX1dZRDBnY0VyN1J6RDVsNWJHSmctejVGa1JqN2lUanFrcWVrUU9hWEwwTkJ0ZzhfZE16VU5nOVY3TlZ1UWVmMzNhemJ3ZURlb0U0TW9idWZCZkFUZXVOdFVkU3RYSVBDeFFYMWE3dW5za0dnOElaSEdpREhmNzNPQnJrUjR0cXBuNEF4a1psYVlmMVJsMXF4Vmw1SW9IVG1uU3dDbDFBbmoxRjk4Uko0aGliLXJ2Z2dQeHlBcWRnODVJMDlIdGtBRTNPcFRHLWIxdjdsWDBJ?oc=5",
+     "source": "وكالة الانباء الاردنية",
+     "date": "2026-12-23T22:54:57+00:00",
      "lang": "ar"
     },
     {
      "title": "حمدان بن محمد: نحول الابتكار إلى حلول ترتقي بجودة الحياة",
      "link": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxOU1FiMXp1UXMzMTJ0Y2MxYS1vTFJNZnpaWWxkemNJbGNvdEVRMkYydDhWZVhzcDVod3VxYjl6dmRobXZzSENWN3AtM2tEZFdZbU1BSkQxeUhKZXdUNzFTMEQ3LVBTQUVxNm9TTjZONDRmQVVCdm9DSG1nYmV6NHAwYlpMZHh6QkQ2TFJSMXFyOHlvaGJnNFhEYi1qVjRBQVltZ2pfSnRIQUQxY2hpc0FHem1mblVQYXJnRjRVQ2ZMWVdiT00yV2ZJOTJXQzZvLTZIbC13SUJTaDBsZ0s3cWszbE4wYTNuZHZVaFdIZFVpMktLUzZsQXREMVJvRHNuZWRtcThOUXFMb2c1bDk2X0Q5Q2FxVG5PSjl6WWwxS2NRekh0eTNJenVGQUhVTVNUc1pCbkdTQ0lLd0ZRWmIwaGdhV2RYaU8xNTlzR1pqMnVfbl95MXZaTjdaOS1jS3ZwNHBKYXpZZFZ1X2htb2s3ZHhWc1p2SHU4V1Y3cGg1aF9hdnpPSXM0bkQtRy01TUdnU3JUX3pSN1A4bDFmUXpLNnh2dDUycTN4dUdwczFqR2pyNjVkX2l5VC1PTEVsNVprV1JqZTdJb1BDSWczUFJ0S3hfd0xnc3oydUhVRGlCbWtYQjJGdXpyWnZXMkNZTkYxNWdVa3Z6dkhScV9UUUhHN2FDdmRXSG42Z1RRNTlZVkdfM1dGblNDeFBkRGlSVHF6Wl9jUU9DeXJlN3dUTGhQM1ZWVVRxYnhOVlhlUS16Znp1T0pzSS1sclZOUkx1cHE5TUNBQ25obU55YWdJbmJV?oc=5",
      "source": "صحيفة الخليج",
-     "date": "2026-12-23T22:42:33+00:00",
+     "date": "2026-12-23T22:42:36+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "شباب عجلون: ملتقى الصناع يعزز فرص الابتكار وتنمية المهارات",
+     "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNZHVrb2piS0MyalAwOXpRNHltTjRwLWZhOUp0Rzl6SW1IRDFmV0h0cVVXUXI3YjUzVkdpeGpnWWE2bDloZFp6ZFVWWERjV1pkY1N4cElyTUZjZUdXN2dqdENPczRaSHJ1NnhudFhRcEpoODBxSnBDYWVxVzQyZUhUQmFyLTJBOVpDUEVIZmxxNkx3NlpxOW90RTVVQlVoZzdNQU1QNndyQ0EtWVBlUE93b196QlRqa1M3MHdBY3JaMFNydkU3N3pMX2dCZjdrZXJiLTRPaUppY28zN0hMeVRoUHNHejB1OUJSMUZTeWVZNFo2bFlna00zbHVIZUVIeHJwZFBkU0dITWRUeWluaGNjblhtZktNRG1GaFdkbHpqWDhuWDB6N0ZVUENpekFJUW0wUHo5WU50TUlCeXA4bUJCX1pNZ3k2dlNLaFAxUktzRFJ4U2s0dUlqODBBcjNNYXhvV29IU2JUZkdURkZrczdLVkZCTTNGRVVCRkhhSFBRc2t4a0RKUlNmdzlNeUEtTV9MZnhYT2ZtWDYwczlaODVsTEp4RExsQkNQZVlDSzA1S1g5WUMzZUFFTjRGaVBKWTVndkNteGpadUNSWUZIZE1WbC00OVJvYi1IcEFRTUM1RHd3QjNkcngw?oc=5",
+     "source": "وكالة الانباء الاردنية",
+     "date": "2026-12-23T22:14:54+00:00",
      "lang": "ar"
     },
     {
@@ -885,17 +990,17 @@
      "lang": "en"
     },
     {
-     "title": "اتحادية الزراعة توقع اتفاقية لإنشاء معهد موريتاني لتقنيات وخدمات الابتكار الزراعي",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6dm5mN1Bhb1VJMmo3NGFXa3g3cmU3cGsyRWJfZVZZUkFuWFEwbHJkenJIMU5HMkhLRjAtU1VqcTRWWEVzOURRd2huNWpHdTIzTExMZmp0XzFSdw?oc=5",
-     "source": "www.elilam.net",
-     "date": "2026-12-23T22:05:33+00:00",
+     "title": "تقني القطيف تكرّم الفائزين في «مسابقة الابتكار التقني ومشاريع التخرج 2026» بجوائز قيمتها 6 آلاف ريال",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JZVVWOFBuMVFYSHlGUU5LM0s4REZOZzg4Vm9xWDF6NlA4Y1BvOEpGWFl0S3JDY2RVTElqdnUzSC1oTEhiLWNObjU1WTJ0by1kR2EzVmt2ZGY?oc=5",
+     "source": "صحيفة أصداء الخليج",
+     "date": "2026-12-23T22:08:38+00:00",
      "lang": "ar"
     },
     {
      "title": "ابتكار عضلات اصطناعية تمنح الروبوتات قدرة على الحركة مثل الكائنات الحية",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04NDJxNkxTajZWMXB4Sm5IWFNxSFlUUEh6UVY4X0dWRkpVOGpCb3FMZFVsWXRnLUp1NnVnRlVUSnBuMHR0NnRXTkpHTlZVbU1EY0E?oc=5",
      "source": "بوابة دار الهلال",
-     "date": "2026-12-23T22:04:03+00:00",
+     "date": "2026-12-23T22:04:51+00:00",
      "lang": "ar"
     },
     {
@@ -906,17 +1011,10 @@
      "lang": "en"
     },
     {
-     "title": "2027 Could Be a Breakthrough Year for Shopify Stock: Here’s Why",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRUwtSzlJdkd3VVBWTnF4aWlvRm9uMlAzNVJKX203Szh3d3Y1WjRESGY0ZDRlN1N4U292ZmhlNFk1VW1Nd0ViTWQwRWpyZVZvNlVwS29xZ05lbXRvTG1vSWZiSGM2YVZXcHR6bk8tRFdCRXBYQVFpb0lSWWgyM1ZHaF91X3h3ZHF2MnlXSVdWbkg5WnRYSGNISQ?oc=5",
-     "source": "The Motley Fool Canada",
-     "date": "2026-12-23T21:40:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "شباب عجلون: ملتقى الصناع يعزز فرص الابتكار وتنمية المهارات",
-     "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNQW5lSlNTcW1WdEZkQlA4VjBsN0w0TVJuZTBraFZKRkt6akprTGQ2T1lpeEFpQnB0RUUtdFpjYXFaajBsUHhMOUpURXR4d0dVZjNQbnJNNUU2T2N4TGNVeF9HOUFqSGRUelo0S2M4bzJUdnQ2c0hZTnkzNDI2QXhINGl1WkNXVlBWTEgtdUh5bjl6dDdCdDJJMXFUQm9wNUdQWlcxVjlBUG9UT0F2eXNaUTdqMUo3bkxGYTVqNUhJamlKczF4V1cteHdEZXkyNFlEa2NtQ0xnQVByS0hlS0hRS3NQamlMZXEwZEVmQmFEdENuUWw3ODVZN1RWVGxHQ3E4aEU1X2xfa1pmOVBwTVpPanNLUU9TSzNXc0RnSnpTN20xdEg4TnIwa2t4VldreU5PZ01TTXZSXzVMTzBJX0FTVDU0VkV3NkdROVNNaDNzMVA5Q1dtdXozSVdXdHFpdVVtbVVuU0JTMVcwNlBBbmhaZklCT2RiT2ItQW9qd2FjUjY3b013LVFmSjNDdDhWTUJhdzJrQ2pZVEJ5cXc4dVBhVms5SVFqVXNLZjFQWE1GUW9MRElaUGFPaFNMWTFQeHJ4bFFvV3g4RkNvbmlTYmJ6OVdWeFZsU1lzbGdsSVNaZmJrV3JuMXBjTjJTV2hTQQ?oc=5",
+     "title": "جامعات تنظم فعاليات لتعزيز المشاركة المجتمعية والابتكار",
+     "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNaEtVRkJzejZBcDdDc1dtLUdHZnBaRS1qVXdBQ1dkNWttVjY3SWMzekF4UjBLTHNwUUtnaGFHV2pBTmVDMlZqVGtFVGdIal9DcjBUUjEwaGpJcTBROW5Xby1mcDlTMVU0LXpPYVloYlpzRDZ5Qy1fYUREV3lPeUZLZmtpRFFwMEM3Z3pReWZRbVFneFlvckxDeHpud0F3TUdlUlEyRXIxSzJ4WGFVRmRCTHNJNGF5ekhkVXl5YXdkREpqMC1lM21FX1ZaSHlJOThUZXJKMXptaTdWLTBMZDJZOTI2cHFna085TGpndjVmWDZkRUxmaU0xNnJNTHZuSmZlRk5fN21xeG1IVmNYeExVZ3hoNFllTlB3NUo5dlM5UDhEQWVIZFphUzlycFFTbUhjV0steUM3OWFZSlFiblAzdW9RdnVTRzA0Wk9JZXJFQzMyUWI0M2hLdFJZSDZpUjhnNFhndnNXYzlJQnlEdGdJQXZUQ09QNEU3SE1aOHNxN1pub21maE1VRmhkZVgwaEs2Mk5jd3FDNHNXN2QtZEpEMnlVRkl4eUMya3BKd2lVeWxOODBfbjlDenZKdnhFa0x0VHVmeXdGM0dneS1zVjFRd0hXdTcyTDBIazJTUndPekRaYXNvSVYw?oc=5",
      "source": "وكالة الانباء الاردنية",
-     "date": "2026-12-23T21:25:29+00:00",
+     "date": "2026-12-23T21:35:01+00:00",
      "lang": "ar"
     },
     {
@@ -931,6 +1029,13 @@
      "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxNdk9DTVhuNElIaXVueERzSW5OSG1hWGZUNnR0Zjk1d3Nua29yVjZsTkp4N2RXMFAteVVzNHFYR3o5MV9Pdk5qaU54Z2w2T0ZtM3hyU0VSZ2tPdUFvZGZmT0QzMkJJbDN3RmVwaU1ueEhjZmZ1MUpaTG13cEJfUWs1Y3VDQnhsakNONk5SN2xrbHZkWjlLTUR6X01iRFRQSGRQUGZZdktlVElhaUJmN1FuRDZwVzQ0azg2anJYd0stNXduaHMwdTdXRHpnS09ZTzlqS0JCNjlSZGliOHlXOTFuVE1OREZEMXhqMmVqa253SWxMb3daWjlROUZubDM5TzhkX3BxWW0zeTYyQ05ONGRxckNmanRLWUVDdl9OV1RJb0xMZURCUmhTdWF3ZUJpM3hrVXJlbVlmLWdiX3F2ZFhOZHBsR01vb2xLOHVxS0NWazdPVmF2TDhEWFdMMzUxMmR1ZVBKS1dLN0dqdzVidHIxa3FvTjdYZjRDWHdVaDdGQ2NQbXhHV1YxZjRjN05YS1d1VkhubXlxVU92N1VVNkdGdjBEd0hNWFl2blprTFNlQkVPaXg3WGlkYlJ0NDJRRUNHSW9LZUU0UkZ4Z1N4YXlpUEpsMmc2WjJRejhnRW04a29RLWw2bkN6enBvZnpjSE80Z0JCWkVGd185NnZzSU9Pa0tUMnd6WDQwM1RWajhlXzlwX1NibWtGOFl1cDRCbXlZcVd6UDVucUdocko1VzFub0JPLUp2V1ZjZzJQLXFTdTBVVTlqZ2NrVkx4cHpSTTRVTWFDdXNZS1BSRzBGcFczeXZNeThGU2U4elFLeDAzbTRXTVd1TUlHQXZlcEtpODZPakE?oc=5",
      "source": "صحيفة الخليج",
      "date": "2026-12-23T20:42:54+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "توقيع اتفاقية شراكة موريتانية مصرية لإنشاء معهد للتقنيات والابتكار الزراعي",
+     "link": "https://news.google.com/rss/articles/CBMi-AVBVV95cUxPdm9MaVhidmRfOWtQOVZBLXFQaUU2SnY4R0tLTUp5eFRsV0pKOTRTVmtpb1libDBJRVpRdWxhVmczSXZnTTNxRUt5TDRFUGp6TGcwdFB1Qm9Gb2VRdEFGQ0pnLW1McUstNHgxcmx3dzMzcWo2T3NlRTdXdlJoVmtCbTBHM0xtaG5PNUFsSk9XdzN0MVp5T29VbDBzYWIxd3RhQUJUTEN5dHE2TzRpRnh5WU8wTmREZ3NMU3RNMDRuMEZSX05aRXBQYTFVNFlOY2RsSjNKUzJfUDBCSktzemo4eE9DRWdNekVOZnUweTlqcFdEaUwzbHl6dWczVmI0TUdqZWEwUzlMTzN3WS1MZUJzdXdlejJzSWhwaFZEZHg4UGJ0M0hVaHp6WTJSYVRlLXRJTEZFbHlESXNVeEtHX1ZMaHNhcjJIZ2pDcG1ieFZtYXluN2lPdk9lQkxCVXF3NEphMElrbDBNbXY4QWxOeEQxQldsVEJiU0tDdjJIMk9YM2lSRnUtVDJDSVBVOEJXQXlpNFhOQnlwQld2SzZCeVNuLThNNFNBS1ZQRjBuYnRvN0c1elZQNWdMN0RCZDgxRW5TZ0tlZEp4VnhiWTVMQVlTdVR1QlhKSGo1YXVJMmtFQXhBN3FyZXdqbDFkdk1tZDVHV0Rsd0RsSnh5cjVMaWJla0tsR2FZZHFsUnM3andCbUJFMk5FMVJRV1BSSjBLdlJuLTU0cE5kZXl6b2lKWEFTRzJ4ZUYyMXljQ1p0SjdRX0E0aVUtdHR2SkdxcW5scUV3NkU1c2FIMWVFQlZoa1c4b0poUU5tNkFsblpLRmc2WnU5d2plVVZRTkZ0MUxpcU5BN0lkV0JSeEtoVEtiNXNrbGFBaEpydUlTdUphU0hiaVVCdGd5cTFXTXVRMmlIWXh6UjJwTU5CUERSdWJMNVZZSWxpcnhRd2NpNkZzTnE0dklJRXVfWGdEdy1zM1dIWTlUcXF5T19XbDlaYUFfUF9sVWE4cUlfNkFC?oc=5",
+     "source": "الوكالة الموريتانية للأنباء",
+     "date": "2026-12-23T20:24:44+00:00",
      "lang": "ar"
     },
     {
@@ -955,32 +1060,11 @@
      "lang": "en"
     },
     {
-     "title": "The 0→1 Gate Invention: How Vatsal Soin’s Filed Patents Check, Score AI Models, Superintelligence & Singularity Pre-Execution",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92NzVFQUNQMUdId0dVRzVjYm92d0RxTk9HWUlxT2t1YUpCdFhHQTRwQ2tHOXN0QlBDaXJ0c2xsNWh5MDF2NEtvX2dmNGpOUnRKRlFsdGdzbHZ5MTNQWFliX2pIOUVsdE9ROUZzclZR?oc=5",
-     "source": "Ukhrul Times",
-     "date": "2026-12-23T18:52:27+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Remembering Frankie Valli and The Four Seasons’ Breakthrough Hit “Sherry”",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUFJMFhXcy1OWjJDcjJrNGdUT0doNDZIOFc3TVRqNnZtYmFzNC1xcVFNU1J2VzFWalNKbGxRMnBwSTRrX01OVEVXUnpGTk9Jb2RtVTJuWmFqU3JwcWpjYjN5dnhBelF3ektlNFEwR1lqQkYyZVltZ1o0dHpYVmFlLVB3QXFnTWJKWkpVM25tUWoyR1lEX3dpYkFoaXJSVEpSczJCTDFDTTR0X3hh?oc=5",
-     "source": "X-Rock 103.9",
-     "date": "2026-12-23T18:44:34+00:00",
-     "lang": "en"
-    },
-    {
      "title": "الابتكار الدفاعي",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmhaU0xKWk8zYzAydFEtYmh5czJmMjE5UldhY1FmcFEwU0xoakcwRVpOSFZRZm5GdGR0aHItMFBKbGE0T3ZwY0hseEJvQzRuWHl2QXFqMEc0N1F1TGRTYXlsa3cybG80Wk54bkxIWm9zd3pnbmZGY2dTV0pnYXR4NzhxMkt4VkVMOGNPa05qRWNZNHVCQTlzR2paVzc2bVVxbV9CV1VHRHV0QjBkMWxVSzdpRGxpUUFqQ0lIZDVsNE5VVFR5SlNVMFZ4eEJfaFN3OVFvamV5Mlp5X3JZ?oc=5",
      "source": "بوابة أخبار اليوم الإلكترونية",
      "date": "2026-12-23T18:40:27+00:00",
      "lang": "ar"
-    },
-    {
-     "title": "Breakthrough vs Jackson-Olin - Boys Varsity Basketball 12/29/2026 | Watch Live & On Demand",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQW82dmpRRldaUkdsa0RUZHdySEZra2FoWm0yd3hwUGE1MTNTblFQZjdFWDlFZnQwZF93WEpjVFF2R291TW9USUpRclVNNVFKeG52NEpzQlF6QmF3bmN3Sm56V2lXNWFYX01VS0ltYUVlZlh3TDVtWF9CUE1pNXpISzROdVNEdXZERnFadjBGNA?oc=5",
-     "source": "NFHS Network",
-     "date": "2026-12-23T18:32:08+00:00",
-     "lang": "en"
     },
     {
      "title": "القنصل العام الصيني بالإسكندرية تبحث مع رئيس نادي سموحة إنشاء مركز مصري صيني للتميز والابتكار الرياضي",
@@ -1008,6 +1092,13 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44R1dvanBKeE5GUDlteVBTRFBfNGJwMmdIRXY0eUpuZlJBcUczeE8tcTJPN0JtcE5ZdjNmdUw1OFFPVzZyWDZ3ZFktbjE4dw?oc=5",
      "source": "ABC13 Houston",
      "date": "2026-12-23T17:44:46+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Remembering Frankie Valli and The Four Seasons’ Breakthrough Hit “Sherry”",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSkg2dHRKbFlDRFRwNDlRYUJhWWlfQjJEYWRnTEMtTUw1OXYtRUpUbzNDczJEZjJiV2prSVBiaE5iQl9SQ0k3VEJLNDVfMWRGTVp5ZUFXLURxV1hlLVZqYUg2S1pDWEtkeEI0eFBncGJ3NnJ1VHRPRDAydno4YkZPaWVkMXhRNEk3U3htOFUtOXozcmpMd0gyemlYQThhdTZFdk1xVjFhSXZzQXg0bGNj?oc=5",
+     "source": "103.9 Wayne FM",
+     "date": "2026-12-23T17:35:38+00:00",
      "lang": "en"
     },
     {
@@ -1051,97 +1142,6 @@
      "source": "The Journal Gazette",
      "date": "2026-12-23T17:00:00+00:00",
      "lang": "en"
-    },
-    {
-     "title": "AP Breakthrough Entertainer: Austin Abrams' anxious autumn, amid zombies and in the belly of a whale",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOQnVWTUctY1hqOXZpZzR4NGhCOUx5YkZ2eWNzNVd2bXM0aVZvWC03VkFxRXFWS0JJWlJrVERTV0Z5aEYweklDZ3o3TjZ6SjFhVU5tMGFNNjR6RmJLVW84ZVExZ1RZUjBscVBFQWlLeEc2SXhESnRWckZORmdUYzh6WFJ5X2N4OHl2cEJZWG1MTmdjSGl0dXQwcGxlYzB2akNoS3FNY2pRb2RjdGowTHJ6bVlIbXpzeGtEMk4yR2ZBUFpsSmJxVk1xdEg2TXRJUElwTGJnRnNFZ0FRSk1Ed3dSUjJOaWgzeGNjWWw5WFRPakJRU1p6eVVOdUJtUkg3c1BrSnAtQ0dIcDJPVThFTnFlTGFuN1h1cXg2Z09vWTl3?oc=5",
-     "source": "The Journal Gazette",
-     "date": "2026-12-23T17:00:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Nikkhil aims to build on a breakthrough year",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblp2TjB1SmhnZGVYTGJWdWRHZnhEWWdXc0JSRkpwQ2FJYklydUlxUnA5Y2hPdVUtQXF5Q0tlX0xpRzhZa0hJcjR5MXF0dVBRMng3TG95RE5OU25teGpZVXgwdGVlYTBTNUVvTUtmUkYyUGxmSDA2NWF3bDdXNF9XWVducm1YTUhxWTRlUW02TEpPR3ZFTkhLaHBha9IBogFBVV95cUxQV2thdFJMbUZKWHpURS0zbTJvOW14QVU0QUpDaEhTWHRiTnpoWUZPRFI5VFJwbEhqOS03Wmd1Qkx6WjQxdWJzOGtXbndkRVVqcDNSbWlwUGllQTkwY01fa2hJMkI4QzhYbXVPeExZTzBwWFU2bnA1TmZVM0JzYlFPSjJILUJGbnFMalVUZW9aTUI1RFVGM1ROTXNGTklXQThSemc?oc=5",
-     "source": "The Hindu",
-     "date": "2026-12-23T16:53:25+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "سيتم تقديم 103 جوائز وطنية للابتكار للشباب والأطفال في عام 2026.",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS211VmJlVlRNRFVwWjk3Nnh6YUhFV2xVSXg4UkJYdl96amVRQ0JSLTBFQ2VfYkJSV0ExNWlvTU1WclNyT2tuM1J0X3hBc2hja1JEMDN6ZXk2R1EwY3pycnhYNmtDWTljZkNfd1oyZG1yc25TQmFRM1NJR3E2VFZqZ1pBdFJhd0I1Y1NSNUliUnhUcXM5OEx3Rw?oc=5",
-     "source": "Vietnam.vn",
-     "date": "2026-12-23T16:44:38+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "بنك فيجن وفيزا يوقّعان اتفاقية شراكة استراتيجية لفتح آفاق جديدة للابتكار في حلول الدفع الرقمي",
-     "link": "https://news.google.com/rss/articles/CBMi2wVBVV95cUxQdnJhNHcxVXUzUWtVcUxtTlAxc04wcncyMU9rQ29tTm1uYkZiTGRGQUpTNFRlYXpGWWM0YWdlYXZCbG9pdlRmVzlnNUctaG5iNjlnTzlNbURXclhDZXF6LXhYdkdsbjdxWDRXTGctX01nYnNVd1RlWXBLTnNtZi1YWFpMUmNVdTFERHpyeEFhWkh4eEhmUDNRZ1ZUOWlhV1oxdllESjFOQ1NmaXh3a3c1Mnhia1UyRXVIQzRhaFRtR2l2UWM2Z3FieFgzMDNCZkZRZ3JFMDFJVkZ5WG9zZHlURHNPSHdyMkJRWTZuWDRad0RqXzMxa3FTZW1QVWM2d1MtbTQ4Ull2bEVUUkRDMHBLNTg0ek1EYWQzdGw5eUpRVkVSVUdfR3dSU20ySDVUYjNHWlgyN3lLb09xNjkxRVl3MEx0TVU1blowbG1FTDhGMUJOeHZndmtoaTFaNDBFb1NyUEZyOExpWjhKWVJ4N25KYTU5aTBBbW5Rai1HYXhuXy1jTjBXQWltSUN0WG5GNXdzZVprNC1Md0trSnNMOTJLR1ZuZ2FvMDB5Sm9ZQ0pjXzl4bWx5X0ZFeWZSTVpCMEZuX05yd2VtQkk2dU9IZjFodG1kNy1HWDdzMTdjaHNUV2hCUEpYVk9uSW5heDUyN2piWHpmY3J2YklfSjI3dEJvOFNuTm92MVRVaVhXeXJoRE1pNXpLX1FmY1d6cGJBWG12QTdHeTR5TXRQTXMwemdfSk1WeVFXSUc1OHFiaFpDUlc5bzB4U0NGTU90ZGVtQUJmemtCa0JRNWhINS00VW9MZHFxLXlsVU40V0o2Z1lzUVVaNEVoSmwxLXRjY0hPNTVjcnNjM0NfejlCRm4zYVRIcjliUldBZmlwOFVXd054dTlvZ1BEcFhjRDRTSXJaVzJLT3JFTHAwNmNDcGE2QURESTRGMm5pcC1kRzJoQ2NMMkpuQVdrNXZQTDk0MA?oc=5",
-     "source": "مباشر بنوك السعودية",
-     "date": "2026-12-23T16:35:49+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "After recording a $1.16 trillion trade surplus, China makes another breakthrough as its car brands capture 12.6% of Africa’s most industralized market",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVU9HMGMtUk1QNmNnYzU0NDBDUXRMZ082Zmcwem1ueWg5RmxkVDhJM0xLQnVzTWpteFFIY3ROSzNNR1Q4aUNlT2NVUEpUUTY4R1ljSmZpOS13SGdaRHFkbUZKSUFKUEJ0X3M5T3RrSzhMdmFFV091OXVmQ0FVSzV3OFQ3cDhXYzF6NjVlR3FMMzdiRTd2a3lwRnFfMENoUE9GVkdlWlZfa1oyLVFTOEFhc2tjVlRfdHFMWEQ0OUJIU3dJaGFtRzJUUm1vZHE4ZjZ5dThjMEdMWQ?oc=5",
-     "source": "Business Insider Africa",
-     "date": "2026-12-23T16:30:23+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "رئيس \"سموحة\" يبحث مع القنصل العام للصين إنشاء مركز للتميز والابتكار الرياضي",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhSHJzMVhHbGFOTWhmTTBlZnNReDdtTGJIaUN3M21ldktZM3cwdFJJbTJrSHVCMG9jcVBhb1IxZWUyZDRFVFhhenZ4Z0M?oc=5",
-     "source": "البوابة نيوز",
-     "date": "2026-12-23T16:25:00+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Zelensky claims a ballistic breakthrough | Los Angeles Times - newspaper",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalBfMGplM2lTb3pQZHFJTm5hZHZjOWNDYVRDaVI2ZFZkaF9zcnI0VDFnVXdDZTYwQ2dIR21YNmd2QWNTNUVISW95TkU1ei1pTHZVRkcyZWQzRU9XTmhqU2hnNDRicmdsX011TDRuWElOTmhibTJxRjJJZzZUVFg0WjZXejJRczhQMm1LU1ZTVmtCeGxGMlZwVVZyaU9mWVFmYVE?oc=5",
-     "source": "Magzter",
-     "date": "2026-12-23T16:16:13+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Pancreatic cancer treatment breakthrough as drug discovery offers patients fresh hope",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3F4WkVLQTJJeEFTanJfSTFxUVgxUjV4bm44dHVhaHR5SzBreW93VjlvaThpTWc4WU9OR1dGQkdHNklXTTFrLWtPRndzeEtIYXhtRjdSSUQtMDlZc0Q3d2pEMmoxRGhNbWN6WGR2NEZwdGFvMTB2SVdfX1BTLTNndjZzSENSd1JIRTRzUXR2TVRtZDVTR1poU2pwZ9IBoAFBVV95cUxOX2M3LU5wWkRwdk5mTXluYXJmNG9qLVozRVphbFlMZXBMMHVXZDBkN2RPUllVcWF1WVBmRm1ZNFIzQU9PNWI2bEZqRVZhOVhnaWU1LVg4dDNXMndRQjB6RzJVUXlOOEktS3JHMEZmT3d5TXFVNW90YkFINUYzcW5FaFcxS2VLS2stTjFxUC1Kem5Xam1SVG8wejFpMkM0c2JP?oc=5",
-     "source": "The Mirror",
-     "date": "2026-12-23T16:10:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Robert Eggers’ “Werwulf” Is Bristling with Intensity and Invention—and Howling with Sadness",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSZllCRFd0YkNZN3o4Rlk1R3RxRjlGd2R3ZExLQ0dlMVg1UFA3eVA2TkdISkF0M1NvX0FuRHhOcEY0ZVQ1a25rd3FjUmg4SUlhS1lqaFR1THVrS1gxeGpHSllqVXBhM0g4V3AwRlpUbU5YQmoy?oc=5",
-     "source": "FLOOD Magazine",
-     "date": "2026-12-23T16:09:36+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "طلاب من لاو كاي يفوزون بالجائزة الأولى في المسابقة الوطنية للابتكار للشباب والأطفال.",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEdka0cwTlV2SkxvWGxrRFFoU2NPSFp6V3pKWV9tdnN5WmFWbFkza1R0VXVDR1NkdzlQSm9TdU14OFhIYWJXM0wtZS1pSmVJZzMxMFYzX0dMMnh0ZVJtOHo2NV9TcU5RdmNLcWY2MDBrcjBKQ0duUmhCSnFQaVdFdHRrQXpMbktpdk1PUUw5cVRiU2IzbGYwOUd2NDZYdVVpdG56bTJsWHQ2enh6cnMxZDRfQS1NczQ?oc=5",
-     "source": "Vietnam.vn",
-     "date": "2026-12-23T16:07:28+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "D-Wave's $15 Million Quantum Breakthrough Still Leaves One Big Question",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONjVHSHp0ZTdFN2tiZ3Y5dV9lRzlvQ2FSd1o3Ym1CRVA0Z2JLVWtQWkZ1cnRHM1NlY2ZZWmtfRGFMRDZaa05qNjMxSHQ4S3JWNHRfNG9UUFlCSXVwTElaU0xvNDBLcF85VHBNMVotQWJURkdwR2dFRFhLOEZ2UklVQWxvQmFvM01Bb1JlY0xIRTQtOFBf?oc=5",
-     "source": "Yahoo Finance",
-     "date": "2026-12-23T16:05:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Family hail breakthrough over British couple jailed in Iran",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnc4MlR6bGRZMjVJQkxOTzl4aERmUFEwUkJkNmE0REhYcGZGQ1FYOVFfc080RnAxenNPQmlkU1BaUDFJcUJYdkZkMjBweTVVMl9zSXhKa3c4Mlo3SVpZY3l4TTJxV0RBUW1UVmpCNFFWb2J2QmE5ejBiRXN0Yi1DRW04VlBIUFJKdVFzYjR2b0lXcHEyeDJIbGlKWVV6R3Uzekg2cXEzSlNUQm5oVEo4SA?oc=5",
-     "source": "The National",
-     "date": "2026-12-23T16:04:16+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "2026 marks a breakthrough year for iPSC technology",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNWlQV2Y0Rno1Z2FQMlplRGhXOEdkTHpaVGJMQzk3QUsxUHZVNG5lbkFpcjBOOUJHRVN6R0JrX2RXOUE0c3o1RUU0V2pRcFZ3WVZlTHNWaGMwcFRiWkduVjdoUHJvRXVwWnNOWTJNbmJzcktaMFc2RC16cUFGMEo1cTJfWWNfVGhzb0NJajlfbHo5a0NsMnc?oc=5",
-     "source": "BioWorld News",
-     "date": "2026-12-23T16:00:00+00:00",
-     "lang": "en"
     }
    ]
   },
@@ -1150,88 +1150,158 @@
    "name": "أخبار العالم",
    "items": [
     {
-     "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
-     "source": "AP News",
-     "date": "2026-12-23T22:37:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWN4bWotX1c4SWVDZ3RMS2Vla1R4RUdOZVBhNEwwbmJLRUhRSXlvRHppcTVHQXRJYWFES1J1WTVsRTIwdlVKdmxVb3BhYUdyOUhKbnJ0bWdQQXhlTzRTazMzdHZYWm5Ec3NNOG1Md3p6dnkxR0M4aHpNaEhKVzVFQ0NJRUpxRlRSSHlzUkR6TEhkSGI0V0xrbDNieVl3NDd6TkdPcTJOYzdWb1hKS2NxY3dSUjcwS3dCdmc?oc=5",
-     "source": "The Hollywood Reporter",
-     "date": "2026-12-23T22:27:26+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "The 26 Coolest Scientific Achievements of 2026",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-23T22:04:44+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Portland Thorns MVP leaves the team. Where will Sophia Wilson go next?",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTBsU2x1Y1N4b1YtRlp4N05jcVVkYmRnczM2SWZzVGRTQjNqS29fQVZoYzV4S293bWJSdVRPS0RYbHV1S0U2R28tektlejdTRjdzaU92bzZHeE1EUzlMa0Z1WmxDbExLMGFBaHBmNHJ6di1QSEFwbURyOGpLaW40ZHY0MXpFQXhSUVFvY2tILWZRZnF6cjhpY2N3YU9ORlR4T294OU5QWUVNUQ?oc=5",
-     "source": "OregonLive.com",
-     "date": "2026-12-23T22:00:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Thomas Markle's Daughter Samantha Starts $100K Fundraiser, Insists He's Innocent",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRnByZXYtajIwZGo5aGdjcEN6emwzSWYxY0hwMkJNdnViRWZIenZPS0xlSnJyTElGUU1KUHJZUjFtR0l0QjZaalpCYVdNWXVBbmlhbndhS1ZBSHdYT0Q4MXFOcmtFZ1A1ZDdxMHkxY1JlV0FTazRFalIxXzkxQlE?oc=5",
-     "source": "TMZ",
-     "date": "2026-12-23T21:40:13+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
-     "source": "CNBC",
-     "date": "2026-12-23T21:34:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGg4T0VTYXBlYnhRRkV1X2dVcXZyVHBodXBZVVVSbXdpOUxVbUhUdHowU3hGRU02UlJiaGRJS2c3ZXFnRTU5WGlCczRITkZod3JBZ08zTWNHaXJBU1dxQTBwWkpvS0t1LUtFbWNJaE5LQ3puMmFDRmdkejhKRHUxSW5WaTRJMGdD?oc=5",
-     "source": "The Guardian",
-     "date": "2026-12-23T21:24:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Doctors say no cause for major concern after CDC issues mpox health advisory",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzRyZ1dHNXNaVkN1VEJBRi1HbWZZU2pERy1mX3lJcWJsZGNablQ1REhFMGtsR3BkU05XN2pGRFBEWW44eHM4WDdPU2NNbkhlS28tSW1fRW1fN2xNNHotdWNkcDhxWTJrR1l0M1JzYU5hWUdzQkYyR2NiT1dvNFVLN3p5RG9oYlVOSHJpWWlNUzZZTVhZWUZ2UGVpc9IBoAFBVV95cUxNeEl3UGRNN0xKSjRkaWNhQjVOcTNpWkZ4Ukg3TEFwcWRTYnJ5S0JnZnM1amlaYU5leWJjZUJJbUl0TzhSM2lzMlhiQnJSS3N5U3Y4VDJZQUdtZXBfQk53OEJYTG9ValJyeDlGRHVGeU9IeEVCOU9rUGhZNEszWkRhbzVzazVCeHpzeEtoUDB6WlRtWU1kUGFoMXhnczlZT0JB?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "2026-12-23T21:22:30+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-23T21:21:01+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Three dead, two injured in Texas warehouse collapse",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5",
-     "source": "NBC News",
-     "date": "2026-12-23T21:20:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-23T21:18:44+00:00",
-     "lang": "en"
+     "title": "لأول مرة في تاريخها.. الأمم المتحدة تعين أميناً عاماً مؤقتاً",
+     "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNT01lMnRZcGcxbVU0VnZGMF81ZU1lY1Z1U1NmZWRUSzhsbFVGOGJ2NDlfVzdWSEtjWEVlT3h2WV9pazRYYWVRbm5sYjMzOG51a3BIcTdkREZiZXl2eWVxTWdpOWJmUFMyLVZsNjlzVElKSndFNGZXS0hrUzlwMnNMcUVpX1l4cU9DSk5ld1BDbm0wcTd4STJLT0pnVmNWSm1KOVZIV3N6R08wNUd6ZXd2YUtQU3otWDcydUxKVjFHRG9TeEQ5QVY0TUtITTAwLWJOODR0WEpwek5EZUhraEZ5LThmdE1yaUhuZDBfWFcyS3FNOGVxcHRsd0paZ2ZkUG1yZy1RQmdSUFVWbmJOT2E1QmwzQ2dPVWFqX3VvR0RGcGFVYTBCdlhTOFpvZ0JkVFQ2WW1nWWNnbnlCQ1dfRnJFamlMSTFONU0xeUlCdmo5aHRqb3N6UEJENFhvVUprTW9mQlZJZDlEOG5qRTRIOXJNdUh6Wmoybkt5TTZUS2tIQkFucmxaRnpYQUZNbkpQNGNvdEVHQmM1WEJsdmt1U1RHZ09tTnZFd2tQNS1rQkUwNWpRNUhhaUJhcV9GUTdFMTBsaVFWZlJKaWtHV2F0cFA4R3hsTUJWak9mTEJuSWlIONIB5ANBVV95cUxQYVJUaFk0elZ1bHFiZ3hET2kwV2pQc1lQblhobFBKbVJyVUNib3Bmd05zR19yS3FLWUc3S0lSQUFzVlRrekFienN2dEFZNDdXTEl3MUhXMVhNYTZIM2UtYWlmSWpVdk8yRmF4bk1EUTVUSllldVlkbjVOUUZsZjJlN1NSbjZ6UktsRUlCb2JMUjZ1STFuU19Ea3NfMHY1X0tOd2htRV8tUVhFR2dnTHh3TFVQVlZGVTZkalByYW9vaXdvTUVpaUEyZEFlWFFsa3dSYmZUX2VlTHhkWFV5a0xhSXBZWV8yZHNzV2hrRjRJcy1UMFd6VW1Obmw0NFRtX1VGTFp1ZldINzhfelVJT3pOY25BZ3VSNk1ZNGlBN2k2SmVkM1huRy16UmNMS2pWLVBDdmlTRlRoOThJdWVJOWFCbnp0RV9JN3JmazlXOXcyUS1LUDNDemNHNXVoVXB3VlZ3V0NFX3EwMUJoR2Y3akFRVHZxSk9Ia3FRUGZVWkphZEUwWXVKNzhVb2ZsdDBXY3pnTUlOVDBqRjBaeVVNNW01V0ZpVE1nOE5FTzZHcjF3UHl4SXM3RzBIOENjWDR6QW5KQmNUSUhseFFNNlpJT3ktaDlPSThZalhzdnZtNzNNMXVkTjVK?oc=5",
+     "source": "العربية",
+     "date": "2026-12-24T03:34:38+00:00",
+     "lang": "ar"
     },
     {
      "title": "نقابة الموسيقيين تطالب أصالة باعتذار رسمي لمحمد منير",
      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQbkJOcTZ4M0Fqb2M4LVg5a051VGJKOFNrMHYzUUxNQ1l5M2NTQ1ppWDRQOW5pcW1PWUNTd3M0NFhaUV8tcnYtRVJfMnBzWDFfZlByVUs3bE9TVi03UzFGazg4ZmVPQ21kVVJHUGx5RkJLWHRvc1FtbjFtSUdudjhadTBramR3ZXRDX2VJQk0yTnRMTDFCMmRXM3NCZV85SEFtY01rWjdZSjNBaExmSWpFYVRpYzNnNHJvZS10X2E1VE9TU01FOXVzVFIyVGt1MUE0bVJNS1ZPajhrb2dkUUVmZFBHeXpwQ1RibU8xckYxdXNkeDA0Y3E5SlRSQ1Q1aTFRVkVlRjBuMW00R0dsMnNYRl9HclJzZkVsN2JPVVNXd0xkbm1STmVKWk5oOF9fdXdJelJiYlU2bW1UYnl5WHFkVFF2MFlUaWpzeEZkbEIzUjVnSWtOMzdUTFRFVGRaWXBndmp2WFllZ0ZZaW9Xd3c3dnM2WVYySi1DdmtfZVA5TW1ibnk0OC1pNDFibXQwN1duYUlIRnRUakhUdDNQVzhoVmg5Q0xCU3RrR3hDNFlVZGtnbFdFSy1oNDVIcjJwRHJDdkFhUUZESWNLaklTbTZQbklwaXjSAdoDQVVfeXFMTkVoX1Fya3dxdk5lSEg3VU0wNzRKZFEyajdTYWh3VGZuTXdYYjNjTVRDMjZFenpFMXpUc19ZOVFXTi11QmF2X3VTT2pycWRRMENocFA4NE5Kc1M1eUpWWmFsUTlfb1ZvNGxwTkNqTHpDcnZJdmg0cGVGekZSWkMybDRJSFBvYmFYUjJ6eXJQQUp2c1NrQ0RISEVBc3IwU3M2bm9qZXg2Nnl3ZjdYU3c4bWV1eXkxQlVLRm9TQXQ5YksxaEJVR2JLNEZBQ1Z3OUxybWpiNTlnWVM2WlFwMHo5eDhfUnI1bFI2SkxIQ3Z5MmxPZDI2dFNsaVRaSDlEcjdBSW5FWEFIUTUwOVRBVXM4a3VJenBuaEc1OEprWFhNSzdDWGxCS2R2RlpxLTVfMHZPLVVGVGdvUnlLb0VpeEJveXY5MlBhSG4tMzNyYk50aXk1UGxockNndUdrQWdXZ3RQdGxTbFNxNVc3LW44S1c0a2xYOGMwSGpXcEpweEE1Nnk1b0FmZkt4TUp0bnFCWlAxZWI4eHhJdVh2Y25BQmNMMW9xblhEcVJPQlRJS1hWdlJDQnJteGNxLV9fNFFiNkF4eHhGZFB0R3F3bFF0TjVkajBDU1JrNmlhRTdn?oc=5",
      "source": "العربية",
-     "date": "2026-12-23T21:15:00+00:00",
+     "date": "2026-12-24T03:34:07+00:00",
      "lang": "ar"
+    },
+    {
+     "title": "رحيل عملاق هوليوود كلينت إيستوود",
+     "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxOQm5zM2p4Z252c2g1RUh1N3RILV9WYW95dkhfalRUa1hiNG1RUlpCeF94aUNhRHZ5NGJIbUcyZ1Z6STZLWG5fWU96dV82YnlWUjZQYklzX1BKdFJ3VW9VN21jSi1GZWVGdWJxUGpsVlplMGVZY1o4RnYzVFAwWk8tMWtYajFKQ19fS0VBOEVwQlgwdnJLSmNrWGt4TGd0UW0ydUxqNzhsQktiMk5QeHZHb1R1dTVndlJjdVhQQ1VFS0VqM1V2RjBIQXBWSzIyOW05c0w2LVFtaVY2bW05Rll5Rk5pYU5ycW5KZkRhblpJb09vUmMxeVB2RmZsYS1GZWJPTDVXdDAta0tibzZwd0lYODB3Y2tsWHVXOVYzVU9laGNNTE5vWUhkdDREa1lDME4xUUdfRkhCNi1yZVhjdHduUUpFWUZ0STR0UDA4N3I0ZGdjZ2hld1IwV3RoMlVyU2tHVm5UMW1Bc3FOTmhHRE94VHlnTTN5QnliWExING9hRFA?oc=5",
+     "source": "الشرق الأوسط",
+     "date": "2026-12-24T03:33:45+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-24T02:43:02+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "US, China to extend trade truce for six months despite chip tensions",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-24T02:29:16+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5",
+     "source": "CBS News",
+     "date": "2026-12-24T01:21:04+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Trump signs sweeping farm bill at Mar-a-Lago",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IdmlvckQ3NEVwU2NQQXhCSk1oZ0ZFOVEtYldSNTFmTlFCX09ySWJMZlg5UHJXV3NHY1BTMmtUb0Ixako4M3RQeDZUX3BtWEJGZDdxM1NFUXMtNEwwMUZkSw?oc=5",
+     "source": "CBS News",
+     "date": "2026-12-24T01:20:20+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDJ0R2VHQ3ZqR1hRNnlRVkl3YWs4OW5pblNkaFpOcGw5RWJCTV9fUWlCTVp3TGE3MngtLUNMWVB4NnVPTnhOMGtqZ09IM2FUbkFBZFpDck5QeWpWSDJtLVI4SGNKbDBxa205NmoxWkJMOEJmU1ctTmxUVUl1enNMNTd5cF9uRjRpLUF6Zll3?oc=5",
+     "source": "ESPN",
+     "date": "2026-12-24T01:03:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Married at First Sight Alums Nicole Thielk and Chris Thielk Share Death of 11-Month-Old Son Anthony",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVkRhaFVWYjRMYjF1NkplOXFZX3lpTTkyeW4yT3lCem9wc3RVMzExekRsVTl4T3BBUElOZ1lLWjhrSnhrZWphcXI0bVVUVHQ4RndCN2htc1NRQl9KWWpudnk4UE0xOUpPVWJmYWtham5DRU9QaHNjTGJjQ1FOSzIydjBVZFdBRGhxb3Z6bEU5ZjBoZGZfWlNfSWJmalpMUEI3QkdxQXdndWxSSndwcnc?oc=5",
+     "source": "E! News",
+     "date": "2026-12-24T00:58:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOHhCcFhRQ3JrYjlVbDVOVHZDRDAxdTN4dThwNkNaY0VPdU9lbTZHaUtsWUk3ZVNxbUloUWx3NkRmVW9faThJTW1aV1Jzd0hSWWFiXzNQR3czNWlJZ2NPOWZTTVpDSkVjUVcxYmZBV1gyTjd5Y001SWcxRGp3UUdFTEpPQ0lTdExkNDdEbHVPSFNia1AyeFZV?oc=5",
+     "source": "The Guardian",
+     "date": "2026-12-24T00:56:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Three dead, three injured in Texas warehouse collapse",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5",
+     "source": "NBC News",
+     "date": "2026-12-23T23:46:39+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+     "source": "Reuters",
+     "date": "2026-12-23T23:39:48+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Pentagon deliberates Cuba military options as signs of action multiply",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVhldXpKT0RaVVZSLXhab1dZaFhfaEhwZ0p4UVN4VUpuSWJKakNYZU9hMkxZQ2xCVjVCYzhLbXBKSmVhNGxXdFNzbXRDaVFmbHF4eHQ5Y3RTV21YSU0zQWVFdW4zR3pSRkpMaUw0UVRNdnd0bjNtUjJnbUdINGtPd2JzTHRZeGZSYTFlaVZGNNIBlAFBVV95cUxQLTBObm81Ymk1eWJTQTNKbldqSDBSWHV3cTlNWHhyQmJ3MzBpRW5aQjN1cS1JbUtjRGdnd3VveXpuc2pnd214ZHFCQXZPNVhWc05VME15eFppbVJoVHRSYTRNM3paNjFJenRVaEJza3lPSFhLLVBaQ2VNOC1jemVTdTcyeWd1dnRMeEFnc0x0d1M4RkZv?oc=5",
+     "source": "The Hill",
+     "date": "2026-12-23T23:21:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "عبد الناصر محمد: معتمد جمال لم يطالب لاعبي الزمالك بالانسحاب",
+     "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPQk85UFc4NFZZVGNQaF9xVUVHQWN1YVlSbUFhdkVnQVVqRmlRUUxBVkFpOE82RGJMeWl5bF9pRm9fdE9wc21TcmtMb2t3M1ZMNC0tXy1vSmpqbUdrZUZXMkFyRFdpYzVjaVhLZ0cyRVhmUk4tTllXekJYTGhKbnYwWWRIQUFUZTlUZVpQNkRUSGhtclJscVk4MDlQOHNNRS1UM05uY3NOaDZGc1dRaF8zYnNLRzhOUThoUUYtdTg2emNNV1NEZTAySHZuaC02ZEY5NURxQXhwVWU4LTg0cEZuLW5QeFlxcTZpYlRaZHZIdUdZN2tqTVlvQ1B2bVNNdmNoelBtODNsSW5QUUx6bVNwaUpYWkVrdXNyc01CQll0MU1GbUdIVEt4TzZ1U25FQXc2WEx5ZVc0TmR3eWZwdXA3OW5vWk8td0JaLTNMQUh3YlM3TFBnVFBwMHprc3ViNTRXZWx3Q1ZyY1NlMmFlb3l0ZkI5b0VEMHoyMVVLb3dqNTEybU9ma0VlTE9PMXhEQWgxSXNWbW1TVWMzS3hpN2FPQ2ZHZWdmQzhjam5GRkxSWkltamxhWTlzUVhPTGdQV2tua0VrbUtpSjBuZnNDTVlqb19lR2RNem5BNndsdnUwd1NjZ0RZYi1FWnVHNHN0NnJwS0pNa3d3aWREbm53MTVpUmVRc21HOWNG0gGOBEFVX3lxTE5WdVhJN0NBVC1YLUNDVk5lUUVQc0RrNU5acUJlMExpWTEzVG4tUUtTcXhtVHlSVDhyR3VEZmtvUG5xSllTbnlWR2x3Ym5GV1pZMktuM3RwNnJhc1MwTlZyak9kcE0zb0hFcUYxd2kxcW8xNlJBWENwOGl2N21xZXFlelgzVS1kRklLMWFsa0s1NTJ2ZV9KWm5YS3pMcG0wQ1R3WVFzVjZFUm1HSGNEbVBDbEJGSHUzX0x2ZTFIOVNCcXg5YXZPcWZFZUZGai1ZeXdqbnh2VmFGYlNweXJDT05xMV9sSmE3TnVrME5PVERuTnRVZEZKN3pWaGZ5SmxSOFlzUTRsOTRmUXNUOFBqRUx3RE9RREw0NU5tSHduWU5wRTBrVnJXZGlUZEMzS2pWTTR3WV82RkR0QzdQTEJUY1hoWmZ0SEJoU0IyZ2NPdWtlTkZiOUVncTlyRmltWmkwNnFQSFNNVjB3VlpmeGJ2OHlQMjVWTUczSW5PYm9jYVJEOUpHR216Um5BRjBQcXFOTWxZYnhLR2I1RnI4eUl6WDZ2UWZQT18xU2lGZUxWMU4taGVTUkk4aDZ1dzdwMlJQVXRCX0E0NGJrRzRDRHdSMzlFbVczZzVIWjgydjNLSnZydzc0dEF1YnlkdFZFU2xDeV9EZDc2am1SYlpPeFUxUEx1a09SNkRYUUhHVGZ6RUE?oc=5",
+     "source": "يلاكورة",
+     "date": "2026-12-23T23:09:00+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Elon Musk and Ashley St. Clair Reach Settlement in Custody Dispute",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzdXZHlWU0pSQjhNYzIzRWNKVW1vRDRUQ2M1ejh1bmY5ckN1Q2dETWxndlNRTmdDOTBnYk5UWDNHa2pNeW43bGthM3BmcDMwTUpIbmplRTVnNDZEOG41LXdySHJFaGFDSFZwQ1JuTE1YcEdBRG1LTndPcVl6VW50UUJhSUFIcjJhR1RYdw?oc=5",
+     "source": "TMZ",
+     "date": "2026-12-23T22:47:47+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
+     "source": "AP News",
+     "date": "2026-12-23T22:47:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5",
+     "source": "AP News",
+     "date": "2026-12-23T22:33:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "6 Cuban exiles, including an American, locked in Havana prison as U.S. weighs military action against island's regime",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoYnVwano2VXRuWThpM0FVNFotVHVscThoTjh3ZkxBQ3o5VWF0SE52T1dHMHBOTFlmXzhTYnZmQldLWDR2RjFXT0FXMkx4bWdXQ2I1eTJ3dXozdlp0REJzOG5lOGZJOFJuNFpTVElnTHktanQ1d2dfaWpsX2RXZw?oc=5",
+     "source": "CBS News",
+     "date": "2026-12-23T22:09:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "MLB doubles down on salary cap push in letter to House Democrats",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckw5TGFZRWd2eXFKQ2xzYVZYNDJYR0NFVHA3UERuMWNac0ZtaG5NT0gwRDlWNXBZd09JRlhFS19CMkhzU28xNmp0dWNSQ1Bzc3FEY1BMQjBDX1ZHY3pJUDFBQjhNTkZXYzhwZEloNkpxSFliRk5LdXV0X3QwdUJaMzVyU1YtcGtvZ0VIY0pyekRlOUt3ZnRvRW5oTTFXRHZLaUV5UElQdEE?oc=5",
+     "source": "Politico",
+     "date": "2026-12-23T21:53:57+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2JOT2N3aGV0VEV0YnY4R2lfU3BJSzVQbDNwVktWUlVWRXQ4SEVYX0pkMnA3UkFZMHJKUXBvUHo4MnM5YUUwUzR2S0VZc21lLWJfbXB2R192cDlqQTViZ0tVZ051TEE0ZDVPVUNhSGw5bjRXRjgwM2NwdktkMTZDY3pBbHFScEwwY2FOT3NxWVNKT3BSQVpSNTBqTUNxWnZMVnB3Nw?oc=5",
+     "source": "Deadline",
+     "date": "2026-12-23T21:45:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "عمرو دياب يشعل الأجواء في ألمانيا بأغنية «الليلة يا سمرا».. تحية للراحل محمد منير",
+     "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPcjYxY0RheE0wc3RVOHF5eEFKUnhqVENtdmRoektLQjVnUnpVdjdUa1FWdnZUVXl0cmpFeXY1VE91WWJnTGdjUnd1RkRJcDAzOEdqYmx2S05hRkdUbkQ4aTQwUVpuMXVnZWRJMVFWOERiYzZVLWIxaVJMME5udDF4RC1hbjVJRTMycDZBU1g4enpNeC0tZXlqdFRud0JNUm14TmpnV2xFWFlxc3BnalM0amRSTm1CbGFPQTg2c3VSUk5INnpuakt3Y296cmRpQ2pOQm5XNXpsRTVEU2dBTUVEejVYY0NKLTNMRl9lSDJRc05scmllSWRXNGpxOTNaQ29Fem1xVTh4VGZUZHEtb0Jvd1oxZ2dwRy13Mk1qYWhTTEJ6Zk5YamE4aGd2Z2xUUmdqN1FYb1dhcXR4ajBHVmg1SGJYZEhxVDNESlNoeGdCd2w2UzlhSXduZTlBVGZfTkRTNkRkRTRCT1NDdDZUNjU0QTE0OHJJNDNieFQ1T2dJR1g1LV9FeE9XNVZDR25iako2ZHo0NGVtNDhfSkpLMlF3UHZKMVNmaEI1d1N0bVp0SDc5MUh3T1ZJWkctMTAxOUJhRXZHRjl5Sm1ZYU9yLWVHZ2NxZ283a25IQmRHWmk3d2xEdmo1YXhn0gHiA0FVX3lxTE9yWTRaeWtGR2dLc1NSYVVfMmVsRkxYaGstck53ai1EUElQMXBpV05RSEREaTU1a196WUVuWkVLSWhLYkFReGVGUW9fVW5BWWJNSlNhNE9hLTQ4NmRBSkJLdUtwdndnbkNiOFBPdzBQOTlmVkpNRlcyMk5hdXNlS3JuX1pyN2x6SnJ2aUUzbWVncTRqQ1V6ZVNxVk1VbkJBR1dHWkI4UTNlb3Y0Wi1VRlFCcmhSV3JBMWdJaTh5ZXhjazE3RTRaUlhEWU1BNkoxMjZzSktIaHFtN09UV2dRY1YyVGdLbkRPN0F5VFJvTVg0VGpzcE5tTFltNTN2SExnRGJNSUc3Vmo2TGs3N0xpQnF6c3BmNFh2SnYtd2dGOXNGVEpGOWppc1ZJdERhM245ZWtQZjNGRjJxZm9qeUlScHRLdzNKQlZnMFVrUHlWdGFLNFpkdFBjN0s5ZnJXanQ3TWdYZFkxSkNPWGRIUU9nQTJReFozdHFHQlpNMXNhSkJWWTA5R2RPdVBCbTR2NWxQZnpxUk5Ib05wenJlNVV4b3lUMTdySGd6TUxTZjJlN0d0cTJRUG55OW9welR2al9ER1VXNU9sYWV0bW1YeGtWTml0TW5iOU9IWUh6VF9IcVRPdXVB?oc=5",
+     "source": "اليوم السابع",
+     "date": "2026-12-23T21:41:00+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Doctors say no cause for major concern after CDC issues mpox health advisory",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzRyZ1dHNXNaVkN1VEJBRi1HbWZZU2pERy1mX3lJcWJsZGNablQ1REhFMGtsR3BkU05XN2pGRFBEWW44eHM4WDdPU2NNbkhlS28tSW1fRW1fN2xNNHotdWNkcDhxWTJrR1l0M1JzYU5hWUdzQkYyR2NiT1dvNFVLN3p5RG9oYlVOSHJpWWlNUzZZTVhZWUZ2UGVpc9IBoAFBVV95cUxNeEl3UGRNN0xKSjRkaWNhQjVOcTNpWkZ4Ukg3TEFwcWRTYnJ5S0JnZnM1amlaYU5leWJjZUJJbUl0TzhSM2lzMlhiQnJSS3N5U3Y4VDJZQUdtZXBfQk53OEJYTG9ValJyeDlGRHVGeU9IeEVCOU9rUGhZNEszWkRhbzVzazVCeHpzeEtoUDB6WlRtWU1kUGFoMXhnczlZT0JB?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "2026-12-23T21:22:41+00:00",
+     "lang": "en"
     },
     {
      "title": "How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’",
@@ -1241,66 +1311,66 @@
      "lang": "en"
     },
     {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
-     "source": "CNBC",
-     "date": "2026-12-23T21:05:15+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
-     "source": "AP News",
-     "date": "2026-12-23T21:00:00+00:00",
+     "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
+     "source": "The New York Times",
+     "date": "2026-12-23T21:07:45+00:00",
      "lang": "en"
     },
     {
      "title": "بعد لقاء فلوريدا.. ترامب وآيزنكوت يرسمان 3 خطوط حمراء لإيران",
      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQeFM0VGUzYXJabmdXeEM3S1hxd3RGNEQtUG9yTnA2c01zZTZveDJ1blktSTZRazZNX3RGNk1qcU1CV0xiSnVvbEdiYjY5SmE3RVJHd3A5NXNxVmEzSkVXQ2tNQTNUcl9Edm8xc3RiaF8wZnlXcTc5X0NiYS04UGZXUnQ3amZmNkFvVVEzcHRCeDZib0VqOVlINlFQMDBDSm9uRzFDT2JlTXNCZFNGSWI1SHVvM2VRX0QwWC0tZ2gyajZKVV9OS1JULUNvNk9pbl94QXp3MXZPWnNwSGN6cm96ZXhJRm1vTzVvWWd4bjJyS05CaXM4U2M5aGF0V2JTOS1mLWcxQVJQZGJldGhQVXRXWU02VXMxMk9qNUhfRW5zd01Lc2dDWk5OeXVfblFucnA1M2s1T0tmN1ljRW5QQ2FlSWxYalFvWm41UVY2TkRaWVRoZUJ6S1lmdnhQN0tOeTB3enFKVmUxQTFoZjNqOThsWWxGU09pQWVtNy1Ea29BTHdEZ0xJQkxKYkllZ0Yya29NSjhTSThGbjJMMDNPaW5aU3hjT2dlWnEtTjcyUjdZSFhxMmhpbXFlSTVrUFRrR19naFFXcVFOZVRoZ2fSAdADQVVfeXFMUExXc2NCLWxEWjZOYk92cjZsR1ZhSDQ4Qk8zTm5QcGRtZzBXQTAwSWRtV3BEZHViNGpfeWQ3ankweG1LdUJndklLYjNyLWpkdUVvd2U0dzhZd3JuLWNVT0pyNzhBRlFiN21VYjNyQU1oV2VpeVpIZnV6d2lUbm9MLWg4WWVnY3ZBNU1zYkdVWkpNdkRaOGVDbjJvQm83VGVPX1FaUW9PdEN2VG9RaTVCbGN0SWs3amtfTWhSbkFUQ0E2M1A1MGJlejl6Smt1LUxxTW1tRENxOVBFdDFXVWduVzVKdWJDN0lSOGZhNzFISVlxd0xrNk8xWkZkbzJDVkRNN3pEcmplX3d6bEtaWFBjbG8zdWpzZXlEcE9VS3BFR3h4VlRmZWtYZHhJQ3JQTjZkNWw5bXM1SUxHSmd1MUozYWRiUXU5UDRKbFQ1OXVoWUNRajBTZHFidjktV1lJYTQyVkwtMVhyclNhaTBISkNiWnJpY28yYXQzTnlFLUpOeVdUVVV4S1BNVi1RNjJNUXFTRHZjUVJFN25hTktXOVNoOHUtVG9ldmY4UUFRRm02ZzhFUk9tbWJKQjBBUXNUUTM3eWg5eVRvWkZQdXR5d2RXMG4?oc=5",
      "source": "سكاي نيوز عربية",
-     "date": "2026-12-23T20:37:48+00:00",
+     "date": "2026-12-23T21:06:14+00:00",
      "lang": "ar"
     },
     {
-     "title": "فوز مُكلف.. 6 بطاقات صفراء وحالتا طرد للزمالك أمام طلائع الجيش",
-     "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQWVVkVzNwOG1DRnRPNFdVMW9mdGxXVk1jWEk1QmhRdnBCNEZBZFEyUXE5WnoyQlNoSk1ycWI2bGdHUDQydmZPRG45cm0weF9qRFpKVFJvWnEzbWNLMGtwZEdzckduUEhrWmRoWTB1aXJnS2lfdHBlTkNIdVVQN1BTYlNvaUVsZVJmY081a25BTngzOTJKQURsLVNobzAxMXgtRTkyZDVQTmZOUzY4dlZUbXlDa1NhYy1GSUh2aWpIODRMcUlWem5fYW1GUFBuS2NuMERLb3d3WmxhMjJFcWdmU25tbmdCWU9UdUpTQVBaWHc1YlhCelYxb0JWekZ2OGFtTnlZdjZTU0FyU0ZPUWVLX0g4UTI5UFduQkt0WEVpVWtoTFpodW1qYU1FUkxHdktSTEJGSHRYMG40YVFaX01oV20zaVhvTFZvRVJ6dXZVNmY1THRicGd1M2J0YzZGNElTT3Qwc0RNeTJRdGVmVl9yUXFLeVF0Rzk1TGkxWGpnSUdBMllOWlJEVHdXei1wbWlneDQyeFdYN0ZUVEE0QWwyWkF6bWg0TWZEWE44Q0lrOW82NkNTZ1pydlU4Wml5aEFRb1FjU1puLXXSAcMDQVVfeXFMUFdqcnhQbGZfa05uclYwR3ptcFJKSUJ3SGVpQlJ0d3hhOVRQTGtZLW1xTlZJUUpZbGFRcnlndlJUUFZJRElaZ1FINl9aM3hNdWdwMVJ4TU5hV3dJbEVIa2l1NVBYZFNpMjNhekxOTUhrSFRLQUdaUEp4Q0hvbjRMZFhGYUNRcE8xRkNoeU9IRjBncEVDUjV4SXBxd3o3UlRSOXFhZW00TUpOaENkM2Q3YzBMWWwzWWlrWGl3cWdwZTNmczVQcWNWTXFLM0xCVUI5NzNHUDBrdjNKZ0NIOUlzVDk3Q0x6dDctWGhEbjNtWGVrVHMtRlVzSk1tQWQ4M3cyOG5aMDdTUGZ6SkhfMm5rQTZ0dmx3NlhmQy1kdnF6aFN2MktsRzh1dmZuSEJWRmI0dEM2Z1ZGNE9vZmctMFBhb1d3cy1naEh0VENhYUR3d01ISHZtcnUzQXV0NnNoVGgyaWRrcHQ0Vk5jYzRSVVdkMkhlaFl2VEJpTXdCZmo3RERNSFM1ZGo5OTQ3dzlycEM0NjJpN1dabk9oRFFrYjZ2ejVrZEpFTkV6eGJBNzJkd1RRZkhEUTdBMTZ5RVltZlNZRU1zVQ?oc=5",
-     "source": "اليوم السابع",
-     "date": "2026-12-23T20:32:00+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "MLB response to Congressional inquiry regarding lockout",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcEFablhYNnpLYm1DWjlNLUh0X3l4Tk1MZnZ3cVc3STRiWTEzQU00V2JiMFVoMGhaRklxbFYzVGRsZk11dkVWc2ptNkt1TndCQ1hlUzJkQlNRQVZocGhBZjRvQnVqTVVld2tkTTlGd0pFSHlxcksyTGdRUlRPZ3dGRjRqaUsxZVE?oc=5",
-     "source": "MLB.com",
-     "date": "2026-12-23T20:26:14+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
-     "source": "Axios",
-     "date": "2026-12-23T20:10:11+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Clint Eastwood’s Cause Of Death Confirmed",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95ZVZiUmFaUUFVZ1dRSmFtUlZNMlROcmk1cGU1LUJUVkJ5VVhqdzRXUDBMdU9JQS04X2t5dTdTaDItaXJISjF6bzV3VkY4b1I1N2wtLVkzT2FzUEt3OWEyT3lBTEI4MXpnYXlpWkxDRUhHVTdfZWp0MEF3?oc=5",
-     "source": "Deadline",
-     "date": "2026-12-23T20:06:00+00:00",
+     "title": "Sean Strickland says he ‘can’t muster the f***s to give’ ahead of UFC 337 title defense",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkE3b2VmWDFiQVlqOWhKWFEtWm1rTUVYc1NZY3pZeGpOOWNjZG1yeDVBM2pGVXJVUkd3aFVsQ2drZXB5eWhMNEtxT2lRN0FfQnNPdlRvOFpiRlZvSGVCVElFdjZmX2djdk9HTFh4Vi1felNZYTlpM05lZ0J4Qm1jemRPY0JMMTEtYl9ncWhnOUdqekRPdXR1RThsX2xDVnRwdXlyLUxLYzFlNDNldFNRNDB6Um12aGJ6V0k3Rg?oc=5",
+     "source": "MMA Fighting",
+     "date": "2026-12-23T21:00:00+00:00",
      "lang": "en"
     },
     {
      "title": "فاكهة العنَّاب... هل تدعم صحة البروستاتا؟",
      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOVRfQlJ3M0Y0RlQ2TlZiRGp4S2FLc1RnaUx2TU1YZ0htdFJSX1o3bURQVG1UU0pZemo5SDNkVkM3Tk1LckZMWmRhZmVpOU9fU292ZFhvMTBiVVpoTFFrNTctalhjR2libldkQnJFYlZRT2thR0kwUmtISngtRFlBZFpSbU5Tb0d2MTBkZmpWTWJHcXc5c2ZyWmR3NkotY3JOTC1paUFCOGtyU2x6Q1lQMWlUb256UjV2N20zYTlKZGlrX18yaTkxOURfVEdyM1ctLTRxbG5qX3NZR0JjcGlrdEZVLUFHeXZ1c1BsQWdvM29SR0NSY2dRUjFIZU5vVVdlc2REV1hxd1JqSWpBZnJMSnAtUWtUa1o0OGdobzU5bVFHdWgtNTk3eE1kLWw4aUFvQXRaSG5VYjVablJ0RVJMU0I1X3lZdUtnQl9QMEoyTlZmNmZjWDVDSlcyOTJxVlF3RFF4V0NuNUZRdU9MTnpRdA?oc=5",
      "source": "الشرق الأوسط",
-     "date": "2026-12-23T20:02:05+00:00",
+     "date": "2026-12-23T20:40:21+00:00",
      "lang": "ar"
     },
     {
-     "title": "Former Oakland Mayor Sheng Thao convicted of corruption",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUVsRDRCYWN0WnFqc2ptOWVlekdQeTlob25aWFE2ZlBORmFIWGFWdy1XV24xZFpkV1JuM2FfU2l6MzF2dDRvMUZLTDhscmhQLXdjQ0R2RGNGX0tseDlDQlI2OHBMeVY1MmVyajhlb3oxUXJzeXJnR2w4V1hUeVp0M1R4RzltM0VEMDNfYXhjdHVyUFpUWGF3WkszaXhtOTV5bmlYQktWQWtBdXRHaXRSZFVvekpEd0UySHNHeVRhaUJYTGROeGtNN282UXI?oc=5",
-     "source": "USA Today",
-     "date": "2026-12-23T19:05:00+00:00",
+     "title": "استهداف ناقلة نفط ثالثة قبالة البصرة.. \"الهجمات لم تنطلق من العراق\"",
+     "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxQa3FSMmU3Y2E5SFo3VXZnSjBUdEpFUlVId2ZLQjdRbWhRdDZaLUZOTW9kc0pXel9RZ3VjaTNDdThrRzk1MFBTLU9OZUZPMG1oUGloX0ROaWNCRUt0WkkyRzZkR0FId2tZVjlPajYxSHBPVGx5NDNjNzlZdENObEFOdW5ZZ1RLYmxFMjZxZHcydm05MGkxbnloeXZMa1Q0NTdMT1FIdFRLVk9oVmt3TmRWU1pQNFVPU3g4V3ZEUzJFMmZpVHlGX3k5dWVJOHFUcHptc3JxVzRFTEZTVS1nZktCd29ZcE1abEZXZVZoODlIeW1HR0FqSS1xOUx3M1l6U0RjTDROeDlJTEN5em9fdHFsS3NDNVkxRnpUcUVTblhWNTJ6eXFtZUlvTkN3cnNYUmhURzlxcjdoZVU1YThneE15LXB1LU9OX0JnVmJXM2xyR3VfOTdWSUFpT1c5UEpRcUdPdFh2WW5ZUVlMZ0tNeW9lcGM3UDd5RHFlMDRYRHJJNUJJNjQwSjNQNm1PUW9SQmxJVEQ0dnQ2bnlZQWRQcmU0RVhfdmRmT1JCVFJ2bWtWUUpNcGd0LVpWQ3RJX3hmYTloYlVtRdIBygNBVV95cUxPXy1NMFY0ZWEwclNOaWVBYkw0azFCZmVxQ3dxQlhnbzg3OUYtSGVvclVVTDlfZHZUd0V1TE9KVm1ubEhCaU4yazNUSnJLcWtaVGExa3U4REtvcFhISDVxNjNWb0N5ejA4Z2ZiWjFHWURiVU1NY1NDazlNb3VpbFhySC1RZkgxeVZmS1Q1YVdia2xmZkg1aHhoM3l0N3RhVVlaN09MTUpoblZvbDdvTWFpbThNcUVqbEg2VExJVUpqRE9EYUp3Y21LTVJWZFpIT2l2eFFXbXUtUDdQaUl0MEFUTXBZcS1HQmNqZkZvTkEyMURUZHJaQXhQUnJZeEY4bVMxSUlFS083QXZJV0NpR09KT09PZWRnMjJ5dzNwOEhqOWVycHEyYlRlTkNWaS1UdklIaVpXSE9GaFFndmg0Y1BjdnA3ZkQ0WGFBQU5ubU1CX3pvN2V0dDJjSk9uYkhCT0RrSmJ6UXBMX3MwODQ4akd5Z0dqR0V0WlVMTGg5TGZ2a0pLSGFiTDVpaTRRZVBPQm9vbERGT2tFczNtRmJoUlNlcGFvcjJmaHptR2h6anF0b0Q3NWh2MWkwRXdRb0wzaGYtOWRyWW5BSHVwdw?oc=5",
+     "source": "العربية",
+     "date": "2026-12-23T20:38:48+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5",
+     "source": "UN News",
+     "date": "2026-12-23T20:38:04+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "القضاء الأميركي يوقف خطة إدارة ترامب لطرد آلاف الصوماليين",
+     "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWThSbE5VZFlDelFUQ05SUUVJSW1mMzVzYjVkV09hNE45QTJFMHRSaVE5Vlh5dzV6eHNpaFBmLVQxbDkxSFh4NG44NTRkQmF6SVpBSV9abkZJSHVGR0Jra0laZ0g5WGo4LWFUR2lWTVd5ZjVfNjlEb1dhUlg4RmlDeUo3N3FkWDNJMlp4aWZXTkpRY2JFbmRuN1JGWWxRN0huU0xsb2NwZGNZdmpER0pWdXFxTHZmZnB6Rmc1MmtNRGF5QW1Tc0VLSUdGWDZIYzFMdV92cU5lZUFMRnRGaWlRZnlSbjdvZ0xoMUo2LWpNeGtHS3B0V3JpSzBiQ05nMkU2X2ROa3BOWF8yQS16U3V4LXN4VF9lUmV6MEFBT2FfSGtnSG9PRl9qZDFjX3B3anBtWkJ3UWN4QTdwcFNOZ3FrZEhSNUV1bXFQZlJIVzhSVV9pR2J3RVlFVE53aGM1eUg2OVVFbGpxSkpiNEFhWnhTS3VjamdrQ0JsdFJBcDRmM2lyeENtUE9wOFFIaUZrTjE2RmYtdlN0T0tlekEwZ0FFMDJKOTk1OGZfMndzcFZiZjBJbUM3bWNwRm1rVU90SjJfV0c2d1d3QXBVVHMycmJ5azFlU2t2NThyLUdnVXdQMzRGZHJjZEw5Wmxn0gHvA0FVX3lxTE9SVU9hT3pacExaMmtCZmNSc3NMNHMtb1hBeGdJbGVYX3B2Q3NHVEhPTklHak5PS24yeWc4d2JMcURHNDBPSm1meWhFZ1BaVGhuZDE2QlRjTXZqUHF1Z0N1TzhLVnhsakFDSGVpazBRc3VzUjZlUS1MVm04dkVFMEh2ZWtlYzhZZUE4R1h6Zko1VUVncE1PV21zcG14eWdldFdKdFdDSjY2blpvZm13UkNNYTVjUHBOaGxtWmc1cTJOSzZZSlE0am1YTG5JczQwMEg2MGN2UHhjZkl3R3B2UVRkSXhzT1dfdWoybjgwNFh5ZXJnVFlSZkI4Rm84R3p5OHVZLWY0V3dINjhkSG13ZzFWZ0xhVS1GYzB5ck54Nno5SU9tY2E4NlZPUTVURnFXT2xWenVHcDZib09tYW5mZ3VibHdUb2dtZGVMN052UDBIaGFqTGRYQV9sOFV3OThTZTFMYjJOX29nOW5YWU8tTVNDNldLcThCSGlrZHFNSXdNSmdfdzAzeFA0VHJZX2tVRmZQR2taNGRYbzJaaUhzaE5wVkdxYWNJS1ZzMHN1X19KMFNRVEJIWW9COU9jZ0xvbldMc3Q3SktzZlJnRl9vX2R3SGhSY2VybFZ5ZTFmSkJ3ckg2SE5Eb0cwQzBiZzNNcw?oc=5",
+     "source": "سكاي نيوز عربية",
+     "date": "2026-12-23T20:18:18+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
+     "source": "Axios",
+     "date": "2026-12-23T20:12:39+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "SpaceX stock donations sparked 2.3 million Trump Account sign-ups. There's still time to claim yours.",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPemdQNVJ3Q2Z0M3VoaGZOS1NFMjRDZzJyRlQzc2dvX0VtYkR0VXhNSEs3cVVoVmY3aHZNWk5wY3ZOVmxGcWFwY01aOWprdE1FM3VrS3JCa2d1U0VyNzFEdS00RFRWS2x0c3BmeHBQZW1ndk81RlhuQW5aZUphSTFTLUpnUlA5WmdDQVp4NU5ueHVyNUgzV0xrR2lsSTNQc05ZbWVtY0ZnSk9GMjJTNG9RaDZiT3EzNHF0Skl3b0Q4ZVJpQm1WdlBOVW1Nd0pZelFkNGJLcGJQVlBPQ2pzOFVzMlVUamlxUmtFZXQ0ZTNB?oc=5",
+     "source": "Yahoo Finance",
+     "date": "2026-12-23T19:54:43+00:00",
      "lang": "en"
     },
     {
@@ -1318,11 +1388,32 @@
      "lang": "ar"
     },
     {
-     "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-23T18:39:18+00:00",
+     "title": "Fantasy Football Start 'Em Sit 'Em: Week 16 lineup advice from Justin Boone",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkNUdGstdVQxbnY3RWNlX0pERktjYklQSzFoYkNmQmVOVHVQSUtzVkV0U0QxeVZOS0hGVnlvbl8zSlU4YUZYczdqVFIzVFZTNS1QVkdXbnQ1TnQ1TjZWdzZ0eUZGRVBFQkFEdG43X0J0MlRUUkR6dkRuUDN5azR6dUViTU96SFF2ckZDTV96SmJWNmdXdlJTYS01NVByTWNBY05LbGJqS3pHQ1NsMnZodG5wdnR4NVA0LU5NbXZvUGM4SUZhRjhB?oc=5",
+     "source": "Yahoo Sports",
+     "date": "2026-12-23T18:53:03+00:00",
      "lang": "en"
+    },
+    {
+     "title": "ألغام بحرية تُشعل مضيق هرمز.. إيران تعلن انفجار 4 ناقلات نفط جديدة",
+     "link": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPVV9WUXRmUWw3bjhnRU0yX3E1NkE0ZUhyb0E2VktacWNzUDYyeUdwU2dwM1JJSFFjdm5NajREOXp5clVNQzB1aS12MmRhdF9tRVZwOGllQW41VmNFa2hjTXJlQThVVWVjaEY4Ylhzb3dzWGxKMW9ET1pQbG9DazF5eVN4RFIyUkwtMGlvYWp0VnZjUW5SakkwTmlKNVR4R3Z4RHZyQWVhTjdtSlNDeFI1NWZHWENrN3JFXzJXRjFsUENmUXpXekI1cFRhS3MtZ3Q4eFhGejlBNVZDdTN0eFVpWFFGOTBOQTRjbEVTLWJmdnpyYlBOaEVqcm1hTmh5elhsTHlTSDVxSjV1MVZaQlpCUTJvbXhFU0RtRWFubkpTc0FrU3JNZUwwUWF0TUM5X0lHQ1hSeTlRZmVGT1IwY3hCRHc4emN6cURmSFdKVGZfV2ZlMEpqYmpDMVhpRlhvS3hwUDB3MGVQX2RpYVg4aDFvWjRjSklEU3FhVmFkTEZ2YlBfRWhZcUR4cnpkLUYxWGF3MDhyOUxVeDNhbmlRRktYWGpQRXVhSzdvZWdicEUzN2F1WVVWd3BXLTY3akwtd0ZUTjQ1QmlramI2YUV5ZlQxdXpyNTkyS0h2RU0taFBJdnczM2ltQ1lQenFGUXBPQkRCX2R4Yks2WVpERmZFRFRienB2T2tqampzdU9mOC11Wi1peVV5eDFRNFYyNUhzWW1jRGNFOTFvT3VZd9IBrwRBVV95cUxQT0h2THQ5MS14SDBYTXlfS0tDUDdEMlUxUlY4NVBvc2JqTUlXeW1oS2xjVzJKYWQyaDdMXzdvSWQtZjFGUlFXLVFqZm1WUk5JRFUyaERJWUpHNUl3TEpRRkR5TjZJekxqanlJQzJVVG5WUzdBVVVjWWpHNW83RnJPX2o0SHpLU1diQVp3LXBBUWRIMTFPNTZxaVVsbjBmeUlfNUtrZzFmeGotNDlrYllaOHdUc0JKYTdIbVVUZEpSV0Jqa3BBMnNMLTRscGlHR0x5U1hWUlpyTHF5aEFqVk9SZkdQRjRCYTVuaWlTcm1UT3RiYi05QmpOM0J6NEJGRHRTM1NldWgtY0JtUHBzakxvTVgyQ3lyYlViQy1ESTZ4UGVXOTAyWXlxR1FpNGJ5d3kzRDNxYktLa0k2R3Y3NEExclNKdzMxYWlQVzJ1azB0NW5uLWlpTlBtLUVaNEY1aFFWNDV1d25fZXR3V3hPVzB3eG5MaUpRT0o4UGM5Sk1KMjdReUp2bEF0V1RjSS1aenVVajRmV0E5V1BsVzZyaWd3cWNzamVCX1dGV25oemNray1EYUg4T3ZUc0FRSXJvMDZjeHlhZnJXNkFYU3Zxak83V3c3dGlORko4d2g0ZzZUa1cwRFhTamxzSzJMaE1FYkdMYXJKTGphOVVyWHM4ZW9tZWRqdkNKR0Jtam1LcmZEVHJ4UnVGQUt4M1c5WFNfMUJIVXNCVUtNS0p4TEJEYy1V?oc=5",
+     "source": "Masrawy",
+     "date": "2026-12-23T18:31:41+00:00",
+     "lang": "ar"
+    },
+    {
+     "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
+     "source": "Investor's Business Daily",
+     "date": "2026-12-23T18:10:00+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "إمام عاشور على رأس غيابات الأهلى أمام سيراميكا فى الدورى",
+     "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPVFN1dVhHRjlzR0lTczZjZ1VibjRMR3VFZTlwMHBWX1ZpLWtjREg0S2xjZHhvNGN2TVk5VjUwWXd5NnV5UTRSUTg4X1ViakVSajdoamJ5TW9FQ1l0VFJrOHRXQWh1R05ZaHd2cTNHN25Ia192SDYtMlF5QWJma0dYSnJwSG1kSnB3ZlhkQlBjTW81ZlIzbDA3VWRhSDVueGZ5azYyZmVMejdKTU1KZF92S3VreUlXTHN2Y3JxZ1JnZktBTjV2ektxQk5tazJUNjluS2UzeGRNQy1oZ1B3dUZrQnhTbFZtbGhiMUN1Mk8zV2MtYzY2UzY4WWpFYktQZzRlVy1iTE1EMjl0RXd0V0ctbDZmdkpSS182bzB1Tm1MU0FRWng0Z2taZTNYOVZuYmlRNUtqTEJTLXZadnJadDlSOThLZUlrOS1LN3hjd2lDRGE2NjZ0dVNpMlFkTmdoYW1PWE9jMFY4c3U3OE1Zbk9XQmVOZTNlWGdJbkQ2ZDhHTkVNQ25nV2hGT1hIYi1ydzBTdEFFZ3NPX09JSjZXS0dUMnRXTm9FaXYxampNQ3VhMFZmTWdJM2thaTYzYmk1Q3Y5Vi1BYXFhX3hEZ3dfNFVLNDVhcWNqTEY1WDdtSi1Kd9IB2gNBVV95cUxPVWZFVzJKdmU0UFdlbmo3ZGZhcmh4VUtFcV96ZHhiUlBLMUQ5T0NOMW9DQ2pPODBuQTFKU1RKbVV4MDdSMDBncmQ0LS1tTHBCRmQ4R3UtMGNyOHRjc1p6bm1ORGZRNmQ2Rm5COGY5alR3RkJOcHd6TGNoNnQ4NVVBbmFoUEJic0dKeVA5ZlhSbk9QOEdlaWRiLU1rcHRlTUh6LTdWSUJnUmRnTGUzM05NTk9nVDdMbjBxNUIxTlBzZFJkbDVNZFFpMkgyQVlXeFlsc2ptMC1nVEZBSHdnc0F3dmxmdGV3NkMtT0J1Q2pnVFl4OGt2UF9nYXJIWmF3MWNEM29TUllCUXlMYklmUXNqU2pmczJjSVlReGQ5a3dZYjQ1SGxwVW1IUTZJMndSS0dBU0x2NWRaYU85NTd3d29tM0NtQjZrNWc3NHhyUmlrclIyVS1OMkx5Y2JqNENmT3g5OTFsNzZBOEJtamhOWTFJeHNWV3FtRXZGTTAycGVTOFFyeUoxMF9aT2s2cVBSU3Zyb3ZkaUJqMUdxRTlIZ1FwdHhBd2xjdWNFOWh3U2w5dUI4U3VJdVhWeXJmaEtnQmItMHRKRWlJNVp3SHhaWXR5OTROSDdKb1BKZ0E?oc=5",
+     "source": "اليوم السابع",
+     "date": "2026-12-23T17:56:00+00:00",
+     "lang": "ar"
     },
     {
      "title": "عاجل: الذهب يعكس الاتجاه ويصعد فوق 3600$ رغم ضغط الدولار والفيدرالي",
@@ -1332,101 +1423,10 @@
      "lang": "ar"
     },
     {
-     "title": "محمود ناجي حكمًا لمباراة الأهلي وسيراميكا كليوباترا",
-     "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPejNjcEVFODZmckppcEROV3VSM1VKWnFBR05kXzNvbmx3NUtDbHJ6TFppSG02Wl9GZWgxVTNEYmd1UUtIOUNNWk5tLVNsWWVjODVMQURiX2RNS1laZVRiSE9BSkV5dGxIMkl6ZWJBYmY3X1dSLWRvQ0RVTU5fdU0wR2hPVXJfRVZCeTh6SERmZDNuUXpnWDBERU9IOFhTUjdqMmlSTUxBNkdQbWpINEJZZ0otb29jTUFaU01rNUdlZzhMekJxTTNHNldINGVfczhIR2xkQS1maWE3YWZWVWZST0RKQjd0cFdSY1I2bzVPS0dHSll2U2pVZ1dZUTd1MzdldVFSLWVBSDJ1ODZmUVc4bmQ3U3k5dnBmOWttd1ZmanJwc2o5aS1FOXdQSHNnX3lrZTJoQW5ETHpVeEI0TG5rUUtCQ09sVkpkeUF5WTI3RE1COThPSWVScWZRRm5wUWhjWmlhNnl5ZndwOGc3VGxHZkNmQjhoUjFDOWJTQmhfa1V0VzR0ZjZBM0x6VHVhQ2Y1VlNTeEtmNWpLVno0YVRwNFdjVlkwdnZSQ3hucTZodEg5eEVJX1BFbmpOS0l4WmlEdlBzWXFPYmR0VW9TWEpkZUtxOUPSAdoDQVVfeXFMT2lVeFkzWjdRUkE5a3FKY1lEalJta3ZHLXc3RmhYNmtwMHJQejg3Y0prdm1NVmUwcTMxb09aRmZscl9pd0ZzMGlvLWJfUURxUjgzbXB2RktIUXNTRmUyNWVvWEU1ZzBZcGhBVG5nMEVrampmUEdHUWNXdG9BS1d0T1lsZ0tXV0RzOUthSTlOb0tkeGVtb2FTekVEZ0swUk1nNS1jRjVOTjUxZ3hJSW4yZUtFWl8wSmRhaGpxdkw4NUI5bFlud25hZlUwa3ZlRWs4QVFoMUxXdi0xOEpwWkxJVzBDajVZdEY2NU4tX3BpbEFGbHRhU3VaSzZyYmZaVjFqLTdhTW41TXVCd3RJeFg4NWRmT1o4NlNoNTZRbWZiOTZPUi1hX21kdzg0VmRKV0R1R29CTzIzenN4UFpoUG01endhcjRXQ20xM25HWGlPSnVuTEZWcmdNWk5ob0NremFoMDMxaEJtZjFXZ0htMUF4d01CWHQzbHBnOWdoMFkyMHhFR05KU1M5eDU0dHhPS0czaWtkdEdPQ0dURE5CSzFnRWpzZzdack5PRWRjOXpGOE9SQzJxSGQtTU96V3B6Mk1YMHhJNTlkcEhsQTVYaG1IdVlHTFlCeXBjeW5R?oc=5",
-     "source": "يلاكورة",
-     "date": "2026-12-23T17:48:00+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2I5S1U2Mm9MOXdBT0ZjTk9lTzhNa0JPM0ljbkZuTU5wYjRsSHFuVjdvV2x4OHRLQmllUlRoZjhsNm5qckhwSU96dFBoZzdXNUhhanUwN1k2WVd0MnpYUkxzYk96SW13TEhXSnBrYllJZnA1OFVsbGxuTVJSMG9NODlwc2tyVHF2Q0J0UVhDUk5YVDhpRXc?oc=5",
-     "source": "The New York Times",
-     "date": "2026-12-23T17:30:56+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Health officials warn of ‘tripledemic’ ahead of holiday gatherings",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBadDZzSHF6Tmw1bFdGWm1uVTNCdnJBNnRreDRUV2tWTE5NeW14LUUyYk0zMVUzX1NhNS1PSGk2MUtmSUZoM1VWVUJfNFR3UVB4RmhaU0ZwQVZfNExjejBCcGJvNkhtbm9CWkNRb2lReHk4SHQxRzc40gF8QVVfeXFMTi1GOFJHanhtQkVYTGU2VGtZMDN1Zk03Q0w4T0dYdHNSLWdVVlc4c3lqSjNybVlkNlJOTU13SUpsamZ1WFpPZU15OXpqYzIwNS05WXA2X1J0V094bXRuc3c2WWtnSXY5Um1FYV9lYVlPTGJieVc3MmdjT0lNMQ?oc=5",
-     "source": "KTLA",
-     "date": "2026-12-23T17:26:44+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Nick Cannon Allegedly Offered Kim Kardashian a House To ‘Have His Babies’",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVYtSE5PWDRfLXNwWXhueGw2bnB2dThScVJPNmZ0NlhPaGRJREljOWNsZHB6N0FwNGJYb19WTmlGbTgwQW5jV0N1Rlc2SmE4ZzJUMjVSTGxtWnpfSFY5Q1JjVjg4MzRCWVF0cnBJVTl2ZTB4UWlLUGk5SzVKb3duekt6SlAwT2Z4cGpIc3MzZU5tdjFVUllURkxKcm5UU1EteXZ6VzhR?oc=5",
-     "source": "Yahoo",
-     "date": "2026-12-23T17:25:23+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-23T17:06:54+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Georgia Democrat files emergency appeal after judge declares House District 161 midterm win invalid",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVA5VWxROWloek5uaHI4OW9nb29nX0Jub1dEejVKdW45T2pBSTljRDhPMnptbHdMcVduZjVtbk1Fc0E1X2FKTlhmaDYxd0hsOVJuaTBfTThLMW5TZ2ZDS3hXWC1yR3dxcG4yMUpaNHExNndCUU9YVjA2ZXVwczlYYUE0eUhWSWt6TS12M292T0RPNW1yQ0VYTjh4VWlYbmJaQlFqNzc5cUNaU1o4Y044?oc=5",
-     "source": "CBS News",
-     "date": "2026-12-23T16:47:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Beirut’s Christmas tree goes up in flames during protests",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQy03QVlMcTh2amlkRmRNMk1WN3RTSko1UHY0WlhZUnJHWlFTR0pEdWV1OE85UUcySFNxcm5GdERKWklUNVFiay04dzRHU3pnRW02ZTVJUzg4TDI5cXdGQnJlTC1Gd0xRNUp1bkRjcF9tRncwakc4VTRhTmVvazZYeWM5cGV0Ui1HWDJtQWxOVGwydWZMTmdzczNXQjdQN3FPT1pr?oc=5",
-     "source": "The Washington Post",
-     "date": "2026-12-23T16:46:22+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "الجيش العراقي يلوح بالرد على استهداف ناقلات النفط",
-     "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQaFI2MTZSRWo1MGxHaGpLT3RRakZscnJ2SDZ6UExjbC04YW12S1NoeEF6V1RZeG5NMi1nRDhVQzgtbHExMWVsS3c0bmM3MlV5Y0p0czFYeFNYM2ExSXJ2R1BXck5nUEhhbDJkNElEZmdJVDdBS0ktSDh3eEZMdm91TV9hWkUtRWJLU2hsUHhzVHd3U0YyaGhST21xM1M1a2xwdW5qZ2FpVzVMOVFxMDRENGV3OFdTZW12bU81cVJ0VDFtUHMyTmFqZkhTd0ZFM0lhLWVfYm5ldkJ0TVYwVFFZX2ZfdUEzbXEyVlZncFBBM29BQlZDYUxIbFluNGNPODFCUGVHSE82REtNamlVMHpST19WRzMyY1ZENFZzN3UtdVBPMEVtWVV3VnRNM25iWmpzNmtoam8zTGFILXN0QUZPRHlaMnNrdjRDVlZnNi1yWVlTWkVIdHpFZjVJRUhjVmVoZENGTVF2VkdNaURnVVdfTE15elNsUFp0X0tfeVJHUF9vRE5VQ3pQV3VPSjhweEZyNmtTMUpLSkhRR0FkVzNr0gGkA0FVX3lxTE5JQ3ZKNkhqZnFJZGJ0T2psYXpsR19oYWZScTN3YV8tQlJsSG15aTkzTmNZYWh4aENVT19hdGlzLUh0QklCSFdhRjVUYUJXNEJLOFpMTHpSbGxoWm4wNnhtNVlaMWoxcm1naGYtWjlucEVRSkxNQTI1VTFUUlVLTnhrcWhxQzFUcWlZT3cxMDZIR1FseVZQVVp5N1pDU2NaMllJMnllVUlQQ1ZYZUlnLTdRWk1Gc1RNekNDbGVSQktQcGVwQW52RE5ZQUZtUnJOX2E0Mkpvel9aLVVCMk1nZWZUX2lDNnFKOUJGYTZKcGRzS3d1T2ZVUE9CUmRqd0F5aXcyZW1SbnFYRF9iWXZBSFloZHJqcklEZGxmbU9WRHAtYTVXbFQzLUc0UFZYbUpGejh2QlByTDBweHdiRDAxV2RidjRFUXhLN0lzTFotMXJnTHZwSnRWdUNOZV9GOHN1VWhJTWhhMVhjYXhHTUtIVHpPbGJ0ZzZxMDdnZ25DUEpnUmQ1enUzc09PbVBnWWlkbWg0LW5RRUJ6aWdDcTRWY05YVXlBeQ?oc=5",
-     "source": "سكاي نيوز عربية",
-     "date": "2026-12-23T16:25:06+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Five fits for Cal QB Jaron-Keawe Sagapolutele in transfer portal",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZlRubEZ4NHJjSEZzckJ3d3JZZ0hwQ2JlYzFnUk5XSUVUSUppWm5YaXY3aERYUE53S1JRSm5KX3ZrWC1Yd2x5UmhLa3p3NWdDNFUtYlhJWTdoYkMwYU1ZbmdmQzhWTHRHV0FueEc4TUZwMENLbWFIZi01bGRpSFo2ZVlFWmpxenlCV3JGWjFrdEdJazYwS25vdVMwMnYzd2lNa1pPMw?oc=5",
-     "source": "ESPN",
-     "date": "2026-12-23T16:18:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "New Jersey declares state of emergency ahead of holiday storm",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFNYR0xnWFBDQzN2MGQ5U3BQek43T3N0M0N3UmlUallWdkl4MlhLQWpLMDZpRnNUdHBtV0ZyX043ZE85QlFzRmJDT2JfY1NYVWh6Y21ScU1OYVJnS2ZBb2dxRkF2ZXhWNXFiM3dkYnpLajMwbi1WWmQ2QjAyVDcwSFdpSzVzUThRZmpJZ0xOaC1FRGdIT1ZUclgtVGrSAaIBQVVfeXFMT09wNkx1cHp5bGQyN24tUFpYVEhvb29OaHNHUHVka2ViYk44TU82eWduT2s3WTNWWHNzdTJ0TUE3STVKeXltVmt1bnpfTVdTeGszOWd1bzA2Vm1YbldkVFc4ckpnV2pmbTdiYnNjN3E1cG5udDFITWNIQU9zNks2TzJXWEpJTkRQRWRFS2h3Zi1YVTVQQl95STV1RWxFRGUyakxn?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "2026-12-23T16:15:26+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "سعر الذهب في مصر يعود لتسجيل المكاسب والفجوة السعرية تتراجع",
-     "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxQOU9BbDZtdmN2NXFZdHNmcUVhd2hNSGd1SHhLRTk3a3FCSUROa2doVmw5WFNDbmxxNjJHSXBTLUstS3RvZ0pVNHpsTEFEa0xnMm0wRnd1RUpvNi1Bc0QyY05HdjJRNVlXV2s4TXR5SENoYWREaTVFTkZPMWpReDBDQ0RLM1RqUlN6ZkJnb1o3UjNMTnF1Q1I2SGpJQTMwQzJ3TEh0OWhESkJYWWdzRGtsckk4b0NwRmFtRmVYN1JrdzNabVJHV3lqMHd5VXo1V2p6SFNzTGhfcjNyQUJUS0p4cTdvSlk1QVNqSHhuNWpyYTl5TjBxU1E2Z3JoMnlTYl9rOEJlc0VFT3FNUkRPcUVSUHBSdWVDYjdudzNFSW9lVllUM0pQR1dfWkc3TGdGVkF0c1dQYWJnMlJGcGdMYnlkNEM1WUV1Q2pFejhYV3pxUFVZaFp2Y3htb2Z1V3dqRktIZUk1TkZqWDBXUlE0RFJWUWdTZTAwVmtiWnVZSkpPWU9lZVUwNFVwZW91SjgzSVRBM2NVTUZndkNHN1hUYUhSRXpXODdzRTNoN09KcE5YVXhPZzg2eUozNXl2bGVKdFB1UjRlMUxWSnROMHIzOWhmV25oQzVVV3dFMG02U0Uxa180MGtBcWs5b01zV0RtZm9iZzlmM2trRW5iYnh6QmJQOXRoVHrSAYoEQVVfeXFMUDVoQmx4c2U3VUN2bGtFb2ZDQ19wblZUXzFtT25JVk5sLXdGeWcwMjVsSlp4ZlphLWdPWVZ6MGZXSlhjYUxnSmJWLWhQalhjeDhBamVjcjFVYUV4YUtOMHdqOVBuVHRJNy16aVlRUG9SYnEtTlpDZnpWT3dDUFJSdkoxNjlUaTJXZlpmQ3Y1M05mSG1PWlF3RFFyeXh4a0UzMXdERG53QVhWdTExM3JzbTBVOS1qdnNLdlRyTWp6RHRWUm04RDUxYzFCMkhQT2NBSVVQMlFqSWlzMzd6QWJCQVJpV3NuNlpVV3BSM1M0NHoyOVAwcjRPTnlkQ004cWo0dTJKRGo2TnY5MjhLTnJ2MGdTSHNqMV8zV3o5YjZ6aFA2SWpBNHBDMFdMdHhDQ3IyUEtoYklhZ1F0ZnNuTnF3OFR4M3k3U1Roc0xGcHRmNFhsTXlPQzhKNWQ2c1ZEN0UwbTB0RVVNZnhNLVhJeVZmck5oeGd2dllJZURMd1JxRGpmYjFZZ1JTQXAySE1pX05JWFFHZ0tlZFo2NF9HYVRkZmpMWVRMUmRqVFA1QjBvd0NhSVFITEJIb21mbE1lM015QU91R0VraVpUTDEwc1N4czBmTmN6d0lhY2lhWXR3ekdxTk0xdHU1Si01MzMtalZSTVdNRDl4NFRPWGFNTFNZYjZiMlJ2RlcxMllB?oc=5",
-     "source": "العربية",
-     "date": "2026-12-23T16:15:00+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "الحكومة اللبنانية توجّه بالتعامل بحزم أكبر مع \"مثيري الشغب\" عقب قطع طرقات في بيروت",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yaGdueHhyUDJ1ZEpJV0VoTy1tMmo5UlVxeFJoNXVZTnNxMmpWbzRlYnRncmlGcGJrcDJXMVpCZ0FYMGY1SkhLVEtZR01wZGJSOGlCU1VBeWl1eG1FaWfSAWNBVV95cUxOSWRuU3hfNnJ0YTh2aV91TWFhaHhjdl9IMUItS3RJWmVZaE1vVmsyUDVJNUhMbGVjS1JkWGVYOFBzdXREWHNiZ0lET095U2ZBcVJMTDFCSWZmbW9BdHVXUjRVTTQ?oc=5",
-     "source": "BBC",
-     "date": "2026-12-23T16:00:16+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "الطقس غدا.. ارتفاع الحرارة وشبورة وشوائب عالقة بالجو والعظمى بالقاهرة 28",
-     "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOQU4yY2ppaHI3bEpTQUVieERobndNOU5DclhMQnFjS19nWGpYWURWX2JWNm11MFNOeXlyemludTltODZJVTN5cWhGREwtQXZ0emdOVjhtOHJJYm40R21RX0djTDBCTWstRFZzTFR5VWZ2engwS3hIMDR1ZG9RQmdmV25GQ3NIZ0VuLWdaemEwa3F3eVY4WUZZZTVULXl5eVBibnJmeHplMkNzaXRLamtZR3NpLS14eWpSdmc1cm5OSjRnMUZFRWJ5dWlzUUdGd1NPaGwxUXNFNTJ3d3Qxb0gwQV9NOU1lWVR2S18xS1NTdTVSbENGb0pOeUJZcjFnRjU0MHlPVDdUZVZmMThCSllkODlOMzFkT25XTXA3T1U2OWhFbTFEaXEyYm4yWlZRRHJZMVNyS3FKV09XNGR3SDNJUVpyakRnd1dsME1ZU2ZFWVhHSjFYaDRudW40cHlDNTEyRU1QQjh5a25mNkIwdmU5cUs1Ti1OY1c4b3lhX1Z0TWhkMVpHWGRnVXdDbXJFa1YtX212UTg4UEppV0lSemx0RkNmZUtTczVNTEJNVFdIZ3pCNmdYaS03a0ZUSk16WmlCaHIyRFpTckt1ZTFOdXZHVVFKcjFjbzZtaFlyODNTa0xCMEQwZnRWVkkwWkNTamRyS2xiMlJ4SnZnNHpPN1AzVUhoZGJjMnpqRGxycFVjLVVnbWpFVlVDQ3BaVDZINEt1WWFsOG5QLUozYzRnY1dMcDEwN2gydHPSAbIEQVVfeXFMT0FaVV9IanJWcHRmaDN5V0toWER6WEYxQTZDdHY2LTN5T01ucUpvcnphNFlILWpLYk9EUEtDTlNOSmRoN3pBTmNPVFl2QmRWQUszSUZHbUQ2S3pwNkRvQzB5RmJ6bkhPaWV4Sl9ZWG9OTUdvTl9RTzRINVQteV81VGRjZWxqRUNnU3BfLVJDc2RzamtNNmNkdFJWZ05Yb1ZPMGJUakN4QjdGS3djUml1N2pSc3V6VlFSNl9qZjZ2MHBicXI3Nk80Q1FnU3dMMUR1X3FKeWplb01aY0tyLUZJVE5mdEI3dzhoWWhGV0F4U0s2c2xYR3lEbDFJSVV4aGc5VzZqU09pNDNJcXlRRWp5dlZIbXNUUUJkeFNNREdVYjR2THpqOFBLNDZobTJnYlFTQ0NIdjZaZm1NQ3ZPWktJNUxuYTdHd1NhWUpfbzViMmRUZ2djTlFveUxZM3YtcmdQbkprOFJQQkpfLXcyN055TV9DZDd3X2lsOFBEQ2ZwTHFtTTVneGNhVnMwSTJyRTY0Y0dsOUcxako0UlZSSWZMZWV5ZzJpTUhjUzdWeVdnWjBwR0dHVHlwRWlxb011dUV0TUd5VmFfNklIVVB0TW96SWpsQWplMUFQV2RwZHpGenpCVDFiMGxYNTJxeW1MTVUyRm45NXFvR2pBc0hsV1dFbTd4VUd5TXVNUkI0SWkyUC1JSVlYWWNXQ19xWFlJN3hvaUxFX3dPSUE5NHNkazZUS24ydw?oc=5",
-     "source": "اليوم السابع",
-     "date": "2026-12-23T16:00:00+00:00",
-     "lang": "ar"
-    },
-    {
-     "title": "Dylan Bakalar's Top 10 Games of 2026",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4OVRuN0gyVmFoSVJNN2YxaWtzN2J2aDNXZ1RTTjlzSC1GUTJRa1FIRzIyN29abjR4RjNmeFNsVGJFTl82bUFhSFFRZ3ZzU1ppUlpjT2JYb2MwTVU5WnFxTEhETzAyYU9Vc3RyLWdjSERBZ2NC?oc=5",
-     "source": "Giant Bomb",
-     "date": "2026-12-23T16:00:00+00:00",
+     "title": "Which Android Streaming Box Is The Most Similar To The Apple TV 4K?",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeU05ejBvMkhiWVJVZW02cVdWdFRVTk5aaUJNZEhJOXFLemNlWGNrLWN1aXdOYk8wdWF0bVdxeUhKTjlhTjhzY2pGOTJWaVlBdUh5YmE0R3VqUUh2M0V6azFFZ3V6QWYwaTRMdTlLTnlzN0xaODQxbVkwQzBMUk5pNm5yaGc?oc=5",
+     "source": "Engadget",
+     "date": "2026-12-23T17:45:00+00:00",
      "lang": "en"
     }
    ]
